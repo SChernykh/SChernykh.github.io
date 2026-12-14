@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - block_template.h<span style="font-size: 80%;"> (source / <a href="block_template.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - block_template.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">60.0&nbsp;%</td>
-            <td class="headerCovTableEntry">10</td>
-            <td class="headerCovTableEntry">6</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -102,11 +102,11 @@
 <span id="L40"><span class="lineNum">      40</span>              :         BlockTemplate(const BlockTemplate&amp; b);</span>
 <span id="L41"><span class="lineNum">      41</span>              : </span>
 <span id="L42"><span class="lineNum">      42</span>              :         // cppcheck-suppress operatorEqVarError</span>
-<span id="L43"><span class="lineNum">      43</span> <span class="tlaGNC tlaBgGNC">        6774 :         FORCEINLINE BlockTemplate&amp; operator=(const BlockTemplate&amp; b) { WriteLock lock(m_lock); return copy_nolock(b); }</span></span>
+<span id="L43"><span class="lineNum">      43</span> <span class="tlaGNC">        6774 :         FORCEINLINE BlockTemplate&amp; operator=(const BlockTemplate&amp; b) { WriteLock lock(m_lock); return copy_nolock(b); }</span></span>
 <span id="L44"><span class="lineNum">      44</span>              : </span>
 <span id="L45"><span class="lineNum">      45</span>              :         void update(const MinerData&amp; data, const Mempool&amp; mempool, const Params&amp; params);</span>
 <span id="L46"><span class="lineNum">      46</span>              :         [[nodiscard]] bool prewarm_carrot_outputs(const hash&amp; prev_id) const;</span>
-<span id="L47"><span class="lineNum">      47</span> <span class="tlaUNC tlaBgUNC">           0 :         [[nodiscard]] uint64_t last_updated() const { return m_lastUpdated.load(); }</span></span>
+<span id="L47"><span class="lineNum">      47</span> <span class="tlaUNC">           0 :         [[nodiscard]] uint64_t last_updated() const { return m_lastUpdated.load(); }</span></span>
 <span id="L48"><span class="lineNum">      48</span>              : </span>
 <span id="L49"><span class="lineNum">      49</span>              :         [[nodiscard]] bool get_difficulties(const uint32_t template_id, uint64_t&amp; height, uint64_t&amp; sidechain_height, difficulty_type&amp; mainchain_difficulty, difficulty_type&amp; aux_diff, difficulty_type&amp; sidechain_difficulty) const;</span>
 <span id="L50"><span class="lineNum">      50</span>              :         [[nodiscard]] uint32_t get_hashing_blob(const uint32_t template_id, uint32_t extra_nonce, uint8_t (&amp;blob)[HASHING_BLOB_MAX_SIZE], uint64_t&amp; height, difficulty_type&amp; difficulty, difficulty_type&amp; aux_diff, difficulty_type&amp; sidechain_difficulty, hash&amp; seed_hash, size_t&amp; nonce_offset) const;</span>
@@ -124,12 +124,12 @@
 <span id="L62"><span class="lineNum">      62</span>              : </span>
 <span id="L63"><span class="lineNum">      63</span>              :         [[nodiscard]] bool submit_sidechain_block(uint32_t template_id, uint32_t nonce, uint32_t extra_nonce, const hash&amp; pow_hash);</span>
 <span id="L64"><span class="lineNum">      64</span>              : </span>
-<span id="L65"><span class="lineNum">      65</span> <span class="tlaGNC tlaBgGNC">          30 :         [[nodiscard]] FORCEINLINE const PPLNSWindow&amp; get_payout_window() const { return m_payoutWindow; }</span></span>
+<span id="L65"><span class="lineNum">      65</span> <span class="tlaGNC">          30 :         [[nodiscard]] FORCEINLINE const PPLNSWindow&amp; get_payout_window() const { return m_payoutWindow; }</span></span>
 <span id="L66"><span class="lineNum">      66</span> <span class="tlaGNC">           5 :         [[nodiscard]] FORCEINLINE uint64_t get_reward() const { return m_finalReward; }</span></span>
 <span id="L67"><span class="lineNum">      67</span>              : </span>
-<span id="L68"><span class="lineNum">      68</span> <span class="tlaUNC tlaBgUNC">           0 :         [[nodiscard]] FORCEINLINE std::vector&lt;uint8_t&gt; get_coinbase_merkle_proof() const { ReadLock lock(m_lock); return m_merkleTreeMainBranch; }</span></span>
+<span id="L68"><span class="lineNum">      68</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE std::vector&lt;uint8_t&gt; get_coinbase_merkle_proof() const { ReadLock lock(m_lock); return m_merkleTreeMainBranch; }</span></span>
 <span id="L69"><span class="lineNum">      69</span>              : </span>
-<span id="L70"><span class="lineNum">      70</span> <span class="tlaGNC tlaBgGNC">          15 :         [[nodiscard]] FORCEINLINE uint64_t get_bottom_height() const { ReadLock lock(m_lock); return m_bottomHeight; }</span></span>
+<span id="L70"><span class="lineNum">      70</span> <span class="tlaGNC">          15 :         [[nodiscard]] FORCEINLINE uint64_t get_bottom_height() const { ReadLock lock(m_lock); return m_bottomHeight; }</span></span>
 <span id="L71"><span class="lineNum">      71</span>              : </span>
 <span id="L72"><span class="lineNum">      72</span>              : #ifdef P2POOL_UNIT_TESTS</span>
 <span id="L73"><span class="lineNum">      73</span> <span class="tlaGNC">         138 :         [[nodiscard]] FORCEINLINE const PoolBlock* pool_block_template() const { return m_poolBlockTemplate; }</span></span>

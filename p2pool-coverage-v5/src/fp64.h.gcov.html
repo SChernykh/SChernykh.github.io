@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - fp64.h<span style="font-size: 80%;"> (source / <a href="fp64.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - fp64.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryHi">96.0&nbsp;%</td>
-            <td class="headerCovTableEntry">50</td>
-            <td class="headerCovTableEntry">48</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -87,7 +87,7 @@
 <span id="L25"><span class="lineNum">      25</span>              : </span>
 <span id="L26"><span class="lineNum">      26</span>              : // Saturating signed addition and subtraction for the exponent.</span>
 <span id="L27"><span class="lineNum">      27</span>              : [[nodiscard]] FORCEINLINE int64_t add_sat(int64_t a, int64_t b)</span>
-<span id="L28"><span class="lineNum">      28</span> <span class="tlaGNC tlaBgGNC">     8507795 : {</span></span>
+<span id="L28"><span class="lineNum">      28</span> <span class="tlaGNC">     8507795 : {</span></span>
 <span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">     8507795 : #if defined(__GNUC__) || defined(__clang__)</span></span>
 <span id="L30"><span class="lineNum">      30</span> <span class="tlaGNC">     8507795 :         int64_t r;</span></span>
 <span id="L31"><span class="lineNum">      31</span> <span class="tlaGNC">     8507795 :         const bool overflow = __builtin_add_overflow(a, b, &amp;r);</span></span>
@@ -228,11 +228,11 @@
 <span id="L166"><span class="lineNum">     166</span> <span class="tlaGNC">       97867 :         }</span></span>
 <span id="L167"><span class="lineNum">     167</span>              : </span>
 <span id="L168"><span class="lineNum">     168</span> <span class="tlaGNC">       10055 :         FORCEINLINE fp64&amp; operator-=(uint64_t b)    { return operator-=(fp64(b)); }</span></span>
-<span id="L169"><span class="lineNum">     169</span> <span class="tlaUNC tlaBgUNC">           0 :         FORCEINLINE fp64&amp; operator-=(const u128&amp; b) { return operator-=(fp64(b)); }</span></span>
+<span id="L169"><span class="lineNum">     169</span> <span class="tlaUNC">           0 :         FORCEINLINE fp64&amp; operator-=(const u128&amp; b) { return operator-=(fp64(b)); }</span></span>
 <span id="L170"><span class="lineNum">     170</span>              : </span>
 <span id="L171"><span class="lineNum">     171</span>              :         fp64&amp; operator/=(const fp64&amp; b);</span>
 <span id="L172"><span class="lineNum">     172</span>              : </span>
-<span id="L173"><span class="lineNum">     173</span> <span class="tlaGNC tlaBgGNC">       95000 :         FORCEINLINE fp64&amp; operator/=(uint64_t b)    { return operator/=(fp64(b)); }</span></span>
+<span id="L173"><span class="lineNum">     173</span> <span class="tlaGNC">       95000 :         FORCEINLINE fp64&amp; operator/=(uint64_t b)    { return operator/=(fp64(b)); }</span></span>
 <span id="L174"><span class="lineNum">     174</span> <span class="tlaGNC">       20000 :         FORCEINLINE fp64&amp; operator/=(const u128&amp; b) { return operator/=(fp64(b)); }</span></span>
 <span id="L175"><span class="lineNum">     175</span>              : </span>
 <span id="L176"><span class="lineNum">     176</span>              :         [[nodiscard]] FORCEINLINE bool operator&lt;(const fp64&amp; b) const</span>

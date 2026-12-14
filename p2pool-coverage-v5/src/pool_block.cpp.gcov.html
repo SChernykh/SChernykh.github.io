@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - pool_block.cpp<span style="font-size: 80%;"> (source / <a href="pool_block.cpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - pool_block.cpp</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
-            <td class="headerCovTableEntry">13</td>
-            <td class="headerCovTableEntry">13</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -95,7 +95,7 @@
 <span id="L33"><span class="lineNum">      33</span>              : ReadWriteLock* PoolBlock::s_precalculatedSharesLock = nullptr;</span>
 <span id="L34"><span class="lineNum">      34</span>              : </span>
 <span id="L35"><span class="lineNum">      35</span>              : PoolBlock::PoolBlock()</span>
-<span id="L36"><span class="lineNum">      36</span> <span class="tlaGNC tlaBgGNC">       40551 :         : m_majorVersion(0)</span></span>
+<span id="L36"><span class="lineNum">      36</span> <span class="tlaGNC">       40551 :         : m_majorVersion(0)</span></span>
 <span id="L37"><span class="lineNum">      37</span> <span class="tlaGNC">       40551 :         , m_minorVersion(0)</span></span>
 <span id="L38"><span class="lineNum">      38</span> <span class="tlaGNC">       40551 :         , m_timestamp(0)</span></span>
 <span id="L39"><span class="lineNum">      39</span> <span class="tlaGNC">       40551 :         , m_prevId{}</span></span>
@@ -317,11 +317,11 @@
 <span id="L255"><span class="lineNum">     255</span> <span class="tlaGNC">       30730 :         uint64_t extra_nonce_size = m_extraNonceSize;</span></span>
 <span id="L256"><span class="lineNum">     256</span>              : </span>
 <span id="L257"><span class="lineNum">     257</span> <span class="tlaGNC">       30730 :         if (extra_nonce_size &gt; EXTRA_NONCE_MAX_SIZE) {</span></span>
-<span id="L258"><span class="lineNum">     258</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;extra nonce size is too large (&quot; &lt;&lt; extra_nonce_size &lt;&lt; &quot;), fix the code!&quot;);</span></span>
+<span id="L258"><span class="lineNum">     258</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;extra nonce size is too large (&quot; &lt;&lt; extra_nonce_size &lt;&lt; &quot;), fix the code!&quot;);</span></span>
 <span id="L259"><span class="lineNum">     259</span> <span class="tlaUNC">           0 :                 extra_nonce_size = EXTRA_NONCE_MAX_SIZE;</span></span>
 <span id="L260"><span class="lineNum">     260</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L261"><span class="lineNum">     261</span>              : </span>
-<span id="L262"><span class="lineNum">     262</span> <span class="tlaGNC tlaBgGNC">       30730 :         tx_extra.push_back(TX_EXTRA_NONCE);</span></span>
+<span id="L262"><span class="lineNum">     262</span> <span class="tlaGNC">       30730 :         tx_extra.push_back(TX_EXTRA_NONCE);</span></span>
 <span id="L263"><span class="lineNum">     263</span> <span class="tlaGNC">       30730 :         writeVarint(extra_nonce_size, tx_extra);</span></span>
 <span id="L264"><span class="lineNum">     264</span>              : </span>
 <span id="L265"><span class="lineNum">     265</span> <span class="tlaGNC">       30730 :         if (!extra_nonce) {</span></span>
@@ -368,10 +368,10 @@
 <span id="L306"><span class="lineNum">     306</span>              : </span>
 <span id="L307"><span class="lineNum">     307</span> <span class="tlaGNC">       30730 : #if POOL_BLOCK_DEBUG</span></span>
 <span id="L308"><span class="lineNum">     308</span> <span class="tlaGNC">       30730 :         if ((nonce == &amp;m_nonce) &amp;&amp; (extra_nonce == &amp;m_extraNonce) &amp;&amp; !m_mainChainDataDebug.empty() &amp;&amp; (data != m_mainChainDataDebug)) {</span></span>
-<span id="L309"><span class="lineNum">     309</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;serialize_mainchain_data() has a bug, fix it!&quot;);</span></span>
+<span id="L309"><span class="lineNum">     309</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;serialize_mainchain_data() has a bug, fix it!&quot;);</span></span>
 <span id="L310"><span class="lineNum">     310</span> <span class="tlaUNC">           0 :                 PANIC_STOP();</span></span>
 <span id="L311"><span class="lineNum">     311</span> <span class="tlaUNC">           0 :         }</span></span>
-<span id="L312"><span class="lineNum">     312</span> <span class="tlaGNC tlaBgGNC">       30730 : #endif</span></span>
+<span id="L312"><span class="lineNum">     312</span> <span class="tlaGNC">       30730 : #endif</span></span>
 <span id="L313"><span class="lineNum">     313</span>              : </span>
 <span id="L314"><span class="lineNum">     314</span> <span class="tlaGNC">       30730 :         return data;</span></span>
 <span id="L315"><span class="lineNum">     315</span> <span class="tlaGNC">       30730 : }</span></span>
@@ -431,10 +431,10 @@
 <span id="L369"><span class="lineNum">     369</span>              : </span>
 <span id="L370"><span class="lineNum">     370</span> <span class="tlaGNC">       23769 : #if POOL_BLOCK_DEBUG</span></span>
 <span id="L371"><span class="lineNum">     371</span> <span class="tlaGNC">       23769 :         if (!m_sideChainDataDebug.empty() &amp;&amp; (data != m_sideChainDataDebug)) {</span></span>
-<span id="L372"><span class="lineNum">     372</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;serialize_sidechain_data() has a bug, fix it!&quot;);</span></span>
+<span id="L372"><span class="lineNum">     372</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;serialize_sidechain_data() has a bug, fix it!&quot;);</span></span>
 <span id="L373"><span class="lineNum">     373</span> <span class="tlaUNC">           0 :                 PANIC_STOP();</span></span>
 <span id="L374"><span class="lineNum">     374</span> <span class="tlaUNC">           0 :         }</span></span>
-<span id="L375"><span class="lineNum">     375</span> <span class="tlaGNC tlaBgGNC">       23769 : #endif</span></span>
+<span id="L375"><span class="lineNum">     375</span> <span class="tlaGNC">       23769 : #endif</span></span>
 <span id="L376"><span class="lineNum">     376</span>              : </span>
 <span id="L377"><span class="lineNum">     377</span> <span class="tlaGNC">       23769 :         return data;</span></span>
 <span id="L378"><span class="lineNum">     378</span> <span class="tlaGNC">       23769 : }</span></span>
@@ -513,11 +513,11 @@
 <span id="L451"><span class="lineNum">     451</span> <span class="tlaGNC">         100 :                 const std::vector&lt;uint8_t&gt; mainchain_data = serialize_mainchain_data(&amp;layout, nonce, extra_nonce);</span></span>
 <span id="L452"><span class="lineNum">     452</span>              : </span>
 <span id="L453"><span class="lineNum">     453</span> <span class="tlaGNC">         100 :                 if (!layout.header_size || !layout.miner_tx_size || (mainchain_data.size() &lt; layout.header_size + layout.miner_tx_size)) {</span></span>
-<span id="L454"><span class="lineNum">     454</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;tried to calculate PoW of uninitialized block&quot;);</span></span>
+<span id="L454"><span class="lineNum">     454</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;tried to calculate PoW of uninitialized block&quot;);</span></span>
 <span id="L455"><span class="lineNum">     455</span> <span class="tlaUNC">           0 :                         return false;</span></span>
 <span id="L456"><span class="lineNum">     456</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L457"><span class="lineNum">     457</span>              : </span>
-<span id="L458"><span class="lineNum">     458</span> <span class="tlaGNC tlaBgGNC">         100 :                 blob_size = layout.header_size;</span></span>
+<span id="L458"><span class="lineNum">     458</span> <span class="tlaGNC">         100 :                 blob_size = layout.header_size;</span></span>
 <span id="L459"><span class="lineNum">     459</span> <span class="tlaGNC">         100 :                 memcpy(blob, mainchain_data.data(), blob_size);</span></span>
 <span id="L460"><span class="lineNum">     460</span>              : </span>
 <span id="L461"><span class="lineNum">     461</span> <span class="tlaGNC">         100 :                 const uint8_t* miner_tx = mainchain_data.data() + layout.header_size;</span></span>
@@ -560,8 +560,8 @@
 <span id="L498"><span class="lineNum">     498</span> <span class="tlaGNC">         100 :         }</span></span>
 <span id="L499"><span class="lineNum">     499</span>              : </span>
 <span id="L500"><span class="lineNum">     500</span>              :         // +1 for coinbase tx</span>
-<span id="L501"><span class="lineNum">     501</span> <span class="tlaUNC tlaBgUNC">           0 :         const uint64_t count = m_transactions.size() + 1;</span></span>
-<span id="L502"><span class="lineNum">     502</span> <span class="tlaGNC tlaBgGNC">         104 :         writeVarint(count, [&amp;blob, &amp;blob_size](uint8_t b) { blob[blob_size++] = b; });</span></span>
+<span id="L501"><span class="lineNum">     501</span> <span class="tlaUNC">           0 :         const uint64_t count = m_transactions.size() + 1;</span></span>
+<span id="L502"><span class="lineNum">     502</span> <span class="tlaGNC">         104 :         writeVarint(count, [&amp;blob, &amp;blob_size](uint8_t b) { blob[blob_size++] = b; });</span></span>
 <span id="L503"><span class="lineNum">     503</span>              : </span>
 <span id="L504"><span class="lineNum">     504</span>              :         // cppcheck-suppress danglingLifetime</span>
 <span id="L505"><span class="lineNum">     505</span> <span class="tlaGNC">         100 :         hashing_blob.assign(blob, blob + blob_size);</span></span>
@@ -584,15 +584,15 @@
 <span id="L522"><span class="lineNum">     522</span>              : </span>
 <span id="L523"><span class="lineNum">     523</span> <span class="tlaGNC">         184 :                 hash d_e;</span></span>
 <span id="L524"><span class="lineNum">     524</span> <span class="tlaGNC">         184 :                 if (!gen_eph_privkey(anchor, h, w, d_e)) {</span></span>
-<span id="L525"><span class="lineNum">     525</span> <span class="tlaUNC tlaBgUNC">           0 :                         return 0;</span></span>
+<span id="L525"><span class="lineNum">     525</span> <span class="tlaUNC">           0 :                         return 0;</span></span>
 <span id="L526"><span class="lineNum">     526</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L527"><span class="lineNum">     527</span>              : </span>
-<span id="L528"><span class="lineNum">     528</span> <span class="tlaGNC tlaBgGNC">         184 :                 hash s_sr;</span></span>
+<span id="L528"><span class="lineNum">     528</span> <span class="tlaGNC">         184 :                 hash s_sr;</span></span>
 <span id="L529"><span class="lineNum">     529</span> <span class="tlaGNC">         184 :                 if (!gen_sender_receiver_secret(d_e, K_v, s_sr)) {</span></span>
-<span id="L530"><span class="lineNum">     530</span> <span class="tlaUNC tlaBgUNC">           0 :                         return 0;</span></span>
+<span id="L530"><span class="lineNum">     530</span> <span class="tlaUNC">           0 :                         return 0;</span></span>
 <span id="L531"><span class="lineNum">     531</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L532"><span class="lineNum">     532</span>              : </span>
-<span id="L533"><span class="lineNum">     533</span> <span class="tlaGNC tlaBgGNC">         356 :                 for (const coinbase_tx_output&amp; o : m_carrotOutputs) {</span></span>
+<span id="L533"><span class="lineNum">     533</span> <span class="tlaGNC">         356 :                 for (const coinbase_tx_output&amp; o : m_carrotOutputs) {</span></span>
 <span id="L534"><span class="lineNum">     534</span> <span class="tlaGNC">         356 :                         if (gen_view_tag(s_sr, h, o.onetime_address) == o.vt) {</span></span>
 <span id="L535"><span class="lineNum">     535</span> <span class="tlaGNC">          82 :                                 const hash s_sr_ctx = gen_contextualized_sender_receiver_secret(s_sr, o.eph_pub_key, h);</span></span>
 <span id="L536"><span class="lineNum">     536</span> <span class="tlaGNC">          82 :                                 const hash k_g = gen_sender_extension_g(s_sr_ctx, o.amount, K_s);</span></span>

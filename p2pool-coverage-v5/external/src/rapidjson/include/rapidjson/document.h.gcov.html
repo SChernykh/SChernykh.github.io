@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../../../../index.html">top level</a> - <a href="index.html">external/src/rapidjson/include/rapidjson</a> - document.h<span style="font-size: 80%;"> (source / <a href="document.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory external/src/rapidjson/include/rapidjson">external/src/rapidjson/include/rapidjson</a> - document.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">37.2&nbsp;%</td>
-            <td class="headerCovTableEntry">148</td>
-            <td class="headerCovTableEntry">55</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../../../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -299,7 +299,7 @@
 <span id="L237"><span class="lineNum">     237</span>              :             constructor effectively defines a regular copy-constructor.</span>
 <span id="L238"><span class="lineNum">     238</span>              :             Otherwise, the copy constructor is implicitly defined.</span>
 <span id="L239"><span class="lineNum">     239</span>              :     */</span>
-<span id="L240"><span class="lineNum">     240</span> <span class="tlaUNC tlaBgUNC">           0 :     GenericMemberIterator(const NonConstIterator &amp; it) : ptr_(it.ptr_) {}</span></span>
+<span id="L240"><span class="lineNum">     240</span> <span class="tlaUNC">           0 :     GenericMemberIterator(const NonConstIterator &amp; it) : ptr_(it.ptr_) {}</span></span>
 <span id="L241"><span class="lineNum">     241</span>              :     Iterator&amp; operator=(const NonConstIterator &amp; it) { ptr_ = it.ptr_; return *this; }</span>
 <span id="L242"><span class="lineNum">     242</span>              : </span>
 <span id="L243"><span class="lineNum">     243</span>              :     //! @name stepping</span>
@@ -322,7 +322,7 @@
 <span id="L260"><span class="lineNum">     260</span>              :     //! @name relations</span>
 <span id="L261"><span class="lineNum">     261</span>              :     //@{</span>
 <span id="L262"><span class="lineNum">     262</span> <span class="tlaUNC">           0 :     template &lt;bool Const_&gt; bool operator==(const GenericMemberIterator&lt;Const_, Encoding, Allocator&gt;&amp; that) const { return ptr_ == that.ptr_; }</span></span>
-<span id="L263"><span class="lineNum">     263</span> <span class="tlaGNC tlaBgGNC">          28 :     template &lt;bool Const_&gt; bool operator!=(const GenericMemberIterator&lt;Const_, Encoding, Allocator&gt;&amp; that) const { return ptr_ != that.ptr_; }</span></span>
+<span id="L263"><span class="lineNum">     263</span> <span class="tlaGNC">          28 :     template &lt;bool Const_&gt; bool operator!=(const GenericMemberIterator&lt;Const_, Encoding, Allocator&gt;&amp; that) const { return ptr_ != that.ptr_; }</span></span>
 <span id="L264"><span class="lineNum">     264</span>              :     template &lt;bool Const_&gt; bool operator&lt;=(const GenericMemberIterator&lt;Const_, Encoding, Allocator&gt;&amp; that) const { return ptr_ &lt;= that.ptr_; }</span>
 <span id="L265"><span class="lineNum">     265</span>              :     template &lt;bool Const_&gt; bool operator&gt;=(const GenericMemberIterator&lt;Const_, Encoding, Allocator&gt;&amp; that) const { return ptr_ &gt;= that.ptr_; }</span>
 <span id="L266"><span class="lineNum">     266</span>              :     template &lt;bool Const_&gt; bool operator&lt; (const GenericMemberIterator&lt;Const_, Encoding, Allocator&gt;&amp; that) const { return ptr_ &lt; that.ptr_; }</span>
@@ -789,8 +789,8 @@
 <span id="L727"><span class="lineNum">     727</span>              : </span>
 <span id="L728"><span class="lineNum">     728</span>              :         // Use ShortString to store empty string.</span>
 <span id="L729"><span class="lineNum">     729</span> <span class="tlaGNC">          14 :         if (type == kStringType)</span></span>
-<span id="L730"><span class="lineNum">     730</span> <span class="tlaUNC tlaBgUNC">           0 :             data_.ss.SetLength(0);</span></span>
-<span id="L731"><span class="lineNum">     731</span> <span class="tlaGNC tlaBgGNC">          14 :     }</span></span>
+<span id="L730"><span class="lineNum">     730</span> <span class="tlaUNC">           0 :             data_.ss.SetLength(0);</span></span>
+<span id="L731"><span class="lineNum">     731</span> <span class="tlaGNC">          14 :     }</span></span>
 <span id="L732"><span class="lineNum">     732</span>              : </span>
 <span id="L733"><span class="lineNum">     733</span>              :     //! Explicit copy constructor (with allocator)</span>
 <span id="L734"><span class="lineNum">     734</span>              :     /*! Creates a copy of a Value by using the given Allocator</span>
@@ -844,7 +844,7 @@
 <span id="L782"><span class="lineNum">     782</span>              : #else</span>
 <span id="L783"><span class="lineNum">     783</span>              :     explicit GenericValue(bool b) RAPIDJSON_NOEXCEPT</span>
 <span id="L784"><span class="lineNum">     784</span>              : #endif</span>
-<span id="L785"><span class="lineNum">     785</span> <span class="tlaUNC tlaBgUNC">           0 :         : data_() {</span></span>
+<span id="L785"><span class="lineNum">     785</span> <span class="tlaUNC">           0 :         : data_() {</span></span>
 <span id="L786"><span class="lineNum">     786</span>              :             // safe-guard against failing SFINAE</span>
 <span id="L787"><span class="lineNum">     787</span> <span class="tlaUNC">           0 :             RAPIDJSON_STATIC_ASSERT((internal::IsSame&lt;bool,T&gt;::Value));</span></span>
 <span id="L788"><span class="lineNum">     788</span> <span class="tlaUNC">           0 :             data_.f.flags = b ? kTrueFlag : kFalseFlag;</span></span>
@@ -899,7 +899,7 @@
 <span id="L837"><span class="lineNum">     837</span> <span class="tlaUNC">           0 :     GenericValue(const Ch* s, SizeType length) RAPIDJSON_NOEXCEPT : data_() { SetStringRaw(StringRef(s, length)); }</span></span>
 <span id="L838"><span class="lineNum">     838</span>              : </span>
 <span id="L839"><span class="lineNum">     839</span>              :     //! Constructor for constant string (i.e. do not make a copy of string)</span>
-<span id="L840"><span class="lineNum">     840</span> <span class="tlaGNC tlaBgGNC">          14 :     explicit GenericValue(StringRefType s) RAPIDJSON_NOEXCEPT : data_() { SetStringRaw(s); }</span></span>
+<span id="L840"><span class="lineNum">     840</span> <span class="tlaGNC">          14 :     explicit GenericValue(StringRefType s) RAPIDJSON_NOEXCEPT : data_() { SetStringRaw(s); }</span></span>
 <span id="L841"><span class="lineNum">     841</span>              : </span>
 <span id="L842"><span class="lineNum">     842</span>              :     //! Constructor for copy-string (i.e. do make a copy of string)</span>
 <span id="L843"><span class="lineNum">     843</span> <span class="tlaGNC">          28 :     GenericValue(const Ch* s, SizeType length, Allocator&amp; allocator) : data_() { SetStringRaw(StringRef(s, length), allocator); }</span></span>
@@ -943,7 +943,7 @@
 <span id="L881"><span class="lineNum">     881</span>              :         // With RAPIDJSON_USE_MEMBERSMAP, the maps need to be destroyed to release</span>
 <span id="L882"><span class="lineNum">     882</span>              :         // their Allocator if it's refcounted (e.g. MemoryPoolAllocator).</span>
 <span id="L883"><span class="lineNum">     883</span> <span class="tlaGNC">          70 :         if (Allocator::kNeedFree || (RAPIDJSON_USE_MEMBERSMAP+0 &amp;&amp;</span></span>
-<span id="L884"><span class="lineNum">     884</span> <span class="tlaUNC tlaBgUNC">           0 :                                      internal::IsRefCounted&lt;Allocator&gt;::Value)) {</span></span>
+<span id="L884"><span class="lineNum">     884</span> <span class="tlaUNC">           0 :                                      internal::IsRefCounted&lt;Allocator&gt;::Value)) {</span></span>
 <span id="L885"><span class="lineNum">     885</span> <span class="tlaUNC">           0 :             switch(data_.f.flags) {</span></span>
 <span id="L886"><span class="lineNum">     886</span> <span class="tlaUNC">           0 :             case kArrayFlag:</span></span>
 <span id="L887"><span class="lineNum">     887</span> <span class="tlaUNC">           0 :                 {</span></span>
@@ -970,7 +970,7 @@
 <span id="L908"><span class="lineNum">     908</span> <span class="tlaUNC">           0 :                 break;  // Do nothing for other types.</span></span>
 <span id="L909"><span class="lineNum">     909</span> <span class="tlaUNC">           0 :             }</span></span>
 <span id="L910"><span class="lineNum">     910</span> <span class="tlaUNC">           0 :         }</span></span>
-<span id="L911"><span class="lineNum">     911</span> <span class="tlaGNC tlaBgGNC">          70 :     }</span></span>
+<span id="L911"><span class="lineNum">     911</span> <span class="tlaGNC">          70 :     }</span></span>
 <span id="L912"><span class="lineNum">     912</span>              : </span>
 <span id="L913"><span class="lineNum">     913</span>              :     //@}</span>
 <span id="L914"><span class="lineNum">     914</span>              : </span>
@@ -1174,16 +1174,16 @@
 <span id="L1112"><span class="lineNum">    1112</span>              :     bool IsNull()   const { return data_.f.flags == kNullFlag; }</span>
 <span id="L1113"><span class="lineNum">    1113</span>              :     bool IsFalse()  const { return data_.f.flags == kFalseFlag; }</span>
 <span id="L1114"><span class="lineNum">    1114</span>              :     bool IsTrue()   const { return data_.f.flags == kTrueFlag; }</span>
-<span id="L1115"><span class="lineNum">    1115</span> <span class="tlaUNC tlaBgUNC">           0 :     bool IsBool()   const { return (data_.f.flags &amp; kBoolFlag) != 0; }</span></span>
-<span id="L1116"><span class="lineNum">    1116</span> <span class="tlaGNC tlaBgGNC">          14 :     bool IsObject() const { return data_.f.flags == kObjectFlag; }</span></span>
-<span id="L1117"><span class="lineNum">    1117</span> <span class="tlaUNC tlaBgUNC">           0 :     bool IsArray()  const { return data_.f.flags == kArrayFlag; }</span></span>
+<span id="L1115"><span class="lineNum">    1115</span> <span class="tlaUNC">           0 :     bool IsBool()   const { return (data_.f.flags &amp; kBoolFlag) != 0; }</span></span>
+<span id="L1116"><span class="lineNum">    1116</span> <span class="tlaGNC">          14 :     bool IsObject() const { return data_.f.flags == kObjectFlag; }</span></span>
+<span id="L1117"><span class="lineNum">    1117</span> <span class="tlaUNC">           0 :     bool IsArray()  const { return data_.f.flags == kArrayFlag; }</span></span>
 <span id="L1118"><span class="lineNum">    1118</span>              :     bool IsNumber() const { return (data_.f.flags &amp; kNumberFlag) != 0; }</span>
 <span id="L1119"><span class="lineNum">    1119</span>              :     bool IsInt()    const { return (data_.f.flags &amp; kIntFlag) != 0; }</span>
 <span id="L1120"><span class="lineNum">    1120</span> <span class="tlaUNC">           0 :     bool IsUint()   const { return (data_.f.flags &amp; kUintFlag) != 0; }</span></span>
 <span id="L1121"><span class="lineNum">    1121</span>              :     bool IsInt64()  const { return (data_.f.flags &amp; kInt64Flag) != 0; }</span>
 <span id="L1122"><span class="lineNum">    1122</span> <span class="tlaUNC">           0 :     bool IsUint64() const { return (data_.f.flags &amp; kUint64Flag) != 0; }</span></span>
 <span id="L1123"><span class="lineNum">    1123</span>              :     bool IsDouble() const { return (data_.f.flags &amp; kDoubleFlag) != 0; }</span>
-<span id="L1124"><span class="lineNum">    1124</span> <span class="tlaGNC tlaBgGNC">          14 :     bool IsString() const { return (data_.f.flags &amp; kStringFlag) != 0; }</span></span>
+<span id="L1124"><span class="lineNum">    1124</span> <span class="tlaGNC">          14 :     bool IsString() const { return (data_.f.flags &amp; kStringFlag) != 0; }</span></span>
 <span id="L1125"><span class="lineNum">    1125</span>              : </span>
 <span id="L1126"><span class="lineNum">    1126</span>              :     // Checks whether a number can be losslessly converted to a double.</span>
 <span id="L1127"><span class="lineNum">    1127</span>              :     bool IsLosslessDouble() const {</span>
@@ -1235,7 +1235,7 @@
 <span id="L1173"><span class="lineNum">    1173</span>              :     //!@name Bool</span>
 <span id="L1174"><span class="lineNum">    1174</span>              :     //@{</span>
 <span id="L1175"><span class="lineNum">    1175</span>              : </span>
-<span id="L1176"><span class="lineNum">    1176</span> <span class="tlaUNC tlaBgUNC">           0 :     bool GetBool() const { RAPIDJSON_ASSERT(IsBool()); return data_.f.flags == kTrueFlag; }</span></span>
+<span id="L1176"><span class="lineNum">    1176</span> <span class="tlaUNC">           0 :     bool GetBool() const { RAPIDJSON_ASSERT(IsBool()); return data_.f.flags == kTrueFlag; }</span></span>
 <span id="L1177"><span class="lineNum">    1177</span>              :     //!&lt; Set boolean value</span>
 <span id="L1178"><span class="lineNum">    1178</span>              :     /*! \post IsBool() == true */</span>
 <span id="L1179"><span class="lineNum">    1179</span>              :     GenericValue&amp; SetBool(bool b) { this-&gt;~GenericValue(); new (this) GenericValue(b); return *this; }</span>
@@ -1333,7 +1333,7 @@
 <span id="L1271"><span class="lineNum">    1271</span> <span class="tlaUNC">           0 :     ConstMemberIterator MemberEnd() const   { RAPIDJSON_ASSERT(IsObject()); return ConstMemberIterator(GetMembersPointer() + data_.o.size); }</span></span>
 <span id="L1272"><span class="lineNum">    1272</span>              :     //! Member iterator</span>
 <span id="L1273"><span class="lineNum">    1273</span>              :     /*! \pre IsObject() == true */</span>
-<span id="L1274"><span class="lineNum">    1274</span> <span class="tlaGNC tlaBgGNC">          14 :     MemberIterator MemberBegin()            { RAPIDJSON_ASSERT(IsObject()); return MemberIterator(GetMembersPointer()); }</span></span>
+<span id="L1274"><span class="lineNum">    1274</span> <span class="tlaGNC">          14 :     MemberIterator MemberBegin()            { RAPIDJSON_ASSERT(IsObject()); return MemberIterator(GetMembersPointer()); }</span></span>
 <span id="L1275"><span class="lineNum">    1275</span>              :     //! \em Past-the-end member iterator</span>
 <span id="L1276"><span class="lineNum">    1276</span>              :     /*! \pre IsObject() == true */</span>
 <span id="L1277"><span class="lineNum">    1277</span> <span class="tlaGNC">          28 :     MemberIterator MemberEnd()              { RAPIDJSON_ASSERT(IsObject()); return MemberIterator(GetMembersPointer() + data_.o.size); }</span></span>
@@ -1358,7 +1358,7 @@
 <span id="L1296"><span class="lineNum">    1296</span>              :         \note It is better to use FindMember() directly if you need the obtain the value as well.</span>
 <span id="L1297"><span class="lineNum">    1297</span>              :         \note Linear time complexity.</span>
 <span id="L1298"><span class="lineNum">    1298</span>              :     */</span>
-<span id="L1299"><span class="lineNum">    1299</span> <span class="tlaUNC tlaBgUNC">           0 :     bool HasMember(const Ch* name) const { return FindMember(name) != MemberEnd(); }</span></span>
+<span id="L1299"><span class="lineNum">    1299</span> <span class="tlaUNC">           0 :     bool HasMember(const Ch* name) const { return FindMember(name) != MemberEnd(); }</span></span>
 <span id="L1300"><span class="lineNum">    1300</span>              : </span>
 <span id="L1301"><span class="lineNum">    1301</span>              : #if RAPIDJSON_HAS_STDSTRING</span>
 <span id="L1302"><span class="lineNum">    1302</span>              :     //! Check whether a member exists in the object with string object.</span>
@@ -1396,12 +1396,12 @@
 <span id="L1334"><span class="lineNum">    1334</span>              :             \c std::map, this has been changed to MemberEnd() now.</span>
 <span id="L1335"><span class="lineNum">    1335</span>              :         \note Linear time complexity.</span>
 <span id="L1336"><span class="lineNum">    1336</span>              :     */</span>
-<span id="L1337"><span class="lineNum">    1337</span> <span class="tlaGNC tlaBgGNC">          14 :     MemberIterator FindMember(const Ch* name) {</span></span>
+<span id="L1337"><span class="lineNum">    1337</span> <span class="tlaGNC">          14 :     MemberIterator FindMember(const Ch* name) {</span></span>
 <span id="L1338"><span class="lineNum">    1338</span> <span class="tlaGNC">          14 :         GenericValue n(StringRef(name));</span></span>
 <span id="L1339"><span class="lineNum">    1339</span> <span class="tlaGNC">          14 :         return FindMember(n);</span></span>
 <span id="L1340"><span class="lineNum">    1340</span> <span class="tlaGNC">          14 :     }</span></span>
 <span id="L1341"><span class="lineNum">    1341</span>              : </span>
-<span id="L1342"><span class="lineNum">    1342</span> <span class="tlaUNC tlaBgUNC">           0 :     ConstMemberIterator FindMember(const Ch* name) const { return const_cast&lt;GenericValue&amp;&gt;(*this).FindMember(name); }</span></span>
+<span id="L1342"><span class="lineNum">    1342</span> <span class="tlaUNC">           0 :     ConstMemberIterator FindMember(const Ch* name) const { return const_cast&lt;GenericValue&amp;&gt;(*this).FindMember(name); }</span></span>
 <span id="L1343"><span class="lineNum">    1343</span>              : </span>
 <span id="L1344"><span class="lineNum">    1344</span>              :     //! Find member by name.</span>
 <span id="L1345"><span class="lineNum">    1345</span>              :     /*!</span>
@@ -1417,7 +1417,7 @@
 <span id="L1355"><span class="lineNum">    1355</span>              :         \note Linear time complexity.</span>
 <span id="L1356"><span class="lineNum">    1356</span>              :     */</span>
 <span id="L1357"><span class="lineNum">    1357</span>              :     template &lt;typename SourceAllocator&gt;</span>
-<span id="L1358"><span class="lineNum">    1358</span> <span class="tlaGNC tlaBgGNC">          14 :     MemberIterator FindMember(const GenericValue&lt;Encoding, SourceAllocator&gt;&amp; name) {</span></span>
+<span id="L1358"><span class="lineNum">    1358</span> <span class="tlaGNC">          14 :     MemberIterator FindMember(const GenericValue&lt;Encoding, SourceAllocator&gt;&amp; name) {</span></span>
 <span id="L1359"><span class="lineNum">    1359</span> <span class="tlaGNC">          14 :         RAPIDJSON_ASSERT(IsObject());</span></span>
 <span id="L1360"><span class="lineNum">    1360</span> <span class="tlaGNC">          14 :         RAPIDJSON_ASSERT(name.IsString());</span></span>
 <span id="L1361"><span class="lineNum">    1361</span> <span class="tlaGNC">          14 :         return DoFindMember(name);</span></span>
@@ -1702,7 +1702,7 @@
 <span id="L1640"><span class="lineNum">    1640</span>              :     GenericValue&amp; SetArray() { this-&gt;~GenericValue(); new (this) GenericValue(kArrayType); return *this; }</span>
 <span id="L1641"><span class="lineNum">    1641</span>              : </span>
 <span id="L1642"><span class="lineNum">    1642</span>              :     //! Get the number of elements in array.</span>
-<span id="L1643"><span class="lineNum">    1643</span> <span class="tlaUNC tlaBgUNC">           0 :     SizeType Size() const { RAPIDJSON_ASSERT(IsArray()); return data_.a.size; }</span></span>
+<span id="L1643"><span class="lineNum">    1643</span> <span class="tlaUNC">           0 :     SizeType Size() const { RAPIDJSON_ASSERT(IsArray()); return data_.a.size; }</span></span>
 <span id="L1644"><span class="lineNum">    1644</span>              : </span>
 <span id="L1645"><span class="lineNum">    1645</span>              :     //! Get the capacity of array.</span>
 <span id="L1646"><span class="lineNum">    1646</span>              :     SizeType Capacity() const { RAPIDJSON_ASSERT(IsArray()); return data_.a.capacity; }</span>
@@ -1912,7 +1912,7 @@
 <span id="L1850"><span class="lineNum">    1850</span>              :     //!@name String</span>
 <span id="L1851"><span class="lineNum">    1851</span>              :     //@{</span>
 <span id="L1852"><span class="lineNum">    1852</span>              : </span>
-<span id="L1853"><span class="lineNum">    1853</span> <span class="tlaGNC tlaBgGNC">          42 :     const Ch* GetString() const { RAPIDJSON_ASSERT(IsString()); return DataString(data_); }</span></span>
+<span id="L1853"><span class="lineNum">    1853</span> <span class="tlaGNC">          42 :     const Ch* GetString() const { RAPIDJSON_ASSERT(IsString()); return DataString(data_); }</span></span>
 <span id="L1854"><span class="lineNum">    1854</span>              : </span>
 <span id="L1855"><span class="lineNum">    1855</span>              :     //! Get the length of string.</span>
 <span id="L1856"><span class="lineNum">    1856</span>              :     /*! Since rapidjson permits &quot;\\u0000&quot; in the json string, strlen(v.GetString()) may not equal to v.GetStringLength().</span>
@@ -2173,11 +2173,11 @@
 <span id="L2111"><span class="lineNum">    2111</span> <span class="tlaGNC">          28 :         return (data.f.flags &amp; kInlineStrFlag) ? data.ss.GetLength() : data.s.length;</span></span>
 <span id="L2112"><span class="lineNum">    2112</span> <span class="tlaGNC">          28 :     }</span></span>
 <span id="L2113"><span class="lineNum">    2113</span>              : </span>
-<span id="L2114"><span class="lineNum">    2114</span> <span class="tlaUNC tlaBgUNC">           0 :     RAPIDJSON_FORCEINLINE const Ch* GetStringPointer() const { return RAPIDJSON_GETPOINTER(Ch, data_.s.str); }</span></span>
-<span id="L2115"><span class="lineNum">    2115</span> <span class="tlaGNC tlaBgGNC">          26 :     RAPIDJSON_FORCEINLINE const Ch* SetStringPointer(const Ch* str) { return RAPIDJSON_SETPOINTER(Ch, data_.s.str, str); }</span></span>
-<span id="L2116"><span class="lineNum">    2116</span> <span class="tlaUNC tlaBgUNC">           0 :     RAPIDJSON_FORCEINLINE GenericValue* GetElementsPointer() const { return RAPIDJSON_GETPOINTER(GenericValue, data_.a.elements); }</span></span>
+<span id="L2114"><span class="lineNum">    2114</span> <span class="tlaUNC">           0 :     RAPIDJSON_FORCEINLINE const Ch* GetStringPointer() const { return RAPIDJSON_GETPOINTER(Ch, data_.s.str); }</span></span>
+<span id="L2115"><span class="lineNum">    2115</span> <span class="tlaGNC">          26 :     RAPIDJSON_FORCEINLINE const Ch* SetStringPointer(const Ch* str) { return RAPIDJSON_SETPOINTER(Ch, data_.s.str, str); }</span></span>
+<span id="L2116"><span class="lineNum">    2116</span> <span class="tlaUNC">           0 :     RAPIDJSON_FORCEINLINE GenericValue* GetElementsPointer() const { return RAPIDJSON_GETPOINTER(GenericValue, data_.a.elements); }</span></span>
 <span id="L2117"><span class="lineNum">    2117</span> <span class="tlaUNC">           0 :     RAPIDJSON_FORCEINLINE GenericValue* SetElementsPointer(GenericValue* elements) { return RAPIDJSON_SETPOINTER(GenericValue, data_.a.elements, elements); }</span></span>
-<span id="L2118"><span class="lineNum">    2118</span> <span class="tlaGNC tlaBgGNC">          42 :     RAPIDJSON_FORCEINLINE Member* GetMembersPointer() const { return RAPIDJSON_GETPOINTER(Member, data_.o.members); }</span></span>
+<span id="L2118"><span class="lineNum">    2118</span> <span class="tlaGNC">          42 :     RAPIDJSON_FORCEINLINE Member* GetMembersPointer() const { return RAPIDJSON_GETPOINTER(Member, data_.o.members); }</span></span>
 <span id="L2119"><span class="lineNum">    2119</span> <span class="tlaGNC">          14 :     RAPIDJSON_FORCEINLINE Member* SetMembersPointer(Member* members) { return RAPIDJSON_SETPOINTER(Member, data_.o.members, members); }</span></span>
 <span id="L2120"><span class="lineNum">    2120</span>              : </span>
 <span id="L2121"><span class="lineNum">    2121</span>              : #if RAPIDJSON_USE_MEMBERSMAP</span>
@@ -2355,7 +2355,7 @@
 <span id="L2293"><span class="lineNum">    2293</span>              :         data_.o.size = 0;</span>
 <span id="L2294"><span class="lineNum">    2294</span>              :     }</span>
 <span id="L2295"><span class="lineNum">    2295</span>              : </span>
-<span id="L2296"><span class="lineNum">    2296</span> <span class="tlaUNC tlaBgUNC">           0 :     void DoFreeMembers() {</span></span>
+<span id="L2296"><span class="lineNum">    2296</span> <span class="tlaUNC">           0 :     void DoFreeMembers() {</span></span>
 <span id="L2297"><span class="lineNum">    2297</span> <span class="tlaUNC">           0 :         for (MemberIterator m = MemberBegin(); m != MemberEnd(); ++m)</span></span>
 <span id="L2298"><span class="lineNum">    2298</span> <span class="tlaUNC">           0 :             m-&gt;~Member();</span></span>
 <span id="L2299"><span class="lineNum">    2299</span> <span class="tlaUNC">           0 :         Allocator::Free(GetMembersPointer());</span></span>
@@ -2474,7 +2474,7 @@
 <span id="L2412"><span class="lineNum">    2412</span> <span class="tlaUNC">           0 :     }</span></span>
 <span id="L2413"><span class="lineNum">    2413</span>              : </span>
 <span id="L2414"><span class="lineNum">    2414</span>              :     //! Initialize this value as object with initial data, without calling destructor.</span>
-<span id="L2415"><span class="lineNum">    2415</span> <span class="tlaGNC tlaBgGNC">          14 :     void SetObjectRaw(Member* members, SizeType count, Allocator&amp; allocator) {</span></span>
+<span id="L2415"><span class="lineNum">    2415</span> <span class="tlaGNC">          14 :     void SetObjectRaw(Member* members, SizeType count, Allocator&amp; allocator) {</span></span>
 <span id="L2416"><span class="lineNum">    2416</span> <span class="tlaGNC">          14 :         data_.f.flags = kObjectFlag;</span></span>
 <span id="L2417"><span class="lineNum">    2417</span> <span class="tlaGNC">          14 :         if (count) {</span></span>
 <span id="L2418"><span class="lineNum">    2418</span> <span class="tlaGNC">          14 :             Member* m = DoAllocMembers(count, allocator);</span></span>
@@ -2488,9 +2488,9 @@
 <span id="L2426"><span class="lineNum">    2426</span>              :             }</span>
 <span id="L2427"><span class="lineNum">    2427</span>              : #endif</span>
 <span id="L2428"><span class="lineNum">    2428</span> <span class="tlaGNC">          14 :         }</span></span>
-<span id="L2429"><span class="lineNum">    2429</span> <span class="tlaUNC tlaBgUNC">           0 :         else</span></span>
+<span id="L2429"><span class="lineNum">    2429</span> <span class="tlaUNC">           0 :         else</span></span>
 <span id="L2430"><span class="lineNum">    2430</span> <span class="tlaUNC">           0 :             SetMembersPointer(0);</span></span>
-<span id="L2431"><span class="lineNum">    2431</span> <span class="tlaGNC tlaBgGNC">          14 :         data_.o.size = data_.o.capacity = count;</span></span>
+<span id="L2431"><span class="lineNum">    2431</span> <span class="tlaGNC">          14 :         data_.o.size = data_.o.capacity = count;</span></span>
 <span id="L2432"><span class="lineNum">    2432</span> <span class="tlaGNC">          14 :     }</span></span>
 <span id="L2433"><span class="lineNum">    2433</span>              : </span>
 <span id="L2434"><span class="lineNum">    2434</span>              :     //! Initialize this value as constant string, without calling destructor.</span>
@@ -2721,7 +2721,7 @@
 <span id="L2659"><span class="lineNum">    2659</span>              :         \return The document itself for fluent API.</span>
 <span id="L2660"><span class="lineNum">    2660</span>              :     */</span>
 <span id="L2661"><span class="lineNum">    2661</span>              :     template &lt;unsigned parseFlags, typename InputStream&gt;</span>
-<span id="L2662"><span class="lineNum">    2662</span> <span class="tlaUNC tlaBgUNC">           0 :     GenericDocument&amp; ParseStream(InputStream&amp; is) {</span></span>
+<span id="L2662"><span class="lineNum">    2662</span> <span class="tlaUNC">           0 :     GenericDocument&amp; ParseStream(InputStream&amp; is) {</span></span>
 <span id="L2663"><span class="lineNum">    2663</span> <span class="tlaUNC">           0 :         return ParseStream&lt;parseFlags, Encoding, InputStream&gt;(is);</span></span>
 <span id="L2664"><span class="lineNum">    2664</span> <span class="tlaUNC">           0 :     }</span></span>
 <span id="L2665"><span class="lineNum">    2665</span>              : </span>
@@ -2768,7 +2768,7 @@
 <span id="L2706"><span class="lineNum">    2706</span>              :         \param str Read-only zero-terminated string to be parsed.</span>
 <span id="L2707"><span class="lineNum">    2707</span>              :     */</span>
 <span id="L2708"><span class="lineNum">    2708</span>              :     template &lt;unsigned parseFlags, typename SourceEncoding&gt;</span>
-<span id="L2709"><span class="lineNum">    2709</span> <span class="tlaGNC tlaBgGNC">          14 :     GenericDocument&amp; Parse(const typename SourceEncoding::Ch* str) {</span></span>
+<span id="L2709"><span class="lineNum">    2709</span> <span class="tlaGNC">          14 :     GenericDocument&amp; Parse(const typename SourceEncoding::Ch* str) {</span></span>
 <span id="L2710"><span class="lineNum">    2710</span> <span class="tlaGNC">          14 :         RAPIDJSON_ASSERT(!(parseFlags &amp; kParseInsituFlag));</span></span>
 <span id="L2711"><span class="lineNum">    2711</span> <span class="tlaGNC">          14 :         GenericStringStream&lt;SourceEncoding&gt; s(str);</span></span>
 <span id="L2712"><span class="lineNum">    2712</span> <span class="tlaGNC">          14 :         return ParseStream&lt;parseFlags, SourceEncoding&gt;(s);</span></span>
@@ -2791,7 +2791,7 @@
 <span id="L2729"><span class="lineNum">    2729</span> <span class="tlaGNC">          14 :     }</span></span>
 <span id="L2730"><span class="lineNum">    2730</span>              : </span>
 <span id="L2731"><span class="lineNum">    2731</span>              :     template &lt;unsigned parseFlags, typename SourceEncoding&gt;</span>
-<span id="L2732"><span class="lineNum">    2732</span> <span class="tlaUNC tlaBgUNC">           0 :     GenericDocument&amp; Parse(const typename SourceEncoding::Ch* str, size_t length) {</span></span>
+<span id="L2732"><span class="lineNum">    2732</span> <span class="tlaUNC">           0 :     GenericDocument&amp; Parse(const typename SourceEncoding::Ch* str, size_t length) {</span></span>
 <span id="L2733"><span class="lineNum">    2733</span> <span class="tlaUNC">           0 :         RAPIDJSON_ASSERT(!(parseFlags &amp; kParseInsituFlag));</span></span>
 <span id="L2734"><span class="lineNum">    2734</span> <span class="tlaUNC">           0 :         MemoryStream ms(reinterpret_cast&lt;const char*&gt;(str), length * sizeof(typename SourceEncoding::Ch));</span></span>
 <span id="L2735"><span class="lineNum">    2735</span> <span class="tlaUNC">           0 :         EncodedInputStream&lt;SourceEncoding, MemoryStream&gt; is(ms);</span></span>
@@ -2855,7 +2855,7 @@
 <span id="L2793"><span class="lineNum">    2793</span>              :     //!@}</span>
 <span id="L2794"><span class="lineNum">    2794</span>              : </span>
 <span id="L2795"><span class="lineNum">    2795</span>              :     //! Get the allocator of this document.</span>
-<span id="L2796"><span class="lineNum">    2796</span> <span class="tlaGNC tlaBgGNC">          42 :     Allocator&amp; GetAllocator() {</span></span>
+<span id="L2796"><span class="lineNum">    2796</span> <span class="tlaGNC">          42 :     Allocator&amp; GetAllocator() {</span></span>
 <span id="L2797"><span class="lineNum">    2797</span> <span class="tlaGNC">          42 :         RAPIDJSON_ASSERT(allocator_);</span></span>
 <span id="L2798"><span class="lineNum">    2798</span> <span class="tlaGNC">          42 :         return *allocator_;</span></span>
 <span id="L2799"><span class="lineNum">    2799</span> <span class="tlaGNC">          42 :     }</span></span>
@@ -2880,7 +2880,7 @@
 <span id="L2818"><span class="lineNum">    2818</span>              : </span>
 <span id="L2819"><span class="lineNum">    2819</span>              : public:</span>
 <span id="L2820"><span class="lineNum">    2820</span>              :     // Implementation of Handler</span>
-<span id="L2821"><span class="lineNum">    2821</span> <span class="tlaUNC tlaBgUNC">           0 :     bool Null() { new (stack_.template Push&lt;ValueType&gt;()) ValueType(); return true; }</span></span>
+<span id="L2821"><span class="lineNum">    2821</span> <span class="tlaUNC">           0 :     bool Null() { new (stack_.template Push&lt;ValueType&gt;()) ValueType(); return true; }</span></span>
 <span id="L2822"><span class="lineNum">    2822</span> <span class="tlaUNC">           0 :     bool Bool(bool b) { new (stack_.template Push&lt;ValueType&gt;()) ValueType(b); return true; }</span></span>
 <span id="L2823"><span class="lineNum">    2823</span> <span class="tlaUNC">           0 :     bool Int(int i) { new (stack_.template Push&lt;ValueType&gt;()) ValueType(i); return true; }</span></span>
 <span id="L2824"><span class="lineNum">    2824</span> <span class="tlaUNC">           0 :     bool Uint(unsigned i) { new (stack_.template Push&lt;ValueType&gt;()) ValueType(i); return true; }</span></span>
@@ -2896,12 +2896,12 @@
 <span id="L2834"><span class="lineNum">    2834</span> <span class="tlaUNC">           0 :         return true;</span></span>
 <span id="L2835"><span class="lineNum">    2835</span> <span class="tlaUNC">           0 :     }</span></span>
 <span id="L2836"><span class="lineNum">    2836</span>              : </span>
-<span id="L2837"><span class="lineNum">    2837</span> <span class="tlaGNC tlaBgGNC">          28 :     bool String(const Ch* str, SizeType length, bool copy) { </span></span>
+<span id="L2837"><span class="lineNum">    2837</span> <span class="tlaGNC">          28 :     bool String(const Ch* str, SizeType length, bool copy) { </span></span>
 <span id="L2838"><span class="lineNum">    2838</span> <span class="tlaGNC">          28 :         if (copy) </span></span>
 <span id="L2839"><span class="lineNum">    2839</span> <span class="tlaGNC">          28 :             new (stack_.template Push&lt;ValueType&gt;()) ValueType(str, length, GetAllocator());</span></span>
-<span id="L2840"><span class="lineNum">    2840</span> <span class="tlaUNC tlaBgUNC">           0 :         else</span></span>
+<span id="L2840"><span class="lineNum">    2840</span> <span class="tlaUNC">           0 :         else</span></span>
 <span id="L2841"><span class="lineNum">    2841</span> <span class="tlaUNC">           0 :             new (stack_.template Push&lt;ValueType&gt;()) ValueType(str, length);</span></span>
-<span id="L2842"><span class="lineNum">    2842</span> <span class="tlaGNC tlaBgGNC">          28 :         return true;</span></span>
+<span id="L2842"><span class="lineNum">    2842</span> <span class="tlaGNC">          28 :         return true;</span></span>
 <span id="L2843"><span class="lineNum">    2843</span> <span class="tlaGNC">          28 :     }</span></span>
 <span id="L2844"><span class="lineNum">    2844</span>              : </span>
 <span id="L2845"><span class="lineNum">    2845</span> <span class="tlaGNC">          14 :     bool StartObject() { new (stack_.template Push&lt;ValueType&gt;()) ValueType(kObjectType); return true; }</span></span>
@@ -2914,7 +2914,7 @@
 <span id="L2852"><span class="lineNum">    2852</span> <span class="tlaGNC">          14 :         return true;</span></span>
 <span id="L2853"><span class="lineNum">    2853</span> <span class="tlaGNC">          14 :     }</span></span>
 <span id="L2854"><span class="lineNum">    2854</span>              : </span>
-<span id="L2855"><span class="lineNum">    2855</span> <span class="tlaUNC tlaBgUNC">           0 :     bool StartArray() { new (stack_.template Push&lt;ValueType&gt;()) ValueType(kArrayType); return true; }</span></span>
+<span id="L2855"><span class="lineNum">    2855</span> <span class="tlaUNC">           0 :     bool StartArray() { new (stack_.template Push&lt;ValueType&gt;()) ValueType(kArrayType); return true; }</span></span>
 <span id="L2856"><span class="lineNum">    2856</span>              :     </span>
 <span id="L2857"><span class="lineNum">    2857</span> <span class="tlaUNC">           0 :     bool EndArray(SizeType elementCount) {</span></span>
 <span id="L2858"><span class="lineNum">    2858</span> <span class="tlaUNC">           0 :         ValueType* elements = stack_.template Pop&lt;ValueType&gt;(elementCount);</span></span>
@@ -2928,11 +2928,11 @@
 <span id="L2866"><span class="lineNum">    2866</span>              :     //! Prohibit assignment</span>
 <span id="L2867"><span class="lineNum">    2867</span>              :     GenericDocument&amp; operator=(const GenericDocument&amp;);</span>
 <span id="L2868"><span class="lineNum">    2868</span>              : </span>
-<span id="L2869"><span class="lineNum">    2869</span> <span class="tlaGNC tlaBgGNC">          14 :     void ClearStack() {</span></span>
+<span id="L2869"><span class="lineNum">    2869</span> <span class="tlaGNC">          14 :     void ClearStack() {</span></span>
 <span id="L2870"><span class="lineNum">    2870</span> <span class="tlaGNC">          14 :         if (Allocator::kNeedFree)</span></span>
-<span id="L2871"><span class="lineNum">    2871</span> <span class="tlaUNC tlaBgUNC">           0 :             while (stack_.GetSize() &gt; 0)    // Here assumes all elements in stack array are GenericValue (Member is actually 2 GenericValue objects)</span></span>
+<span id="L2871"><span class="lineNum">    2871</span> <span class="tlaUNC">           0 :             while (stack_.GetSize() &gt; 0)    // Here assumes all elements in stack array are GenericValue (Member is actually 2 GenericValue objects)</span></span>
 <span id="L2872"><span class="lineNum">    2872</span> <span class="tlaUNC">           0 :                 (stack_.template Pop&lt;ValueType&gt;(1))-&gt;~ValueType();</span></span>
-<span id="L2873"><span class="lineNum">    2873</span> <span class="tlaGNC tlaBgGNC">          14 :         else</span></span>
+<span id="L2873"><span class="lineNum">    2873</span> <span class="tlaGNC">          14 :         else</span></span>
 <span id="L2874"><span class="lineNum">    2874</span> <span class="tlaGNC">          14 :             stack_.Clear();</span></span>
 <span id="L2875"><span class="lineNum">    2875</span> <span class="tlaGNC">          14 :         stack_.ShrinkToFit();</span></span>
 <span id="L2876"><span class="lineNum">    2876</span> <span class="tlaGNC">          14 :     }</span></span>
@@ -2974,7 +2974,7 @@
 <span id="L2912"><span class="lineNum">    2912</span>              : </span>
 <span id="L2913"><span class="lineNum">    2913</span>              :     GenericArray(const GenericArray&amp; rhs) : value_(rhs.value_) {}</span>
 <span id="L2914"><span class="lineNum">    2914</span>              :     GenericArray&amp; operator=(const GenericArray&amp; rhs) { value_ = rhs.value_; return *this; }</span>
-<span id="L2915"><span class="lineNum">    2915</span> <span class="tlaUNC tlaBgUNC">           0 :     ~GenericArray() {}</span></span>
+<span id="L2915"><span class="lineNum">    2915</span> <span class="tlaUNC">           0 :     ~GenericArray() {}</span></span>
 <span id="L2916"><span class="lineNum">    2916</span>              : </span>
 <span id="L2917"><span class="lineNum">    2917</span>              :     operator ValueType&amp;() const { return value_; }</span>
 <span id="L2918"><span class="lineNum">    2918</span> <span class="tlaUNC">           0 :     SizeType Size() const { return value_.Size(); }</span></span>

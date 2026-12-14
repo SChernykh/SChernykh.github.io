@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../index.html">top level</a> - <a href="index.html">tests/src</a> - pool_block_tests.cpp<span style="font-size: 80%;"> (source / <a href="pool_block_tests.cpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory tests/src">tests/src</a> - pool_block_tests.cpp</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
-            <td class="headerCovTableEntry">21</td>
-            <td class="headerCovTableEntry">21</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -98,7 +98,7 @@
 <span id="L36"><span class="lineNum">      36</span>              : namespace p2pool {</span>
 <span id="L37"><span class="lineNum">      37</span>              : </span>
 <span id="L38"><span class="lineNum">      38</span>              : static hash H(const char* s)</span>
-<span id="L39"><span class="lineNum">      39</span> <span class="tlaGNC tlaBgGNC">          68 : {</span></span>
+<span id="L39"><span class="lineNum">      39</span> <span class="tlaGNC">          68 : {</span></span>
 <span id="L40"><span class="lineNum">      40</span> <span class="tlaGNC">          68 :         hash result;</span></span>
 <span id="L41"><span class="lineNum">      41</span> <span class="tlaGNC">          68 :         from_hex(s, strlen(s), result);</span></span>
 <span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">          68 :         return result;</span></span>
@@ -846,7 +846,7 @@
 <span id="L784"><span class="lineNum">     784</span> <span class="tlaGNC">           2 :                 workers[i] = std::thread([&amp;, i]() {</span></span>
 <span id="L785"><span class="lineNum">     785</span> <span class="tlaGNC">           2 :                         initially_missing[i] = !sidechain.find_block(variants[i].m_sidechainId);</span></span>
 <span id="L786"><span class="lineNum">     786</span> <span class="tlaGNC">           2 :                         ready.fetch_add(1);</span></span>
-<span id="L787"><span class="lineNum">     787</span> <span class="tlaGNC">          90 :                         while (ready.load() != 2) std::this_thread::yield();</span></span>
+<span id="L787"><span class="lineNum">     787</span> <span class="tlaGNC">         191 :                         while (ready.load() != 2) std::this_thread::yield();</span></span>
 <span id="L788"><span class="lineNum">     788</span> <span class="tlaGNC">           2 :                         accepted[i] = sidechain.add_block(variants[i], true);</span></span>
 <span id="L789"><span class="lineNum">     789</span> <span class="tlaGNC">           2 :                 });</span></span>
 <span id="L790"><span class="lineNum">     790</span> <span class="tlaGNC">           2 :         }</span></span>
@@ -1078,13 +1078,13 @@
 <span id="L1016"><span class="lineNum">    1016</span>              :         // The same wallet objects (the blocks' own), weights, order and truncation</span>
 <span id="L1017"><span class="lineNum">    1017</span> <span class="tlaGNC">          93 :         auto same_window = [](const PPLNSWindow&amp; a, const PPLNSWindow&amp; b) {</span></span>
 <span id="L1018"><span class="lineNum">    1018</span> <span class="tlaGNC">          93 :                 if ((a.size() != b.size()) || (a.m_weightTruncated != b.m_weightTruncated)) {</span></span>
-<span id="L1019"><span class="lineNum">    1019</span> <span class="tlaUNC tlaBgUNC">           0 :                         return false;</span></span>
+<span id="L1019"><span class="lineNum">    1019</span> <span class="tlaUNC">           0 :                         return false;</span></span>
 <span id="L1020"><span class="lineNum">    1020</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L1021"><span class="lineNum">    1021</span> <span class="tlaGNC tlaBgGNC">         284 :                 for (size_t i = 0; i &lt; a.size(); ++i) {</span></span>
+<span id="L1021"><span class="lineNum">    1021</span> <span class="tlaGNC">         284 :                 for (size_t i = 0; i &lt; a.size(); ++i) {</span></span>
 <span id="L1022"><span class="lineNum">    1022</span> <span class="tlaGNC">         191 :                         if ((a.m_shares[i].m_weight != b.m_shares[i].m_weight) || (a.m_shares[i].m_wallet != b.m_shares[i].m_wallet)) {</span></span>
-<span id="L1023"><span class="lineNum">    1023</span> <span class="tlaUNC tlaBgUNC">           0 :                                 return false;</span></span>
+<span id="L1023"><span class="lineNum">    1023</span> <span class="tlaUNC">           0 :                                 return false;</span></span>
 <span id="L1024"><span class="lineNum">    1024</span> <span class="tlaUNC">           0 :                         }</span></span>
-<span id="L1025"><span class="lineNum">    1025</span> <span class="tlaGNC tlaBgGNC">         191 :                 }</span></span>
+<span id="L1025"><span class="lineNum">    1025</span> <span class="tlaGNC">         191 :                 }</span></span>
 <span id="L1026"><span class="lineNum">    1026</span> <span class="tlaGNC">          93 :                 return true;</span></span>
 <span id="L1027"><span class="lineNum">    1027</span> <span class="tlaGNC">          93 :         };</span></span>
 <span id="L1028"><span class="lineNum">    1028</span>              : </span>

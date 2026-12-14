@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../index.html">top level</a> - <a href="index.html">tests/src</a> - fp64_tests.cpp<span style="font-size: 80%;"> (source / <a href="fp64_tests.cpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory tests/src">tests/src</a> - fp64_tests.cpp</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
-            <td class="headerCovTableEntry">29</td>
-            <td class="headerCovTableEntry">29</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -91,7 +91,7 @@
 <span id="L29"><span class="lineNum">      29</span>              : namespace p2pool {</span>
 <span id="L30"><span class="lineNum">      30</span>              : </span>
 <span id="L31"><span class="lineNum">      31</span>              : static void check_normalised(const fp64&amp; a)</span>
-<span id="L32"><span class="lineNum">      32</span> <span class="tlaGNC tlaBgGNC">      201362 : {</span></span>
+<span id="L32"><span class="lineNum">      32</span> <span class="tlaGNC">      201362 : {</span></span>
 <span id="L33"><span class="lineNum">      33</span> <span class="tlaGNC">      201362 :         if (!a.empty()) {</span></span>
 <span id="L34"><span class="lineNum">      34</span> <span class="tlaGNC">      402674 :                 ASSERT_GE(a.mantissa(), 1ULL &lt;&lt; 63) &lt;&lt; &quot;mantissa is not normalised: &quot; &lt;&lt; a;</span></span>
 <span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">      201337 :         }</span></span>
@@ -102,17 +102,17 @@
 <span id="L40"><span class="lineNum">      40</span>              : static bool exact_at(const fp64&amp; a, int64_t e, u128&amp; out)</span>
 <span id="L41"><span class="lineNum">      41</span> <span class="tlaGNC">      300000 : {</span></span>
 <span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">      300000 :         if (a.empty()) {</span></span>
-<span id="L43"><span class="lineNum">      43</span> <span class="tlaUNC tlaBgUNC">           0 :                 out = u128(0);</span></span>
+<span id="L43"><span class="lineNum">      43</span> <span class="tlaUNC">           0 :                 out = u128(0);</span></span>
 <span id="L44"><span class="lineNum">      44</span> <span class="tlaUNC">           0 :                 return true;</span></span>
 <span id="L45"><span class="lineNum">      45</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L46"><span class="lineNum">      46</span>              : </span>
-<span id="L47"><span class="lineNum">      47</span> <span class="tlaGNC tlaBgGNC">      300000 :         const int64_t d = a.exponent() - e;</span></span>
+<span id="L47"><span class="lineNum">      47</span> <span class="tlaGNC">      300000 :         const int64_t d = a.exponent() - e;</span></span>
 <span id="L48"><span class="lineNum">      48</span>              : </span>
 <span id="L49"><span class="lineNum">      49</span> <span class="tlaGNC">      300000 :         if ((d &lt; 0) || (d &gt; 60)) {</span></span>
-<span id="L50"><span class="lineNum">      50</span> <span class="tlaUNC tlaBgUNC">           0 :                 return false;</span></span>
+<span id="L50"><span class="lineNum">      50</span> <span class="tlaUNC">           0 :                 return false;</span></span>
 <span id="L51"><span class="lineNum">      51</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L52"><span class="lineNum">      52</span>              : </span>
-<span id="L53"><span class="lineNum">      53</span> <span class="tlaGNC tlaBgGNC">      300000 :         out = u128(a.mantissa()) &lt;&lt; static_cast&lt;uint32_t&gt;(d);</span></span>
+<span id="L53"><span class="lineNum">      53</span> <span class="tlaGNC">      300000 :         out = u128(a.mantissa()) &lt;&lt; static_cast&lt;uint32_t&gt;(d);</span></span>
 <span id="L54"><span class="lineNum">      54</span> <span class="tlaGNC">      300000 :         return true;</span></span>
 <span id="L55"><span class="lineNum">      55</span> <span class="tlaGNC">      300000 : }</span></span>
 <span id="L56"><span class="lineNum">      56</span>              : </span>
@@ -493,10 +493,10 @@
 <span id="L431"><span class="lineNum">     431</span> <span class="tlaGNC">       50000 :                 u128 ea, eb, er;</span></span>
 <span id="L432"><span class="lineNum">     432</span>              : </span>
 <span id="L433"><span class="lineNum">     433</span> <span class="tlaGNC">       50000 :                 if (!exact_at(a, e, ea) || !exact_at(b, e, eb) || !exact_at(r, e, er)) {</span></span>
-<span id="L434"><span class="lineNum">     434</span> <span class="tlaUNC tlaBgUNC">           0 :                         continue;</span></span>
+<span id="L434"><span class="lineNum">     434</span> <span class="tlaUNC">           0 :                         continue;</span></span>
 <span id="L435"><span class="lineNum">     435</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L436"><span class="lineNum">     436</span>              : </span>
-<span id="L437"><span class="lineNum">     437</span> <span class="tlaGNC tlaBgGNC">       50000 :                 const u128 sum = ea + eb;</span></span>
+<span id="L437"><span class="lineNum">     437</span> <span class="tlaGNC">       50000 :                 const u128 sum = ea + eb;</span></span>
 <span id="L438"><span class="lineNum">     438</span> <span class="tlaGNC">      100000 :                 ASSERT_LE(er, sum) &lt;&lt; &quot;result must not exceed the exact sum&quot;;</span></span>
 <span id="L439"><span class="lineNum">     439</span>              : </span>
 <span id="L440"><span class="lineNum">     440</span>              :                 // and the shortfall is under one ulp at the result's own scale</span>
@@ -521,20 +521,20 @@
 <span id="L459"><span class="lineNum">     459</span> <span class="tlaGNC">       25186 :                         std::swap(a, b);</span></span>
 <span id="L460"><span class="lineNum">     460</span> <span class="tlaGNC">       25186 :                 }</span></span>
 <span id="L461"><span class="lineNum">     461</span> <span class="tlaGNC">       50000 :                 if (a == b) {</span></span>
-<span id="L462"><span class="lineNum">     462</span> <span class="tlaUNC tlaBgUNC">           0 :                         continue;</span></span>
+<span id="L462"><span class="lineNum">     462</span> <span class="tlaUNC">           0 :                         continue;</span></span>
 <span id="L463"><span class="lineNum">     463</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L464"><span class="lineNum">     464</span>              : </span>
-<span id="L465"><span class="lineNum">     465</span> <span class="tlaGNC tlaBgGNC">       50000 :                 const fp64 r = a - b;</span></span>
+<span id="L465"><span class="lineNum">     465</span> <span class="tlaGNC">       50000 :                 const fp64 r = a - b;</span></span>
 <span id="L466"><span class="lineNum">     466</span> <span class="tlaGNC">       50000 :                 check_normalised(r);</span></span>
 <span id="L467"><span class="lineNum">     467</span>              : </span>
 <span id="L468"><span class="lineNum">     468</span> <span class="tlaGNC">       50000 :                 const int64_t e = std::min(b.exponent(), r.exponent());</span></span>
 <span id="L469"><span class="lineNum">     469</span> <span class="tlaGNC">       50000 :                 u128 ea, eb, er;</span></span>
 <span id="L470"><span class="lineNum">     470</span>              : </span>
 <span id="L471"><span class="lineNum">     471</span> <span class="tlaGNC">       50000 :                 if (!exact_at(a, e, ea) || !exact_at(b, e, eb) || !exact_at(r, e, er)) {</span></span>
-<span id="L472"><span class="lineNum">     472</span> <span class="tlaUNC tlaBgUNC">           0 :                         continue;</span></span>
+<span id="L472"><span class="lineNum">     472</span> <span class="tlaUNC">           0 :                         continue;</span></span>
 <span id="L473"><span class="lineNum">     473</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L474"><span class="lineNum">     474</span>              : </span>
-<span id="L475"><span class="lineNum">     475</span> <span class="tlaGNC tlaBgGNC">       50000 :                 ASSERT_GE(ea, eb);</span></span>
+<span id="L475"><span class="lineNum">     475</span> <span class="tlaGNC">       50000 :                 ASSERT_GE(ea, eb);</span></span>
 <span id="L476"><span class="lineNum">     476</span> <span class="tlaGNC">       50000 :                 const u128 diff = ea - eb;</span></span>
 <span id="L477"><span class="lineNum">     477</span>              : </span>
 <span id="L478"><span class="lineNum">     478</span>              :                 // The subtrahend is truncated, so the difference can only be too LARGE</span>
@@ -561,10 +561,10 @@
 <span id="L499"><span class="lineNum">     499</span> <span class="tlaGNC">        2508 :                 else if (a &lt; b) {</span></span>
 <span id="L500"><span class="lineNum">     500</span> <span class="tlaGNC">        2508 :                         ASSERT_TRUE((a - b).empty());</span></span>
 <span id="L501"><span class="lineNum">     501</span> <span class="tlaGNC">        2508 :                 }</span></span>
-<span id="L502"><span class="lineNum">     502</span> <span class="tlaUNC tlaBgUNC">           0 :                 else {</span></span>
+<span id="L502"><span class="lineNum">     502</span> <span class="tlaUNC">           0 :                 else {</span></span>
 <span id="L503"><span class="lineNum">     503</span> <span class="tlaUNC">           0 :                         ASSERT_TRUE((a - b).empty());</span></span>
 <span id="L504"><span class="lineNum">     504</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L505"><span class="lineNum">     505</span> <span class="tlaGNC tlaBgGNC">        5000 :         }</span></span>
+<span id="L505"><span class="lineNum">     505</span> <span class="tlaGNC">        5000 :         }</span></span>
 <span id="L506"><span class="lineNum">     506</span>              : </span>
 <span id="L507"><span class="lineNum">     507</span> <span class="tlaGNC">           1 :         const fp64 a(12345ULL);</span></span>
 <span id="L508"><span class="lineNum">     508</span> <span class="tlaGNC">           1 :         ASSERT_TRUE((a - a).empty());</span></span>
@@ -649,11 +649,11 @@
 <span id="L587"><span class="lineNum">     587</span> <span class="tlaGNC">       20000 :                 ASSERT_EQ(a * w, a * fp64(w));</span></span>
 <span id="L588"><span class="lineNum">     588</span> <span class="tlaGNC">       20000 :                 ASSERT_EQ(a / w, a / fp64(w));</span></span>
 <span id="L589"><span class="lineNum">     589</span> <span class="tlaGNC">       20000 :                 if (a &gt; fp64(w)) {</span></span>
-<span id="L590"><span class="lineNum">     590</span> <span class="tlaUNC tlaBgUNC">           0 :                         ASSERT_EQ(a - w, a - fp64(w));</span></span>
+<span id="L590"><span class="lineNum">     590</span> <span class="tlaUNC">           0 :                         ASSERT_EQ(a - w, a - fp64(w));</span></span>
 <span id="L591"><span class="lineNum">     591</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L592"><span class="lineNum">     592</span>              : </span>
 <span id="L593"><span class="lineNum">     593</span>              :                 // compound and binary forms must never diverge</span>
-<span id="L594"><span class="lineNum">     594</span> <span class="tlaGNC tlaBgGNC">       20000 :                 fp64 c = a;</span></span>
+<span id="L594"><span class="lineNum">     594</span> <span class="tlaGNC">       20000 :                 fp64 c = a;</span></span>
 <span id="L595"><span class="lineNum">     595</span> <span class="tlaGNC">       20000 :                 c += k;</span></span>
 <span id="L596"><span class="lineNum">     596</span> <span class="tlaGNC">       20000 :                 ASSERT_EQ(c, a + k);</span></span>
 <span id="L597"><span class="lineNum">     597</span>              : </span>
@@ -710,10 +710,10 @@
 <span id="L648"><span class="lineNum">     648</span> <span class="tlaGNC">       20000 :                 const u128 v(rng(), rng());</span></span>
 <span id="L649"><span class="lineNum">     649</span>              : </span>
 <span id="L650"><span class="lineNum">     650</span> <span class="tlaGNC">       20000 :                 if (v == u128(0)) {</span></span>
-<span id="L651"><span class="lineNum">     651</span> <span class="tlaUNC tlaBgUNC">           0 :                         continue;</span></span>
+<span id="L651"><span class="lineNum">     651</span> <span class="tlaUNC">           0 :                         continue;</span></span>
 <span id="L652"><span class="lineNum">     652</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L653"><span class="lineNum">     653</span>              : </span>
-<span id="L654"><span class="lineNum">     654</span> <span class="tlaGNC tlaBgGNC">       20000 :                 const uint32_t n = v.bit_length();</span></span>
+<span id="L654"><span class="lineNum">     654</span> <span class="tlaGNC">       20000 :                 const uint32_t n = v.bit_length();</span></span>
 <span id="L655"><span class="lineNum">     655</span> <span class="tlaGNC">       20000 :                 const uint64_t t = v.top64();</span></span>
 <span id="L656"><span class="lineNum">     656</span>              : </span>
 <span id="L657"><span class="lineNum">     657</span> <span class="tlaGNC">       40000 :                 ASSERT_GE(t, 1ULL &lt;&lt; 63) &lt;&lt; &quot;top64 must be left-normalised&quot;;</span></span>

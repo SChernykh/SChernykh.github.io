@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../../../../index.html">top level</a> - <a href="index.html">tests/googletest/googletest/include/gtest</a> - gtest-message.h<span style="font-size: 80%;"> (source / <a href="gtest-message.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory tests/googletest/googletest/include/gtest">tests/googletest/googletest/include/gtest</a> - gtest-message.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">13.4&nbsp;%</td>
-            <td class="headerCovTableEntry">67</td>
-            <td class="headerCovTableEntry">9</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../../../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -171,7 +171,7 @@
 <span id="L109"><span class="lineNum">     109</span>              :   Message();</span>
 <span id="L110"><span class="lineNum">     110</span>              : </span>
 <span id="L111"><span class="lineNum">     111</span>              :   // Copy constructor.</span>
-<span id="L112"><span class="lineNum">     112</span> <span class="tlaUNC tlaBgUNC">           0 :   Message(const Message&amp; msg) : ss_(new ::std::stringstream) {  // NOLINT</span></span>
+<span id="L112"><span class="lineNum">     112</span> <span class="tlaUNC">           0 :   Message(const Message&amp; msg) : ss_(new ::std::stringstream) {  // NOLINT</span></span>
 <span id="L113"><span class="lineNum">     113</span> <span class="tlaUNC">           0 :     *ss_ &lt;&lt; msg.GetString();</span></span>
 <span id="L114"><span class="lineNum">     114</span> <span class="tlaUNC">           0 :   }</span></span>
 <span id="L115"><span class="lineNum">     115</span>              : </span>
@@ -191,7 +191,7 @@
 <span id="L129"><span class="lineNum">     129</span>              :                               int&gt;::type = 0</span>
 <span id="L130"><span class="lineNum">     130</span>              : #endif  // GTEST_HAS_ABSL</span>
 <span id="L131"><span class="lineNum">     131</span>              :       &gt;</span>
-<span id="L132"><span class="lineNum">     132</span> <span class="tlaGNC tlaBgGNC">         676 :   Message&amp; operator&lt;&lt;(const T&amp; val) {</span></span>
+<span id="L132"><span class="lineNum">     132</span> <span class="tlaGNC">         676 :   Message&amp; operator&lt;&lt;(const T&amp; val) {</span></span>
 <span id="L133"><span class="lineNum">     133</span>              :         // Some libraries overload &lt;&lt; for STL containers.  These</span>
 <span id="L134"><span class="lineNum">     134</span>              :     // overloads are defined in the global namespace instead of ::std.</span>
 <span id="L135"><span class="lineNum">     135</span>              :     //</span>
@@ -242,8 +242,8 @@
 <span id="L180"><span class="lineNum">     180</span>              :   template &lt;typename T&gt;</span>
 <span id="L181"><span class="lineNum">     181</span> <span class="tlaGNC">          24 :   inline Message&amp; operator&lt;&lt;(T* const&amp; pointer) {  // NOLINT</span></span>
 <span id="L182"><span class="lineNum">     182</span> <span class="tlaGNC">          24 :     if (pointer == nullptr) {</span></span>
-<span id="L183"><span class="lineNum">     183</span> <span class="tlaUNC tlaBgUNC">           0 :       *ss_ &lt;&lt; &quot;(null)&quot;;</span></span>
-<span id="L184"><span class="lineNum">     184</span> <span class="tlaGNC tlaBgGNC">          24 :     } else {</span></span>
+<span id="L183"><span class="lineNum">     183</span> <span class="tlaUNC">           0 :       *ss_ &lt;&lt; &quot;(null)&quot;;</span></span>
+<span id="L184"><span class="lineNum">     184</span> <span class="tlaGNC">          24 :     } else {</span></span>
 <span id="L185"><span class="lineNum">     185</span> <span class="tlaGNC">          24 :       *ss_ &lt;&lt; pointer;</span></span>
 <span id="L186"><span class="lineNum">     186</span> <span class="tlaGNC">          24 :     }</span></span>
 <span id="L187"><span class="lineNum">     187</span> <span class="tlaGNC">          24 :     return *this;</span></span>
@@ -255,7 +255,7 @@
 <span id="L193"><span class="lineNum">     193</span>              :   // templatized version above.  Without this definition, streaming</span>
 <span id="L194"><span class="lineNum">     194</span>              :   // endl or other basic IO manipulators to Message will confuse the</span>
 <span id="L195"><span class="lineNum">     195</span>              :   // compiler.</span>
-<span id="L196"><span class="lineNum">     196</span> <span class="tlaUNC tlaBgUNC">           0 :   Message&amp; operator&lt;&lt;(BasicNarrowIoManip val) {</span></span>
+<span id="L196"><span class="lineNum">     196</span> <span class="tlaUNC">           0 :   Message&amp; operator&lt;&lt;(BasicNarrowIoManip val) {</span></span>
 <span id="L197"><span class="lineNum">     197</span> <span class="tlaUNC">           0 :     *ss_ &lt;&lt; val;</span></span>
 <span id="L198"><span class="lineNum">     198</span> <span class="tlaUNC">           0 :     return *this;</span></span>
 <span id="L199"><span class="lineNum">     199</span> <span class="tlaUNC">           0 :   }</span></span>
@@ -301,7 +301,7 @@
 <span id="L239"><span class="lineNum">     239</span>              : // ::std::string, ::wstring, or ::std::wstring object, each NUL</span>
 <span id="L240"><span class="lineNum">     240</span>              : // character in it is replaced with &quot;\\0&quot;.</span>
 <span id="L241"><span class="lineNum">     241</span>              : template &lt;typename T&gt;</span>
-<span id="L242"><span class="lineNum">     242</span> <span class="tlaGNC tlaBgGNC">         182 : std::string StreamableToString(const T&amp; streamable) {</span></span>
+<span id="L242"><span class="lineNum">     242</span> <span class="tlaGNC">         182 : std::string StreamableToString(const T&amp; streamable) {</span></span>
 <span id="L243"><span class="lineNum">     243</span> <span class="tlaGNC">         182 :   return (Message() &lt;&lt; streamable).GetString();</span></span>
 <span id="L244"><span class="lineNum">     244</span> <span class="tlaGNC">         182 : }</span></span>
 <span id="L245"><span class="lineNum">     245</span>              : </span>

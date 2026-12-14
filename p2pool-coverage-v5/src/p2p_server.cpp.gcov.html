@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - p2p_server.cpp<span style="font-size: 80%;"> (source / <a href="p2p_server.cpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - p2p_server.cpp</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">2.5&nbsp;%</td>
-            <td class="headerCovTableEntry">118</td>
-            <td class="headerCovTableEntry">3</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -134,7 +134,7 @@
 <span id="L72"><span class="lineNum">      72</span>              : };</span>
 <span id="L73"><span class="lineNum">      73</span>              : </span>
 <span id="L74"><span class="lineNum">      74</span>              : P2PServer::P2PServer(p2pool* pool)</span>
-<span id="L75"><span class="lineNum">      75</span> <span class="tlaUNC tlaBgUNC">           0 :         : TCPServer(DEFAULT_BACKLOG, P2PClient::allocate, pool-&gt;params().m_socks5Proxy, pool-&gt;params().m_socks5ProxyType, pool-&gt;params().m_p2pProxyProtocol)</span></span>
+<span id="L75"><span class="lineNum">      75</span> <span class="tlaUNC">           0 :         : TCPServer(DEFAULT_BACKLOG, P2PClient::allocate, pool-&gt;params().m_socks5Proxy, pool-&gt;params().m_socks5ProxyType, pool-&gt;params().m_p2pProxyProtocol)</span></span>
 <span id="L76"><span class="lineNum">      76</span> <span class="tlaUNC">           0 :         , m_pool(pool)</span></span>
 <span id="L77"><span class="lineNum">      77</span> <span class="tlaUNC">           0 :         , m_cache(pool-&gt;params().m_blockCache ? new BlockCache(pool-&gt;params()) : nullptr)</span></span>
 <span id="L78"><span class="lineNum">      78</span> <span class="tlaUNC">           0 :         , m_cacheLoaded(false)</span></span>
@@ -1154,7 +1154,7 @@
 <span id="L1092"><span class="lineNum">    1092</span> <span class="tlaUNC">           0 : }</span></span>
 <span id="L1093"><span class="lineNum">    1093</span>              : </span>
 <span id="L1094"><span class="lineNum">    1094</span>              : P2PServer::Broadcast::Broadcast(const PoolBlock&amp; block, const PoolBlock* parent)</span>
-<span id="L1095"><span class="lineNum">    1095</span> <span class="tlaGNC tlaBgGNC">          26 :         : id(block.m_sidechainId)</span></span>
+<span id="L1095"><span class="lineNum">    1095</span> <span class="tlaGNC">          26 :         : id(block.m_sidechainId)</span></span>
 <span id="L1096"><span class="lineNum">    1096</span> <span class="tlaGNC">          26 :         , received_timestamp(block.m_receivedTimestamp)</span></span>
 <span id="L1097"><span class="lineNum">    1097</span> <span class="tlaGNC">          26 : {</span></span>
 <span id="L1098"><span class="lineNum">    1098</span> <span class="tlaGNC">          26 :         const bool is_carrot = (block.m_majorVersion &gt;= HARDFORK_VERSION_CARROT);</span></span>
@@ -1283,7 +1283,7 @@
 <span id="L1221"><span class="lineNum">    1221</span> <span class="tlaGNC">          26 : }</span></span>
 <span id="L1222"><span class="lineNum">    1222</span>              : </span>
 <span id="L1223"><span class="lineNum">    1223</span>              : void P2PServer::broadcast(const PoolBlock&amp; block, const PoolBlock* parent)</span>
-<span id="L1224"><span class="lineNum">    1224</span> <span class="tlaUNC tlaBgUNC">           0 : {</span></span>
+<span id="L1224"><span class="lineNum">    1224</span> <span class="tlaUNC">           0 : {</span></span>
 <span id="L1225"><span class="lineNum">    1225</span>              :         // Don't broadcast blocks when shutting down</span>
 <span id="L1226"><span class="lineNum">    1226</span> <span class="tlaUNC">           0 :         if (m_finished.load()) {</span></span>
 <span id="L1227"><span class="lineNum">    1227</span> <span class="tlaUNC">           0 :                 return;</span></span>

@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - quantize_rewards.cpp<span style="font-size: 80%;"> (source / <a href="quantize_rewards.cpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - quantize_rewards.cpp</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
-            <td class="headerCovTableEntry">4</td>
-            <td class="headerCovTableEntry">4</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -97,7 +97,7 @@
 <span id="L35"><span class="lineNum">      35</span>              : </span>
 <span id="L36"><span class="lineNum">      36</span>              : #if HAVE_AES</span>
 <span id="L37"><span class="lineNum">      37</span>              : static const bool s_hardwareAes = randomx::Cpu().hasAes();</span>
-<span id="L38"><span class="lineNum">      38</span> <span class="tlaGNC tlaBgGNC">     4039156 : [[nodiscard]] static FORCEINLINE rx_vec_i128 aes_round(rx_vec_i128 in, rx_vec_i128 key) { return s_hardwareAes ? aesenc&lt;false&gt;(in, key) : aesenc&lt;true&gt;(in, key); }</span></span>
+<span id="L38"><span class="lineNum">      38</span> <span class="tlaGNC">     4039156 : [[nodiscard]] static FORCEINLINE rx_vec_i128 aes_round(rx_vec_i128 in, rx_vec_i128 key) { return s_hardwareAes ? aesenc&lt;false&gt;(in, key) : aesenc&lt;true&gt;(in, key); }</span></span>
 <span id="L39"><span class="lineNum">      39</span>              : #else // HAVE_AES</span>
 <span id="L40"><span class="lineNum">      40</span>              : [[nodiscard]] static FORCEINLINE rx_vec_i128 aes_round(rx_vec_i128 in, rx_vec_i128 key) { return aesenc&lt;true&gt;(in, key); }</span>
 <span id="L41"><span class="lineNum">      41</span>              : #endif // HAVE_AES</span>
@@ -135,11 +135,11 @@
 <span id="L73"><span class="lineNum">      73</span> <span class="tlaGNC">       50374 :         const size_t n = rewards.size();</span></span>
 <span id="L74"><span class="lineNum">      74</span>              : </span>
 <span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">       50374 :         if ((n == 0) || (wallets.size() != n) || (shares.size() != n)) {</span></span>
-<span id="L76"><span class="lineNum">      76</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;invalid input sizes. Check the code!&quot;);</span></span>
+<span id="L76"><span class="lineNum">      76</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;invalid input sizes. Check the code!&quot;);</span></span>
 <span id="L77"><span class="lineNum">      77</span> <span class="tlaUNC">           0 :                 return false;</span></span>
 <span id="L78"><span class="lineNum">      78</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L79"><span class="lineNum">      79</span>              : </span>
-<span id="L80"><span class="lineNum">      80</span> <span class="tlaGNC tlaBgGNC">       50374 :         rx_vec_i128 seed[4];</span></span>
+<span id="L80"><span class="lineNum">      80</span> <span class="tlaGNC">       50374 :         rx_vec_i128 seed[4];</span></span>
 <span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC">       50374 :         {</span></span>
 <span id="L82"><span class="lineNum">      82</span> <span class="tlaGNC">       50374 :                 static constexpr char domain[] = &quot;p2pool payout seed&quot;;</span></span>
 <span id="L83"><span class="lineNum">      83</span>              : </span>
@@ -249,10 +249,10 @@
 <span id="L187"><span class="lineNum">     187</span> <span class="tlaGNC">      951470 :                         }</span></span>
 <span id="L188"><span class="lineNum">     188</span>              : </span>
 <span id="L189"><span class="lineNum">     189</span> <span class="tlaGNC">       44747 :                         if (!any) {</span></span>
-<span id="L190"><span class="lineNum">     190</span> <span class="tlaUNC tlaBgUNC">           0 :                                 break;</span></span>
+<span id="L190"><span class="lineNum">     190</span> <span class="tlaUNC">           0 :                                 break;</span></span>
 <span id="L191"><span class="lineNum">     191</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L192"><span class="lineNum">     192</span>              : </span>
-<span id="L193"><span class="lineNum">     193</span> <span class="tlaGNC tlaBgGNC">       44747 :                         u128 W;</span></span>
+<span id="L193"><span class="lineNum">     193</span> <span class="tlaGNC">       44747 :                         u128 W;</span></span>
 <span id="L194"><span class="lineNum">     194</span>              : </span>
 <span id="L195"><span class="lineNum">     195</span> <span class="tlaGNC">      996222 :                         for (size_t k = 0, cnt = big.size(); k &lt; cnt; ++k) {</span></span>
 <span id="L196"><span class="lineNum">     196</span> <span class="tlaGNC">      951475 :                                 wq[k] = w[k].at(es);</span></span>
@@ -260,10 +260,10 @@
 <span id="L198"><span class="lineNum">     198</span> <span class="tlaGNC">      951475 :                         }</span></span>
 <span id="L199"><span class="lineNum">     199</span>              : </span>
 <span id="L200"><span class="lineNum">     200</span> <span class="tlaGNC">       44747 :                         if (W == 0) {</span></span>
-<span id="L201"><span class="lineNum">     201</span> <span class="tlaUNC tlaBgUNC">           0 :                                 break;</span></span>
+<span id="L201"><span class="lineNum">     201</span> <span class="tlaUNC">           0 :                                 break;</span></span>
 <span id="L202"><span class="lineNum">     202</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L203"><span class="lineNum">     203</span>              : </span>
-<span id="L204"><span class="lineNum">     204</span> <span class="tlaGNC tlaBgGNC">       44747 :                         u128 cum, acc;</span></span>
+<span id="L204"><span class="lineNum">     204</span> <span class="tlaGNC">       44747 :                         u128 cum, acc;</span></span>
 <span id="L205"><span class="lineNum">     205</span>              : </span>
 <span id="L206"><span class="lineNum">     206</span> <span class="tlaGNC">      996222 :                         for (size_t k = 0, cnt = big.size(); k &lt; cnt; ++k) {</span></span>
 <span id="L207"><span class="lineNum">     207</span> <span class="tlaGNC">      951475 :                                 cum += wq[k];</span></span>
@@ -274,16 +274,16 @@
 <span id="L212"><span class="lineNum">     212</span> <span class="tlaGNC">      951475 :                         }</span></span>
 <span id="L213"><span class="lineNum">     213</span>              : </span>
 <span id="L214"><span class="lineNum">     214</span> <span class="tlaGNC">       44747 :                         if (acc != u128(rho)) {</span></span>
-<span id="L215"><span class="lineNum">     215</span> <span class="tlaUNC tlaBgUNC">           0 :                                 LOGERR(1, &quot;the deductions didn't sum to rho. Check the code!&quot;);</span></span>
+<span id="L215"><span class="lineNum">     215</span> <span class="tlaUNC">           0 :                                 LOGERR(1, &quot;the deductions didn't sum to rho. Check the code!&quot;);</span></span>
 <span id="L216"><span class="lineNum">     216</span> <span class="tlaUNC">           0 :                                 return false;</span></span>
 <span id="L217"><span class="lineNum">     217</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L218"><span class="lineNum">     218</span>              : </span>
-<span id="L219"><span class="lineNum">     219</span> <span class="tlaGNC tlaBgGNC">     1165851 :                         for (size_t i = 0; i &lt; n; ++i) {</span></span>
+<span id="L219"><span class="lineNum">     219</span> <span class="tlaGNC">     1165851 :                         for (size_t i = 0; i &lt; n; ++i) {</span></span>
 <span id="L220"><span class="lineNum">     220</span> <span class="tlaGNC">     1121104 :                                 if (c[i] &gt; f[i]) {</span></span>
-<span id="L221"><span class="lineNum">     221</span> <span class="tlaUNC tlaBgUNC">           0 :                                         LOGERR(1, &quot;the guards didn't keep c_i &lt;= f_i. Check the code!&quot;);</span></span>
+<span id="L221"><span class="lineNum">     221</span> <span class="tlaUNC">           0 :                                         LOGERR(1, &quot;the guards didn't keep c_i &lt;= f_i. Check the code!&quot;);</span></span>
 <span id="L222"><span class="lineNum">     222</span> <span class="tlaUNC">           0 :                                         return false;</span></span>
 <span id="L223"><span class="lineNum">     223</span> <span class="tlaUNC">           0 :                                 }</span></span>
-<span id="L224"><span class="lineNum">     224</span> <span class="tlaGNC tlaBgGNC">     1121104 :                                 g[i] = f[i] - c[i];</span></span>
+<span id="L224"><span class="lineNum">     224</span> <span class="tlaGNC">     1121104 :                                 g[i] = f[i] - c[i];</span></span>
 <span id="L225"><span class="lineNum">     225</span> <span class="tlaGNC">     1121104 :                         }</span></span>
 <span id="L226"><span class="lineNum">     226</span> <span class="tlaGNC">       44747 :                 }</span></span>
 <span id="L227"><span class="lineNum">     227</span> <span class="tlaGNC">       15307 :         }</span></span>
@@ -302,7 +302,7 @@
 <span id="L240"><span class="lineNum">     240</span> <span class="tlaGNC">     1009789 :         }</span></span>
 <span id="L241"><span class="lineNum">     241</span>              : </span>
 <span id="L242"><span class="lineNum">     242</span> <span class="tlaGNC">       50374 :         if (M &amp;&amp; (M &gt;= order.size())) {</span></span>
-<span id="L243"><span class="lineNum">     243</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;more wallets round up than can be ranked. Check the code!&quot;);</span></span>
+<span id="L243"><span class="lineNum">     243</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;more wallets round up than can be ranked. Check the code!&quot;);</span></span>
 <span id="L244"><span class="lineNum">     244</span> <span class="tlaUNC">           0 :                 return false;</span></span>
 <span id="L245"><span class="lineNum">     245</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L246"><span class="lineNum">     246</span>              : </span>
@@ -311,16 +311,16 @@
 <span id="L249"><span class="lineNum">     249</span>              :         //     Q_i = (u_i / (T - u_i)) * ((T - f'_i) / f'_i)</span>
 <span id="L250"><span class="lineNum">     250</span>              :         //</span>
 <span id="L251"><span class="lineNum">     251</span>              :         // and let the M smallest round up</span>
-<span id="L252"><span class="lineNum">     252</span> <span class="tlaGNC tlaBgGNC">       50374 :         auto ranks_lower =</span></span>
+<span id="L252"><span class="lineNum">     252</span> <span class="tlaGNC">       50374 :         auto ranks_lower =</span></span>
 <span id="L253"><span class="lineNum">     253</span> <span class="tlaGNC">       50374 :                 [&amp;u, &amp;fp, &amp;shares](size_t x, size_t y)</span></span>
-<span id="L254"><span class="lineNum">     254</span> <span class="tlaGNC">     2298372 :                 {</span></span>
+<span id="L254"><span class="lineNum">     254</span> <span class="tlaGNC">     2298391 :                 {</span></span>
 <span id="L255"><span class="lineNum">     255</span>              :                         // Q_x &lt; Q_y, cross-multiplied</span>
-<span id="L256"><span class="lineNum">     256</span> <span class="tlaGNC">     2298372 :                         const u128 qx = u128(u[x] * (T - fp[x])) * ((T - u[y]) * fp[y]);</span></span>
-<span id="L257"><span class="lineNum">     257</span> <span class="tlaGNC">     2298372 :                         const u128 qy = u128(u[y] * (T - fp[y])) * ((T - u[x]) * fp[x]);</span></span>
+<span id="L256"><span class="lineNum">     256</span> <span class="tlaGNC">     2298391 :                         const u128 qx = u128(u[x] * (T - fp[x])) * ((T - u[y]) * fp[y]);</span></span>
+<span id="L257"><span class="lineNum">     257</span> <span class="tlaGNC">     2298391 :                         const u128 qy = u128(u[y] * (T - fp[y])) * ((T - u[x]) * fp[x]);</span></span>
 <span id="L258"><span class="lineNum">     258</span>              : </span>
-<span id="L259"><span class="lineNum">     259</span> <span class="tlaGNC">     2298372 :                         if (qx != qy) {</span></span>
-<span id="L260"><span class="lineNum">     260</span> <span class="tlaGNC">     1964035 :                                 return qx &lt; qy;</span></span>
-<span id="L261"><span class="lineNum">     261</span> <span class="tlaGNC">     1964035 :                         }</span></span>
+<span id="L259"><span class="lineNum">     259</span> <span class="tlaGNC">     2298391 :                         if (qx != qy) {</span></span>
+<span id="L260"><span class="lineNum">     260</span> <span class="tlaGNC">     1964054 :                                 return qx &lt; qy;</span></span>
+<span id="L261"><span class="lineNum">     261</span> <span class="tlaGNC">     1964054 :                         }</span></span>
 <span id="L262"><span class="lineNum">     262</span>              : </span>
 <span id="L263"><span class="lineNum">     263</span>              :                         // Ties: weight descending, then the order the shares came in</span>
 <span id="L264"><span class="lineNum">     264</span> <span class="tlaGNC">      334337 :                         if (shares[x].m_weight != shares[y].m_weight) {</span></span>
@@ -367,10 +367,10 @@
 <span id="L305"><span class="lineNum">     305</span>              :                 // The wallet on the other side of the cut</span>
 <span id="L306"><span class="lineNum">     306</span> <span class="tlaGNC">       44875 :                 if (h == n) {</span></span>
 <span id="L307"><span class="lineNum">     307</span> <span class="tlaGNC">       12826 :                         if (order.empty()) {</span></span>
-<span id="L308"><span class="lineNum">     308</span> <span class="tlaUNC tlaBgUNC">           0 :                                 LOGERR(1, &quot;rho &gt; 0 but nothing is ranked. Check the code!&quot;);</span></span>
+<span id="L308"><span class="lineNum">     308</span> <span class="tlaUNC">           0 :                                 LOGERR(1, &quot;rho &gt; 0 but nothing is ranked. Check the code!&quot;);</span></span>
 <span id="L309"><span class="lineNum">     309</span> <span class="tlaUNC">           0 :                                 return false;</span></span>
 <span id="L310"><span class="lineNum">     310</span> <span class="tlaUNC">           0 :                         }</span></span>
-<span id="L311"><span class="lineNum">     311</span> <span class="tlaGNC tlaBgGNC">       12826 :                         h = M ? *std::max_element(order.begin(), order.begin() + static_cast&lt;ptrdiff_t&gt;(M), ranks_lower) : *std::min_element(order.begin(), order.end(), ranks_lower);</span></span>
+<span id="L311"><span class="lineNum">     311</span> <span class="tlaGNC">       12826 :                         h = M ? *std::max_element(order.begin(), order.begin() + static_cast&lt;ptrdiff_t&gt;(M), ranks_lower) : *std::min_element(order.begin(), order.end(), ranks_lower);</span></span>
 <span id="L312"><span class="lineNum">     312</span> <span class="tlaGNC">       12826 :                 }</span></span>
 <span id="L313"><span class="lineNum">     313</span>              : </span>
 <span id="L314"><span class="lineNum">     314</span> <span class="tlaGNC">       44875 :                 rewards[h] += rho;</span></span>
@@ -391,14 +391,14 @@
 <span id="L329"><span class="lineNum">     329</span> <span class="tlaGNC">       50374 :         rewards.resize(num_outputs);</span></span>
 <span id="L330"><span class="lineNum">     330</span>              : </span>
 <span id="L331"><span class="lineNum">     331</span> <span class="tlaGNC">       50374 :         if (std::accumulate(rewards.begin(), rewards.end(), 0ULL) != reward) {</span></span>
-<span id="L332"><span class="lineNum">     332</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;miners got incorrect reward. This should never happen because math says so. Check the code!&quot;);</span></span>
+<span id="L332"><span class="lineNum">     332</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;miners got incorrect reward. This should never happen because math says so. Check the code!&quot;);</span></span>
 <span id="L333"><span class="lineNum">     333</span>              : </span>
 <span id="L334"><span class="lineNum">     334</span> <span class="tlaUNC">           0 :                 wallets.clear();</span></span>
 <span id="L335"><span class="lineNum">     335</span> <span class="tlaUNC">           0 :                 rewards.clear();</span></span>
 <span id="L336"><span class="lineNum">     336</span> <span class="tlaUNC">           0 :                 return false;</span></span>
 <span id="L337"><span class="lineNum">     337</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L338"><span class="lineNum">     338</span>              : </span>
-<span id="L339"><span class="lineNum">     339</span> <span class="tlaGNC tlaBgGNC">       50374 :         return true;</span></span>
+<span id="L339"><span class="lineNum">     339</span> <span class="tlaGNC">       50374 :         return true;</span></span>
 <span id="L340"><span class="lineNum">     340</span> <span class="tlaGNC">       50374 : }</span></span>
 <span id="L341"><span class="lineNum">     341</span>              : </span>
 <span id="L342"><span class="lineNum">     342</span>              : } // namespace p2pool</span>

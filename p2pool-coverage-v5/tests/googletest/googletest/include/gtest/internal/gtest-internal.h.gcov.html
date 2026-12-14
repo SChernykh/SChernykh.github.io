@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../../../../../index.html">top level</a> - <a href="index.html">tests/googletest/googletest/include/gtest/internal</a> - gtest-internal.h<span style="font-size: 80%;"> (source / <a href="gtest-internal.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory tests/googletest/googletest/include/gtest/internal">tests/googletest/googletest/include/gtest/internal</a> - gtest-internal.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">4.5&nbsp;%</td>
-            <td class="headerCovTableEntry">44</td>
-            <td class="headerCovTableEntry">2</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../../../../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -359,7 +359,7 @@
 <span id="L297"><span class="lineNum">     297</span>              :   // around may change its bits, although the new value is guaranteed</span>
 <span id="L298"><span class="lineNum">     298</span>              :   // to be also a NAN.  Therefore, don't expect this constructor to</span>
 <span id="L299"><span class="lineNum">     299</span>              :   // preserve the bits in x when x is a NAN.</span>
-<span id="L300"><span class="lineNum">     300</span> <span class="tlaUNC tlaBgUNC">           0 :   explicit FloatingPoint(RawType x) { memcpy(&amp;bits_, &amp;x, sizeof(x)); }</span></span>
+<span id="L300"><span class="lineNum">     300</span> <span class="tlaUNC">           0 :   explicit FloatingPoint(RawType x) { memcpy(&amp;bits_, &amp;x, sizeof(x)); }</span></span>
 <span id="L301"><span class="lineNum">     301</span>              : </span>
 <span id="L302"><span class="lineNum">     302</span>              :   // Static methods</span>
 <span id="L303"><span class="lineNum">     303</span>              : </span>
@@ -476,7 +476,7 @@
 <span id="L414"><span class="lineNum">     414</span>              : // returned for different types.  Calling the function twice with the</span>
 <span id="L415"><span class="lineNum">     415</span>              : // same type argument is guaranteed to return the same ID.</span>
 <span id="L416"><span class="lineNum">     416</span>              : template &lt;typename T&gt;</span>
-<span id="L417"><span class="lineNum">     417</span> <span class="tlaGNC tlaBgGNC">         125 : TypeId GetTypeId() {</span></span>
+<span id="L417"><span class="lineNum">     417</span> <span class="tlaGNC">         125 : TypeId GetTypeId() {</span></span>
 <span id="L418"><span class="lineNum">     418</span>              :   // The compiler is required to allocate a different</span>
 <span id="L419"><span class="lineNum">     419</span>              :   // TypeIdHelper&lt;T&gt;::dummy_ variable for each T used to instantiate</span>
 <span id="L420"><span class="lineNum">     420</span>              :   // the template.  Therefore, the address of dummy_ is guaranteed to</span>
@@ -495,7 +495,7 @@
 <span id="L433"><span class="lineNum">     433</span>              : // of a Test object.</span>
 <span id="L434"><span class="lineNum">     434</span>              : class [[nodiscard]] TestFactoryBase {</span>
 <span id="L435"><span class="lineNum">     435</span>              :  public:</span>
-<span id="L436"><span class="lineNum">     436</span> <span class="tlaUNC tlaBgUNC">           0 :   virtual ~TestFactoryBase() = default;</span></span>
+<span id="L436"><span class="lineNum">     436</span> <span class="tlaUNC">           0 :   virtual ~TestFactoryBase() = default;</span></span>
 <span id="L437"><span class="lineNum">     437</span>              : </span>
 <span id="L438"><span class="lineNum">     438</span>              :   // Creates a test instance to run. The instance is both created and destroyed</span>
 <span id="L439"><span class="lineNum">     439</span>              :   // within TestInfoImpl::Run()</span>
@@ -911,9 +911,9 @@
 <span id="L849"><span class="lineNum">     849</span>              :  public:</span>
 <span id="L850"><span class="lineNum">     850</span>              :   static const uint32_t kMaxRange = 1u &lt;&lt; 31;</span>
 <span id="L851"><span class="lineNum">     851</span>              : </span>
-<span id="L852"><span class="lineNum">     852</span> <span class="tlaGNC tlaBgGNC">           1 :   explicit Random(uint32_t seed) : state_(seed) {}</span></span>
+<span id="L852"><span class="lineNum">     852</span> <span class="tlaGNC">           1 :   explicit Random(uint32_t seed) : state_(seed) {}</span></span>
 <span id="L853"><span class="lineNum">     853</span>              : </span>
-<span id="L854"><span class="lineNum">     854</span> <span class="tlaUNC tlaBgUNC">           0 :   void Reseed(uint32_t seed) { state_ = seed; }</span></span>
+<span id="L854"><span class="lineNum">     854</span> <span class="tlaUNC">           0 :   void Reseed(uint32_t seed) { state_ = seed; }</span></span>
 <span id="L855"><span class="lineNum">     855</span>              : </span>
 <span id="L856"><span class="lineNum">     856</span>              :   // Generates a random number from [0, range).  Crashes if 'range' is</span>
 <span id="L857"><span class="lineNum">     857</span>              :   // 0 or greater than kMaxRange.</span>

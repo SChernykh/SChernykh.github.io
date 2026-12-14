@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - side_chain.h<span style="font-size: 80%;"> (source / <a href="side_chain.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - side_chain.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryMed">76.5&nbsp;%</td>
-            <td class="headerCovTableEntry">17</td>
-            <td class="headerCovTableEntry">13</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -123,15 +123,15 @@
 <span id="L61"><span class="lineNum">      61</span>              :         // Consensus ID can be used to spawn independent P2Pools with their own sidechains</span>
 <span id="L62"><span class="lineNum">      62</span>              :         // It's never sent over the network to avoid revealing it to the possible man in the middle</span>
 <span id="L63"><span class="lineNum">      63</span>              :         // Consensus ID can therefore be used as a password to create private P2Pools</span>
-<span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC tlaBgGNC">       47331 :         [[nodiscard]] const std::vector&lt;uint8_t&gt;&amp; consensus_id() const { return m_consensusId; }</span></span>
-<span id="L65"><span class="lineNum">      65</span> <span class="tlaGNC">       70885 :         [[nodiscard]] const hash&amp; consensus_hash() const { return m_consensusHash; }</span></span>
+<span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">       47331 :         [[nodiscard]] const std::vector&lt;uint8_t&gt;&amp; consensus_id() const { return m_consensusId; }</span></span>
+<span id="L65"><span class="lineNum">      65</span> <span class="tlaGNC">       70634 :         [[nodiscard]] const hash&amp; consensus_hash() const { return m_consensusHash; }</span></span>
 <span id="L66"><span class="lineNum">      66</span> <span class="tlaGNC">        6512 :         [[nodiscard]] uint64_t chain_window_size() const { return m_chainWindowSize; }</span></span>
 <span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">       43288 :         [[nodiscard]] static NetworkType network_type() { return s_networkType; }</span></span>
 <span id="L68"><span class="lineNum">      68</span>              :         [[nodiscard]] static uint64_t network_major_version(uint64_t height);</span>
 <span id="L69"><span class="lineNum">      69</span> <span class="tlaGNC">        6818 :         [[nodiscard]] FORCEINLINE difficulty_type difficulty() const { ReadLock lock(m_curDifficultyLock); return m_curDifficulty; }</span></span>
 <span id="L70"><span class="lineNum">      70</span>              :         [[nodiscard]] difficulty_type total_hashes() const;</span>
 <span id="L71"><span class="lineNum">      71</span> <span class="tlaGNC">        6542 :         [[nodiscard]] uint64_t block_time() const { return m_targetBlockTime; }</span></span>
-<span id="L72"><span class="lineNum">      72</span> <span class="tlaUNC tlaBgUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t miner_count() const { ReadLock lock(m_seenDataLock); return m_seenWallets.size(); }</span></span>
+<span id="L72"><span class="lineNum">      72</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t miner_count() const { ReadLock lock(m_seenDataLock); return m_seenWallets.size(); }</span></span>
 <span id="L73"><span class="lineNum">      73</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t onion_pubkeys_count() const { ReadLock lock(m_seenDataLock); return m_seenOnionPubkeys.size(); }</span></span>
 <span id="L74"><span class="lineNum">      74</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t i2p_dest_hashes_count() const { ReadLock lock(m_seenDataLock); return m_seenI2PDestHashes.size(); }</span></span>
 <span id="L75"><span class="lineNum">      75</span>              :         [[nodiscard]] uint64_t last_updated() const;</span>
@@ -140,7 +140,7 @@
 <span id="L78"><span class="lineNum">      78</span>              :         [[nodiscard]] bool is_nano() const;</span>
 <span id="L79"><span class="lineNum">      79</span>              :         [[nodiscard]] bool is_beta() const;</span>
 <span id="L80"><span class="lineNum">      80</span>              : </span>
-<span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC tlaBgGNC">         131 :         [[nodiscard]] const PoolBlock* chainTip() const { return m_chainTip; }</span></span>
+<span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC">         131 :         [[nodiscard]] const PoolBlock* chainTip() const { return m_chainTip; }</span></span>
 <span id="L82"><span class="lineNum">      82</span> <span class="tlaGNC">           1 :         [[nodiscard]] bool precalcFinished() const { return m_precalcFinished.load(); }</span></span>
 <span id="L83"><span class="lineNum">      83</span>              : </span>
 <span id="L84"><span class="lineNum">      84</span>              :         [[nodiscard]] bool p2pool_update_available() const;</span>
@@ -179,7 +179,7 @@
 <span id="L117"><span class="lineNum">     117</span>              : </span>
 <span id="L118"><span class="lineNum">     118</span> <span class="tlaGNC">       40568 :         [[nodiscard]] FORCEINLINE uint64_t monero_headers_required() const { return m_chainWindowSize * 4 * m_targetBlockTime / MONERO_BLOCK_TIME; }</span></span>
 <span id="L119"><span class="lineNum">     119</span>              :         [[nodiscard]] FORCEINLINE bool is_block_too_old(uint64_t block_height, uint64_t mainchain_height) const</span>
-<span id="L120"><span class="lineNum">     120</span> <span class="tlaUNC tlaBgUNC">           0 :         {</span></span>
+<span id="L120"><span class="lineNum">     120</span> <span class="tlaUNC">           0 :         {</span></span>
 <span id="L121"><span class="lineNum">     121</span> <span class="tlaUNC">           0 :                 return (mainchain_height &gt;= block_height) &amp;&amp; (mainchain_height - block_height &gt;= monero_headers_required());</span></span>
 <span id="L122"><span class="lineNum">     122</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L123"><span class="lineNum">     123</span>              : </span>

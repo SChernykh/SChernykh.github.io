@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - block_template.cpp<span style="font-size: 80%;"> (source / <a href="block_template.cpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - block_template.cpp</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-20 09:55:25</td>
+            <td class="headerValue">2026-12-14 09:40:05</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryMed">83.0&nbsp;%</td>
-            <td class="headerCovTableEntry">47</td>
-            <td class="headerCovTableEntry">39</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -102,7 +102,7 @@
 <span id="L40"><span class="lineNum">      40</span>              : namespace p2pool {</span>
 <span id="L41"><span class="lineNum">      41</span>              : </span>
 <span id="L42"><span class="lineNum">      42</span>              : BlockTemplate::BlockTemplate(SideChain* sidechain, RandomX_Hasher_Base* hasher)</span>
-<span id="L43"><span class="lineNum">      43</span> <span class="tlaGNC tlaBgGNC">          29 :         : m_sidechain(sidechain)</span></span>
+<span id="L43"><span class="lineNum">      43</span> <span class="tlaGNC">          29 :         : m_sidechain(sidechain)</span></span>
 <span id="L44"><span class="lineNum">      44</span> <span class="tlaGNC">          29 :         , m_hasher(hasher)</span></span>
 <span id="L45"><span class="lineNum">      45</span> <span class="tlaGNC">          29 :         , m_templateId(0)</span></span>
 <span id="L46"><span class="lineNum">      46</span> <span class="tlaGNC">          29 :         , m_lastUpdated(seconds_since_epoch())</span></span>
@@ -178,10 +178,10 @@
 <span id="L116"><span class="lineNum">     116</span>              : BlockTemplate&amp; BlockTemplate::copy_nolock(const BlockTemplate&amp; b)</span>
 <span id="L117"><span class="lineNum">     117</span> <span class="tlaGNC">        6803 : {</span></span>
 <span id="L118"><span class="lineNum">     118</span> <span class="tlaGNC">        6803 :         if (this == &amp;b) {</span></span>
-<span id="L119"><span class="lineNum">     119</span> <span class="tlaUNC tlaBgUNC">           0 :                 return *this;</span></span>
+<span id="L119"><span class="lineNum">     119</span> <span class="tlaUNC">           0 :                 return *this;</span></span>
 <span id="L120"><span class="lineNum">     120</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L121"><span class="lineNum">     121</span>              : </span>
-<span id="L122"><span class="lineNum">     122</span> <span class="tlaGNC tlaBgGNC">        6803 :         m_sidechain = b.m_sidechain;</span></span>
+<span id="L122"><span class="lineNum">     122</span> <span class="tlaGNC">        6803 :         m_sidechain = b.m_sidechain;</span></span>
 <span id="L123"><span class="lineNum">     123</span> <span class="tlaGNC">        6803 :         m_hasher = b.m_hasher;</span></span>
 <span id="L124"><span class="lineNum">     124</span> <span class="tlaGNC">        6803 :         m_templateId = b.m_templateId;</span></span>
 <span id="L125"><span class="lineNum">     125</span> <span class="tlaGNC">        6803 :         m_lastUpdated = b.m_lastUpdated.load();</span></span>
@@ -240,7 +240,7 @@
 <span id="L178"><span class="lineNum">     178</span>              : </span>
 <span id="L179"><span class="lineNum">     179</span>              : // Compile time calculation of maximal W such that W^2 * BASE_BLOCK_REWARD &lt; 2^128</span>
 <span id="L180"><span class="lineNum">     180</span>              : static FORCEINLINE constexpr uint64_t get_max_median_weight()</span>
-<span id="L181"><span class="lineNum">     181</span> <span class="tlaUNC tlaBgUNC">           0 : {</span></span>
+<span id="L181"><span class="lineNum">     181</span> <span class="tlaUNC">           0 : {</span></span>
 <span id="L182"><span class="lineNum">     182</span> <span class="tlaUNC">           0 :         uint64_t a[2] = {};</span></span>
 <span id="L183"><span class="lineNum">     183</span> <span class="tlaUNC">           0 : </span></span>
 <span id="L184"><span class="lineNum">     184</span> <span class="tlaUNC">           0 :         for (int i = 63; i &gt;= 0; --i) {</span></span>
@@ -284,38 +284,38 @@
 <span id="L222"><span class="lineNum">     222</span>              : </span>
 <span id="L223"><span class="lineNum">     223</span>              : // Returns 0 on any error - both an internal error, or invalid inputs (i.e. weight is too big to pass Monero consensus rules)</span>
 <span id="L224"><span class="lineNum">     224</span>              : static FORCEINLINE uint64_t get_block_reward(uint64_t base_reward, uint64_t median_weight, uint64_t fees, uint64_t weight)</span>
-<span id="L225"><span class="lineNum">     225</span> <span class="tlaGNC tlaBgGNC">     2656446 : {</span></span>
+<span id="L225"><span class="lineNum">     225</span> <span class="tlaGNC">     2656446 : {</span></span>
 <span id="L226"><span class="lineNum">     226</span> <span class="tlaGNC">     2656446 :         if (weight &lt;= median_weight) {</span></span>
 <span id="L227"><span class="lineNum">     227</span> <span class="tlaGNC">        3300 :                 const uint64_t result = base_reward + fees;</span></span>
 <span id="L228"><span class="lineNum">     228</span> <span class="tlaGNC">        3300 :                 return (result &lt; base_reward) ? 0 : result;</span></span>
 <span id="L229"><span class="lineNum">     229</span> <span class="tlaGNC">        3300 :         }</span></span>
 <span id="L230"><span class="lineNum">     230</span>              : </span>
 <span id="L231"><span class="lineNum">     231</span> <span class="tlaGNC">     2653146 :         if (weight &gt; median_weight * 2) {</span></span>
-<span id="L232"><span class="lineNum">     232</span> <span class="tlaUNC tlaBgUNC">           0 :                 return 0;</span></span>
+<span id="L232"><span class="lineNum">     232</span> <span class="tlaUNC">           0 :                 return 0;</span></span>
 <span id="L233"><span class="lineNum">     233</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L234"><span class="lineNum">     234</span>              : </span>
 <span id="L235"><span class="lineNum">     235</span>              :         // The code below works for median_weight &lt;= this calculated value (approximately 2.38*10^13)</span>
 <span id="L236"><span class="lineNum">     236</span>              :         // Declare it as enum to guarantee it's compile time even in Debug builds</span>
-<span id="L237"><span class="lineNum">     237</span> <span class="tlaGNC tlaBgGNC">     2653146 :         enum : uint64_t { max_median_weight = get_max_median_weight() };</span></span>
+<span id="L237"><span class="lineNum">     237</span> <span class="tlaGNC">     2653146 :         enum : uint64_t { max_median_weight = get_max_median_weight() };</span></span>
 <span id="L238"><span class="lineNum">     238</span>              : </span>
 <span id="L239"><span class="lineNum">     239</span> <span class="tlaGNC">     2653146 :         if (median_weight &gt; max_median_weight) {</span></span>
-<span id="L240"><span class="lineNum">     240</span> <span class="tlaUNC tlaBgUNC">           0 :                 return 0;</span></span>
+<span id="L240"><span class="lineNum">     240</span> <span class="tlaUNC">           0 :                 return 0;</span></span>
 <span id="L241"><span class="lineNum">     241</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L242"><span class="lineNum">     242</span>              : </span>
-<span id="L243"><span class="lineNum">     243</span> <span class="tlaGNC tlaBgGNC">     2653146 :         const u128 a = u128(median_weight * 2 - weight) * weight;</span></span>
+<span id="L243"><span class="lineNum">     243</span> <span class="tlaGNC">     2653146 :         const u128 a = u128(median_weight * 2 - weight) * weight;</span></span>
 <span id="L244"><span class="lineNum">     244</span> <span class="tlaGNC">     2653146 :         const u128 b = u128(median_weight) * median_weight;</span></span>
 <span id="L245"><span class="lineNum">     245</span>              : </span>
 <span id="L246"><span class="lineNum">     246</span> <span class="tlaGNC">     2653146 :         if ((base_reward != BASE_BLOCK_REWARD) &amp;&amp; (a != 0) &amp;&amp; (u128(base_reward) &gt; u128_max / a)) {</span></span>
-<span id="L247"><span class="lineNum">     247</span> <span class="tlaUNC tlaBgUNC">           0 :                 return 0;</span></span>
+<span id="L247"><span class="lineNum">     247</span> <span class="tlaUNC">           0 :                 return 0;</span></span>
 <span id="L248"><span class="lineNum">     248</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L249"><span class="lineNum">     249</span>              : </span>
-<span id="L250"><span class="lineNum">     250</span> <span class="tlaGNC tlaBgGNC">     2653146 :         const u128 result = ((a * base_reward) / b) + fees;</span></span>
+<span id="L250"><span class="lineNum">     250</span> <span class="tlaGNC">     2653146 :         const u128 result = ((a * base_reward) / b) + fees;</span></span>
 <span id="L251"><span class="lineNum">     251</span>              : </span>
 <span id="L252"><span class="lineNum">     252</span> <span class="tlaGNC">     2653146 :         if (result.hi) {</span></span>
-<span id="L253"><span class="lineNum">     253</span> <span class="tlaUNC tlaBgUNC">           0 :                 return 0;</span></span>
+<span id="L253"><span class="lineNum">     253</span> <span class="tlaUNC">           0 :                 return 0;</span></span>
 <span id="L254"><span class="lineNum">     254</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L255"><span class="lineNum">     255</span>              : </span>
-<span id="L256"><span class="lineNum">     256</span> <span class="tlaGNC tlaBgGNC">     2653146 :         return result.lo;</span></span>
+<span id="L256"><span class="lineNum">     256</span> <span class="tlaGNC">     2653146 :         return result.lo;</span></span>
 <span id="L257"><span class="lineNum">     257</span> <span class="tlaGNC">     2653146 : }</span></span>
 <span id="L258"><span class="lineNum">     258</span>              : </span>
 <span id="L259"><span class="lineNum">     259</span>              : void BlockTemplate::shuffle_tx_order()</span>
@@ -334,7 +334,7 @@
 <span id="L272"><span class="lineNum">     272</span> <span class="tlaGNC">        6803 :         LOGINFO(6, &quot;BlockTemplate::update started&quot;);</span></span>
 <span id="L273"><span class="lineNum">     273</span>              : </span>
 <span id="L274"><span class="lineNum">     274</span> <span class="tlaGNC">        6803 :         if (data.major_version &gt; HARDFORK_SUPPORTED_VERSION) {</span></span>
-<span id="L275"><span class="lineNum">     275</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;got hardfork version &quot; &lt;&lt; data.major_version &lt;&lt; &quot;, expected &lt;= &quot; &lt;&lt; HARDFORK_SUPPORTED_VERSION);</span></span>
+<span id="L275"><span class="lineNum">     275</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;got hardfork version &quot; &lt;&lt; data.major_version &lt;&lt; &quot;, expected &lt;= &quot; &lt;&lt; HARDFORK_SUPPORTED_VERSION);</span></span>
 <span id="L276"><span class="lineNum">     276</span> <span class="tlaUNC">           0 :                 return;</span></span>
 <span id="L277"><span class="lineNum">     277</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L278"><span class="lineNum">     278</span>              : </span>
@@ -342,7 +342,7 @@
 <span id="L280"><span class="lineNum">     280</span>              :         // instead of using temporary variables and making a quick swap in the end</span>
 <span id="L281"><span class="lineNum">     281</span>              :         //</span>
 <span id="L282"><span class="lineNum">     282</span>              :         // All readers will line up for the new template instead of using the outdated template</span>
-<span id="L283"><span class="lineNum">     283</span> <span class="tlaGNC tlaBgGNC">        6803 :         WriteLock lock(m_lock);</span></span>
+<span id="L283"><span class="lineNum">     283</span> <span class="tlaGNC">        6803 :         WriteLock lock(m_lock);</span></span>
 <span id="L284"><span class="lineNum">     284</span>              : </span>
 <span id="L285"><span class="lineNum">     285</span> <span class="tlaGNC">        6803 :         if (m_templateId &gt; 0) {</span></span>
 <span id="L286"><span class="lineNum">     286</span> <span class="tlaGNC">        6774 :                 *m_oldTemplates[m_templateId % array_size(&amp;BlockTemplate::m_oldTemplates)] = *this;</span></span>
@@ -353,12 +353,12 @@
 <span id="L291"><span class="lineNum">     291</span>              : </span>
 <span id="L292"><span class="lineNum">     292</span>              :         // When block template generation fails for any reason</span>
 <span id="L293"><span class="lineNum">     293</span> <span class="tlaGNC">        6803 :         auto use_old_template = [this]() {</span></span>
-<span id="L294"><span class="lineNum">     294</span> <span class="tlaUNC tlaBgUNC">           0 :                 const uint32_t id = m_templateId - 1;</span></span>
+<span id="L294"><span class="lineNum">     294</span> <span class="tlaUNC">           0 :                 const uint32_t id = m_templateId - 1;</span></span>
 <span id="L295"><span class="lineNum">     295</span> <span class="tlaUNC">           0 :                 LOGWARN(4, &quot;using old block template with ID = &quot; &lt;&lt; id);</span></span>
 <span id="L296"><span class="lineNum">     296</span> <span class="tlaUNC">           0 :                 copy_nolock(*m_oldTemplates[id % array_size(&amp;BlockTemplate::m_oldTemplates)]);</span></span>
 <span id="L297"><span class="lineNum">     297</span> <span class="tlaUNC">           0 :         };</span></span>
 <span id="L298"><span class="lineNum">     298</span>              : </span>
-<span id="L299"><span class="lineNum">     299</span> <span class="tlaGNC tlaBgGNC">        6803 :         m_height = data.height;</span></span>
+<span id="L299"><span class="lineNum">     299</span> <span class="tlaGNC">        6803 :         m_height = data.height;</span></span>
 <span id="L300"><span class="lineNum">     300</span> <span class="tlaGNC">        6803 :         m_difficulty = data.difficulty;</span></span>
 <span id="L301"><span class="lineNum">     301</span> <span class="tlaGNC">        6803 :         m_seedHash = data.seed_hash;</span></span>
 <span id="L302"><span class="lineNum">     302</span>              : </span>
@@ -402,12 +402,12 @@
 <span id="L340"><span class="lineNum">     340</span> <span class="tlaGNC">        6803 :         m_poolBlockTemplate-&gt;m_fcmp_pp_tree_root = data.fcmp_pp_tree_root;</span></span>
 <span id="L341"><span class="lineNum">     341</span>              : </span>
 <span id="L342"><span class="lineNum">     342</span> <span class="tlaGNC">        6803 :         if (!m_sidechain-&gt;fill_sidechain_data(*m_poolBlockTemplate, m_payoutWindow, &amp;m_bottomHeight)) {</span></span>
-<span id="L343"><span class="lineNum">     343</span> <span class="tlaUNC tlaBgUNC">           0 :                 use_old_template();</span></span>
+<span id="L343"><span class="lineNum">     343</span> <span class="tlaUNC">           0 :                 use_old_template();</span></span>
 <span id="L344"><span class="lineNum">     344</span> <span class="tlaUNC">           0 :                 return;</span></span>
 <span id="L345"><span class="lineNum">     345</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L346"><span class="lineNum">     346</span>              : </span>
 <span id="L347"><span class="lineNum">     347</span>              :         // Pre-calculate outputs to speed up miner tx generation</span>
-<span id="L348"><span class="lineNum">     348</span> <span class="tlaGNC tlaBgGNC">        6803 :         struct Precalc {</span></span>
+<span id="L348"><span class="lineNum">     348</span> <span class="tlaGNC">        6803 :         struct Precalc {</span></span>
 <span id="L349"><span class="lineNum">     349</span> <span class="tlaGNC">        6803 :                 Precalc(const std::vector&lt;MinerShare&gt;&amp; shares, const hash&amp; k, uint8_t v, uint64_t h) : txKeySec(k), major_version(v), height(h)</span></span>
 <span id="L350"><span class="lineNum">     350</span> <span class="tlaGNC">        6803 :                 {</span></span>
 <span id="L351"><span class="lineNum">     351</span> <span class="tlaGNC">        6756 :                         uv_sem_init_checked(&amp;sem, 0);</span></span>
@@ -433,14 +433,14 @@
 <span id="L371"><span class="lineNum">     371</span> <span class="tlaGNC">        6756 :                         LOGINFO(6, &quot;BlockTemplate::update batch start&quot;);</span></span>
 <span id="L372"><span class="lineNum">     372</span>              : </span>
 <span id="L373"><span class="lineNum">     373</span> <span class="tlaGNC">        6756 :                         if (major_version &gt;= HARDFORK_VERSION_CARROT) {</span></span>
-<span id="L374"><span class="lineNum">     374</span> <span class="tlaUNC tlaBgUNC">           0 :                                 std::vector&lt;carrot::coinbase_secrets&gt; secrets;</span></span>
+<span id="L374"><span class="lineNum">     374</span> <span class="tlaUNC">           0 :                                 std::vector&lt;carrot::coinbase_secrets&gt; secrets;</span></span>
 <span id="L375"><span class="lineNum">     375</span>              : </span>
 <span id="L376"><span class="lineNum">     376</span>              :                                 // Non-zero retry counter is so improbable we can just always use 0 where it's not critical for consensus</span>
 <span id="L377"><span class="lineNum">     377</span> <span class="tlaUNC">           0 :                                 if (!carrot::batch_coinbase_secrets(txKeySec, 0, height, wallet_ptrs, secrets)) {</span></span>
 <span id="L378"><span class="lineNum">     378</span> <span class="tlaUNC">           0 :                                         return;</span></span>
 <span id="L379"><span class="lineNum">     379</span> <span class="tlaUNC">           0 :                                 }</span></span>
 <span id="L380"><span class="lineNum">     380</span> <span class="tlaUNC">           0 :                         }</span></span>
-<span id="L381"><span class="lineNum">     381</span> <span class="tlaGNC tlaBgGNC">        6756 :                         else {</span></span>
+<span id="L381"><span class="lineNum">     381</span> <span class="tlaGNC">        6756 :                         else {</span></span>
 <span id="L382"><span class="lineNum">     382</span> <span class="tlaGNC">        6756 :                                 std::vector&lt;std::pair&lt;hash, size_t&gt;&gt; in;</span></span>
 <span id="L383"><span class="lineNum">     383</span> <span class="tlaGNC">        6756 :                                 std::vector&lt;std::pair&lt;hash, int32_t&gt;&gt; out;</span></span>
 <span id="L384"><span class="lineNum">     384</span>              : </span>
@@ -452,10 +452,10 @@
 <span id="L390"><span class="lineNum">     390</span> <span class="tlaGNC">        8274 :                                 }</span></span>
 <span id="L391"><span class="lineNum">     391</span>              : </span>
 <span id="L392"><span class="lineNum">     392</span> <span class="tlaGNC">        6756 :                                 if (!batch_derivations(in, txKeySec, out)) {</span></span>
-<span id="L393"><span class="lineNum">     393</span> <span class="tlaUNC tlaBgUNC">           0 :                                         return;</span></span>
+<span id="L393"><span class="lineNum">     393</span> <span class="tlaUNC">           0 :                                         return;</span></span>
 <span id="L394"><span class="lineNum">     394</span> <span class="tlaUNC">           0 :                                 }</span></span>
 <span id="L395"><span class="lineNum">     395</span>              : </span>
-<span id="L396"><span class="lineNum">     396</span> <span class="tlaGNC tlaBgGNC">        6756 :                                 LOGINFO(6, &quot;BlockTemplate::update batch, stage 2 start&quot;);</span></span>
+<span id="L396"><span class="lineNum">     396</span> <span class="tlaGNC">        6756 :                                 LOGINFO(6, &quot;BlockTemplate::update batch, stage 2 start&quot;);</span></span>
 <span id="L397"><span class="lineNum">     397</span>              : </span>
 <span id="L398"><span class="lineNum">     398</span> <span class="tlaGNC">        6756 :                                 std::vector&lt;batch_public_key_input&gt; in2;</span></span>
 <span id="L399"><span class="lineNum">     399</span> <span class="tlaGNC">        6756 :                                 std::vector&lt;std::pair&lt;hash, bool&gt;&gt; out2;</span></span>
@@ -466,9 +466,9 @@
 <span id="L404"><span class="lineNum">     404</span> <span class="tlaGNC">        8274 :                                 }</span></span>
 <span id="L405"><span class="lineNum">     405</span>              : </span>
 <span id="L406"><span class="lineNum">     406</span> <span class="tlaGNC">        6756 :                                 if (!batch_public_keys(in2, out2)) {</span></span>
-<span id="L407"><span class="lineNum">     407</span> <span class="tlaUNC tlaBgUNC">           0 :                                         return;</span></span>
+<span id="L407"><span class="lineNum">     407</span> <span class="tlaUNC">           0 :                                         return;</span></span>
 <span id="L408"><span class="lineNum">     408</span> <span class="tlaUNC">           0 :                                 }</span></span>
-<span id="L409"><span class="lineNum">     409</span> <span class="tlaGNC tlaBgGNC">        6756 :                         }</span></span>
+<span id="L409"><span class="lineNum">     409</span> <span class="tlaGNC">        6756 :                         }</span></span>
 <span id="L410"><span class="lineNum">     410</span>              : </span>
 <span id="L411"><span class="lineNum">     411</span> <span class="tlaGNC">        6756 :                         LOGINFO(6, &quot;BlockTemplate::update batch end&quot;);</span></span>
 <span id="L412"><span class="lineNum">     412</span> <span class="tlaGNC">        6756 :                 }</span></span>
@@ -532,20 +532,20 @@
 <span id="L470"><span class="lineNum">     470</span> <span class="tlaGNC">           2 :         }</span></span>
 <span id="L471"><span class="lineNum">     471</span>              : </span>
 <span id="L472"><span class="lineNum">     472</span> <span class="tlaGNC">        6803 :         if (!params.m_onionPubkey.empty()) {</span></span>
-<span id="L473"><span class="lineNum">     473</span> <span class="tlaUNC tlaBgUNC">           0 :                 uint8_t buf[HASH_SIZE + 2] = {};</span></span>
+<span id="L473"><span class="lineNum">     473</span> <span class="tlaUNC">           0 :                 uint8_t buf[HASH_SIZE + 2] = {};</span></span>
 <span id="L474"><span class="lineNum">     474</span> <span class="tlaUNC">           0 :                 memcpy(buf, params.m_onionPubkey.h, HASH_SIZE);</span></span>
 <span id="L475"><span class="lineNum">     475</span>              : </span>
 <span id="L476"><span class="lineNum">     476</span> <span class="tlaUNC">           0 :                 m_poolBlockTemplate-&gt;m_mergeMiningExtra.emplace(keccak_onion_address_v3, std::vector(buf, buf + sizeof(buf)));</span></span>
 <span id="L477"><span class="lineNum">     477</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L478"><span class="lineNum">     478</span>              : </span>
-<span id="L479"><span class="lineNum">     479</span> <span class="tlaGNC tlaBgGNC">        6803 :         if (!params.m_i2pDestinationHash.empty()) {</span></span>
-<span id="L480"><span class="lineNum">     480</span> <span class="tlaUNC tlaBgUNC">           0 :                 uint8_t buf[HASH_SIZE + 2] = {};</span></span>
+<span id="L479"><span class="lineNum">     479</span> <span class="tlaGNC">        6803 :         if (!params.m_i2pDestinationHash.empty()) {</span></span>
+<span id="L480"><span class="lineNum">     480</span> <span class="tlaUNC">           0 :                 uint8_t buf[HASH_SIZE + 2] = {};</span></span>
 <span id="L481"><span class="lineNum">     481</span> <span class="tlaUNC">           0 :                 memcpy(buf, params.m_i2pDestinationHash.h, HASH_SIZE);</span></span>
 <span id="L482"><span class="lineNum">     482</span>              : </span>
 <span id="L483"><span class="lineNum">     483</span> <span class="tlaUNC">           0 :                 m_poolBlockTemplate-&gt;m_mergeMiningExtra.emplace(keccak_i2p_b32_address, std::vector(buf, buf + sizeof(buf)));</span></span>
 <span id="L484"><span class="lineNum">     484</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L485"><span class="lineNum">     485</span>              : </span>
-<span id="L486"><span class="lineNum">     486</span> <span class="tlaGNC tlaBgGNC">        6803 :         m_poolBlockTemplate-&gt;m_sidechainId = {};</span></span>
+<span id="L486"><span class="lineNum">     486</span> <span class="tlaGNC">        6803 :         m_poolBlockTemplate-&gt;m_sidechainId = {};</span></span>
 <span id="L487"><span class="lineNum">     487</span> <span class="tlaGNC">        6803 :         m_poolBlockTemplate-&gt;m_auxChains = data.aux_chains;</span></span>
 <span id="L488"><span class="lineNum">     488</span> <span class="tlaGNC">        6803 :         m_poolBlockTemplate-&gt;m_auxNonce = data.aux_nonce;</span></span>
 <span id="L489"><span class="lineNum">     489</span>              : </span>
@@ -619,7 +619,7 @@
 <span id="L557"><span class="lineNum">     557</span> <span class="tlaGNC">       13606 :                 bool loop_detected = false;</span></span>
 <span id="L558"><span class="lineNum">     558</span>              : </span>
 <span id="L559"><span class="lineNum">     559</span> <span class="tlaGNC">       13606 :                 for (size_t i = 0; i + 1 &lt; iter; ++i) {</span></span>
-<span id="L560"><span class="lineNum">     560</span> <span class="tlaUNC tlaBgUNC">           0 :                         if (reward_estimate_history[i] == reward_estimate) {</span></span>
+<span id="L560"><span class="lineNum">     560</span> <span class="tlaUNC">           0 :                         if (reward_estimate_history[i] == reward_estimate) {</span></span>
 <span id="L561"><span class="lineNum">     561</span> <span class="tlaUNC">           0 :                                 loop_detected = true;</span></span>
 <span id="L562"><span class="lineNum">     562</span> <span class="tlaUNC">           0 :                                 ++loop_escape_tx_drop_count;</span></span>
 <span id="L563"><span class="lineNum">     563</span> <span class="tlaUNC">           0 :                                 break;</span></span>
@@ -627,22 +627,22 @@
 <span id="L565"><span class="lineNum">     565</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L566"><span class="lineNum">     566</span>              : </span>
 <span id="L567"><span class="lineNum">     567</span>              :                 // The last 2 iterations use a different loop escape mechanism</span>
-<span id="L568"><span class="lineNum">     568</span> <span class="tlaGNC tlaBgGNC">       13606 :                 if (iter &gt;= MAX_ITER - 2) {</span></span>
-<span id="L569"><span class="lineNum">     569</span> <span class="tlaUNC tlaBgUNC">           0 :                         loop_escape_tx_drop_count = 0;</span></span>
+<span id="L568"><span class="lineNum">     568</span> <span class="tlaGNC">       13606 :                 if (iter &gt;= MAX_ITER - 2) {</span></span>
+<span id="L569"><span class="lineNum">     569</span> <span class="tlaUNC">           0 :                         loop_escape_tx_drop_count = 0;</span></span>
 <span id="L570"><span class="lineNum">     570</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L571"><span class="lineNum">     571</span>              : </span>
-<span id="L572"><span class="lineNum">     572</span> <span class="tlaGNC tlaBgGNC">       13606 :                 if (!SideChain::split_reward(data.major_version, reward_estimate, m_payoutWindow, m_wallets, m_rewards)) {</span></span>
-<span id="L573"><span class="lineNum">     573</span> <span class="tlaUNC tlaBgUNC">           0 :                         use_old_template();</span></span>
+<span id="L572"><span class="lineNum">     572</span> <span class="tlaGNC">       13606 :                 if (!SideChain::split_reward(data.major_version, reward_estimate, m_payoutWindow, m_wallets, m_rewards)) {</span></span>
+<span id="L573"><span class="lineNum">     573</span> <span class="tlaUNC">           0 :                         use_old_template();</span></span>
 <span id="L574"><span class="lineNum">     574</span> <span class="tlaUNC">           0 :                         return;</span></span>
 <span id="L575"><span class="lineNum">     575</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L576"><span class="lineNum">     576</span>              : </span>
-<span id="L577"><span class="lineNum">     577</span> <span class="tlaGNC tlaBgGNC">       13606 :                 if (create_miner_tx(data, true) &lt; 0) {</span></span>
-<span id="L578"><span class="lineNum">     578</span> <span class="tlaUNC tlaBgUNC">           0 :                         use_old_template();</span></span>
+<span id="L577"><span class="lineNum">     577</span> <span class="tlaGNC">       13606 :                 if (create_miner_tx(data, true) &lt; 0) {</span></span>
+<span id="L578"><span class="lineNum">     578</span> <span class="tlaUNC">           0 :                         use_old_template();</span></span>
 <span id="L579"><span class="lineNum">     579</span> <span class="tlaUNC">           0 :                         return;</span></span>
 <span id="L580"><span class="lineNum">     580</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L581"><span class="lineNum">     581</span>              : </span>
 <span id="L582"><span class="lineNum">     582</span>              :                 // If miner tx size didn't change between iterations, and we're not escaping a loop now, then the algorithm converged</span>
-<span id="L583"><span class="lineNum">     583</span> <span class="tlaGNC tlaBgGNC">       13606 :                 if ((m_minerTx.size() == miner_tx_weight) &amp;&amp; !loop_detected &amp;&amp; (iter != MAX_ITER - 2)) {</span></span>
+<span id="L583"><span class="lineNum">     583</span> <span class="tlaGNC">       13606 :                 if ((m_minerTx.size() == miner_tx_weight) &amp;&amp; !loop_detected &amp;&amp; (iter != MAX_ITER - 2)) {</span></span>
 <span id="L584"><span class="lineNum">     584</span> <span class="tlaGNC">        6803 :                         break;</span></span>
 <span id="L585"><span class="lineNum">     585</span> <span class="tlaGNC">        6803 :                 }</span></span>
 <span id="L586"><span class="lineNum">     586</span>              : </span>
@@ -661,10 +661,10 @@
 <span id="L599"><span class="lineNum">     599</span>              : </span>
 <span id="L600"><span class="lineNum">     600</span>              :                         // Drop transactions to break the loop</span>
 <span id="L601"><span class="lineNum">     601</span> <span class="tlaGNC">        6795 :                         for (size_t i = 0; (i &lt; loop_escape_tx_drop_count) &amp;&amp; !m_mempoolTxsOrder.empty(); ++i) {</span></span>
-<span id="L602"><span class="lineNum">     602</span> <span class="tlaUNC tlaBgUNC">           0 :                                 m_mempoolTxsOrder.pop_back();</span></span>
+<span id="L602"><span class="lineNum">     602</span> <span class="tlaUNC">           0 :                                 m_mempoolTxsOrder.pop_back();</span></span>
 <span id="L603"><span class="lineNum">     603</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L604"><span class="lineNum">     604</span>              : </span>
-<span id="L605"><span class="lineNum">     605</span> <span class="tlaGNC tlaBgGNC">        6795 :                         shuffle_tx_order();</span></span>
+<span id="L605"><span class="lineNum">     605</span> <span class="tlaGNC">        6795 :                         shuffle_tx_order();</span></span>
 <span id="L606"><span class="lineNum">     606</span>              : </span>
 <span id="L607"><span class="lineNum">     607</span> <span class="tlaGNC">        6795 :                         m_numTransactionHashes = m_mempoolTxsOrder.size();</span></span>
 <span id="L608"><span class="lineNum">     608</span> <span class="tlaGNC">        6795 :                         m_transactionHashes.assign(HASH_SIZE, 0);</span></span>
@@ -682,11 +682,11 @@
 <span id="L620"><span class="lineNum">     620</span> <span class="tlaGNC">          10 :                                 const TxMempoolData&amp; tx = m_mempoolTxs[m_mempoolTxsOrder[i]];</span></span>
 <span id="L621"><span class="lineNum">     621</span>              : </span>
 <span id="L622"><span class="lineNum">     622</span> <span class="tlaGNC">          10 :                                 if (!m_transactionHashesSet.insert(tx.id).second) {</span></span>
-<span id="L623"><span class="lineNum">     623</span> <span class="tlaUNC tlaBgUNC">           0 :                                         LOGERR(1, &quot;Added transaction &quot; &lt;&lt; tx.id &lt;&lt; &quot; twice. Fix the code!&quot;);</span></span>
+<span id="L623"><span class="lineNum">     623</span> <span class="tlaUNC">           0 :                                         LOGERR(1, &quot;Added transaction &quot; &lt;&lt; tx.id &lt;&lt; &quot; twice. Fix the code!&quot;);</span></span>
 <span id="L624"><span class="lineNum">     624</span> <span class="tlaUNC">           0 :                                         continue;</span></span>
 <span id="L625"><span class="lineNum">     625</span> <span class="tlaUNC">           0 :                                 }</span></span>
 <span id="L626"><span class="lineNum">     626</span>              : </span>
-<span id="L627"><span class="lineNum">     627</span> <span class="tlaGNC tlaBgGNC">          10 :                                 const hash h = tx.id;</span></span>
+<span id="L627"><span class="lineNum">     627</span> <span class="tlaGNC">          10 :                                 const hash h = tx.id;</span></span>
 <span id="L628"><span class="lineNum">     628</span> <span class="tlaGNC">          10 :                                 m_transactionHashes.insert(m_transactionHashes.end(), h.h, h.h + HASH_SIZE);</span></span>
 <span id="L629"><span class="lineNum">     629</span>              : </span>
 <span id="L630"><span class="lineNum">     630</span> <span class="tlaGNC">          10 :                                 final_fees += tx.fee;</span></span>
@@ -714,10 +714,10 @@
 <span id="L652"><span class="lineNum">     652</span>              :                                 // Don't go into the penalty zone on the last 2 iterations to guarantee convergence</span>
 <span id="L653"><span class="lineNum">     653</span>              :                                 // Use the fixed &quot;miner_tx_weight_estimate&quot; instead of variable &quot;miner_tx_weight&quot; here to avoid pathological loops</span>
 <span id="L654"><span class="lineNum">     654</span> <span class="tlaGNC">       27264 :                                 if ((iter &gt;= MAX_ITER - 2) &amp;&amp; (final_weight + tx.weight + w - miner_tx_weight &gt; data.median_weight)) {</span></span>
-<span id="L655"><span class="lineNum">     655</span> <span class="tlaUNC tlaBgUNC">           0 :                                         continue;</span></span>
+<span id="L655"><span class="lineNum">     655</span> <span class="tlaUNC">           0 :                                         continue;</span></span>
 <span id="L656"><span class="lineNum">     656</span> <span class="tlaUNC">           0 :                                 }</span></span>
 <span id="L657"><span class="lineNum">     657</span>              : </span>
-<span id="L658"><span class="lineNum">     658</span> <span class="tlaGNC tlaBgGNC">       27264 :                                 int k = -1;</span></span>
+<span id="L658"><span class="lineNum">     658</span> <span class="tlaGNC">       27264 :                                 int k = -1;</span></span>
 <span id="L659"><span class="lineNum">     659</span>              : </span>
 <span id="L660"><span class="lineNum">     660</span> <span class="tlaGNC">       27264 :                                 const uint64_t reward = get_block_reward(base_reward, data.median_weight, final_fees + tx.fee, final_weight + tx.weight);</span></span>
 <span id="L661"><span class="lineNum">     661</span>              : </span>
@@ -762,10 +762,10 @@
 <span id="L700"><span class="lineNum">     700</span>              : </span>
 <span id="L701"><span class="lineNum">     701</span>              :                         // Drop transactions to break the loop</span>
 <span id="L702"><span class="lineNum">     702</span> <span class="tlaGNC">           8 :                         for (size_t i = 0; (i &lt; loop_escape_tx_drop_count) &amp;&amp; !m_mempoolTxsOrder2.empty(); ++i) {</span></span>
-<span id="L703"><span class="lineNum">     703</span> <span class="tlaUNC tlaBgUNC">           0 :                                 m_mempoolTxsOrder2.pop_back();</span></span>
+<span id="L703"><span class="lineNum">     703</span> <span class="tlaUNC">           0 :                                 m_mempoolTxsOrder2.pop_back();</span></span>
 <span id="L704"><span class="lineNum">     704</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L705"><span class="lineNum">     705</span>              : </span>
-<span id="L706"><span class="lineNum">     706</span> <span class="tlaGNC tlaBgGNC">           8 :                         m_mempoolTxsOrder = m_mempoolTxsOrder2;</span></span>
+<span id="L706"><span class="lineNum">     706</span> <span class="tlaGNC">           8 :                         m_mempoolTxsOrder = m_mempoolTxsOrder2;</span></span>
 <span id="L707"><span class="lineNum">     707</span>              : </span>
 <span id="L708"><span class="lineNum">     708</span> <span class="tlaGNC">           8 :                         final_fees = 0;</span></span>
 <span id="L709"><span class="lineNum">     709</span> <span class="tlaGNC">           8 :                         final_weight = miner_tx_weight;</span></span>
@@ -776,23 +776,23 @@
 <span id="L714"><span class="lineNum">     714</span> <span class="tlaGNC">           8 :                         m_transactionHashes.assign(HASH_SIZE, 0);</span></span>
 <span id="L715"><span class="lineNum">     715</span>              : </span>
 <span id="L716"><span class="lineNum">     716</span> <span class="tlaGNC">           8 :                         if (data.major_version &gt;= HARDFORK_VERSION_FCMP_PP) {</span></span>
-<span id="L717"><span class="lineNum">     717</span> <span class="tlaUNC tlaBgUNC">           0 :                                 m_transactionHashes.emplace_back(data.fcmp_pp_n_tree_layers);</span></span>
+<span id="L717"><span class="lineNum">     717</span> <span class="tlaUNC">           0 :                                 m_transactionHashes.emplace_back(data.fcmp_pp_n_tree_layers);</span></span>
 <span id="L718"><span class="lineNum">     718</span> <span class="tlaUNC">           0 :                                 m_transactionHashes.insert(m_transactionHashes.end(), HASH_SIZE - 1, 0);</span></span>
 <span id="L719"><span class="lineNum">     719</span> <span class="tlaUNC">           0 :                                 m_transactionHashes.insert(m_transactionHashes.end(), data.fcmp_pp_tree_root.h, data.fcmp_pp_tree_root.h + HASH_SIZE);</span></span>
 <span id="L720"><span class="lineNum">     720</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L721"><span class="lineNum">     721</span>              : </span>
-<span id="L722"><span class="lineNum">     722</span> <span class="tlaGNC tlaBgGNC">           8 :                         m_transactionHashesSet.clear();</span></span>
+<span id="L722"><span class="lineNum">     722</span> <span class="tlaGNC">           8 :                         m_transactionHashesSet.clear();</span></span>
 <span id="L723"><span class="lineNum">     723</span> <span class="tlaGNC">           8 :                         m_transactionHashesSet.reserve(m_mempoolTxsOrder.size());</span></span>
 <span id="L724"><span class="lineNum">     724</span>              : </span>
 <span id="L725"><span class="lineNum">     725</span> <span class="tlaGNC">        1321 :                         for (size_t i = 0; i &lt; m_mempoolTxsOrder.size(); ++i) {</span></span>
 <span id="L726"><span class="lineNum">     726</span> <span class="tlaGNC">        1313 :                                 const TxMempoolData&amp; tx = m_mempoolTxs[m_mempoolTxsOrder[i]];</span></span>
 <span id="L727"><span class="lineNum">     727</span>              : </span>
 <span id="L728"><span class="lineNum">     728</span> <span class="tlaGNC">        1313 :                                 if (!m_transactionHashesSet.insert(tx.id).second) {</span></span>
-<span id="L729"><span class="lineNum">     729</span> <span class="tlaUNC tlaBgUNC">           0 :                                         LOGERR(1, &quot;Added transaction &quot; &lt;&lt; tx.id &lt;&lt; &quot; twice. Fix the code!&quot;);</span></span>
+<span id="L729"><span class="lineNum">     729</span> <span class="tlaUNC">           0 :                                         LOGERR(1, &quot;Added transaction &quot; &lt;&lt; tx.id &lt;&lt; &quot; twice. Fix the code!&quot;);</span></span>
 <span id="L730"><span class="lineNum">     730</span> <span class="tlaUNC">           0 :                                         continue;</span></span>
 <span id="L731"><span class="lineNum">     731</span> <span class="tlaUNC">           0 :                                 }</span></span>
 <span id="L732"><span class="lineNum">     732</span>              : </span>
-<span id="L733"><span class="lineNum">     733</span> <span class="tlaGNC tlaBgGNC">        1313 :                                 const hash h = tx.id;</span></span>
+<span id="L733"><span class="lineNum">     733</span> <span class="tlaGNC">        1313 :                                 const hash h = tx.id;</span></span>
 <span id="L734"><span class="lineNum">     734</span> <span class="tlaGNC">        1313 :                                 m_transactionHashes.insert(m_transactionHashes.end(), h.h, h.h + HASH_SIZE);</span></span>
 <span id="L735"><span class="lineNum">     735</span>              : </span>
 <span id="L736"><span class="lineNum">     736</span> <span class="tlaGNC">        1313 :                                 final_fees += tx.fee;</span></span>
@@ -802,7 +802,7 @@
 <span id="L740"><span class="lineNum">     740</span> <span class="tlaGNC">           8 :                         final_reward = get_block_reward(base_reward, data.median_weight, final_fees, final_weight);</span></span>
 <span id="L741"><span class="lineNum">     741</span>              : </span>
 <span id="L742"><span class="lineNum">     742</span> <span class="tlaGNC">           8 :                         if (final_reward &lt; base_reward) {</span></span>
-<span id="L743"><span class="lineNum">     743</span> <span class="tlaUNC tlaBgUNC">           0 :                                 LOGERR(1, &quot;final_reward &lt; base_reward, this should never happen. Fix the code!&quot;);</span></span>
+<span id="L743"><span class="lineNum">     743</span> <span class="tlaUNC">           0 :                                 LOGERR(1, &quot;final_reward &lt; base_reward, this should never happen. Fix the code!&quot;);</span></span>
 <span id="L744"><span class="lineNum">     744</span> <span class="tlaUNC">           0 :                                 use_old_template();</span></span>
 <span id="L745"><span class="lineNum">     745</span> <span class="tlaUNC">           0 :                                 return;</span></span>
 <span id="L746"><span class="lineNum">     746</span> <span class="tlaUNC">           0 :                         }</span></span>
@@ -832,31 +832,31 @@
 <span id="L770"><span class="lineNum">     770</span>              :                                 }</span>
 <span id="L771"><span class="lineNum">     771</span>              :                         }</span>
 <span id="L772"><span class="lineNum">     772</span>              : #endif</span>
-<span id="L773"><span class="lineNum">     773</span> <span class="tlaGNC tlaBgGNC">           8 :                 }</span></span>
+<span id="L773"><span class="lineNum">     773</span> <span class="tlaGNC">           8 :                 }</span></span>
 <span id="L774"><span class="lineNum">     774</span> <span class="tlaGNC">        6803 :         }</span></span>
 <span id="L775"><span class="lineNum">     775</span>              : </span>
 <span id="L776"><span class="lineNum">     776</span>              :         // Iterative algorithm didn't converge</span>
 <span id="L777"><span class="lineNum">     777</span> <span class="tlaGNC">        6803 :         if (!final_weight || (final_reward != reward_estimate)) {</span></span>
-<span id="L778"><span class="lineNum">     778</span> <span class="tlaUNC tlaBgUNC">           0 :                 use_old_template();</span></span>
+<span id="L778"><span class="lineNum">     778</span> <span class="tlaUNC">           0 :                 use_old_template();</span></span>
 <span id="L779"><span class="lineNum">     779</span> <span class="tlaUNC">           0 :                 return;</span></span>
 <span id="L780"><span class="lineNum">     780</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L781"><span class="lineNum">     781</span>              : </span>
-<span id="L782"><span class="lineNum">     782</span> <span class="tlaGNC tlaBgGNC">        6803 :         if (precalc) {</span></span>
+<span id="L782"><span class="lineNum">     782</span> <span class="tlaGNC">        6803 :         if (precalc) {</span></span>
 <span id="L783"><span class="lineNum">     783</span> <span class="tlaGNC">           8 :                 uv_sem_wait(&amp;precalc-&gt;sem);</span></span>
 <span id="L784"><span class="lineNum">     784</span> <span class="tlaGNC">           8 :         }</span></span>
 <span id="L785"><span class="lineNum">     785</span>              : </span>
 <span id="L786"><span class="lineNum">     786</span> <span class="tlaGNC">        6803 :         if (create_miner_tx(data, false) &lt; 0) {</span></span>
-<span id="L787"><span class="lineNum">     787</span> <span class="tlaUNC tlaBgUNC">           0 :                 use_old_template();</span></span>
+<span id="L787"><span class="lineNum">     787</span> <span class="tlaUNC">           0 :                 use_old_template();</span></span>
 <span id="L788"><span class="lineNum">     788</span> <span class="tlaUNC">           0 :                 return;</span></span>
 <span id="L789"><span class="lineNum">     789</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L790"><span class="lineNum">     790</span>              : </span>
-<span id="L791"><span class="lineNum">     791</span> <span class="tlaGNC tlaBgGNC">        6803 :         if (m_minerTx.size() != miner_tx_weight) {</span></span>
-<span id="L792"><span class="lineNum">     792</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;miner tx size changed after adjusting reward&quot;);</span></span>
+<span id="L791"><span class="lineNum">     791</span> <span class="tlaGNC">        6803 :         if (m_minerTx.size() != miner_tx_weight) {</span></span>
+<span id="L792"><span class="lineNum">     792</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;miner tx size changed after adjusting reward&quot;);</span></span>
 <span id="L793"><span class="lineNum">     793</span> <span class="tlaUNC">           0 :                 use_old_template();</span></span>
 <span id="L794"><span class="lineNum">     794</span> <span class="tlaUNC">           0 :                 return;</span></span>
 <span id="L795"><span class="lineNum">     795</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L796"><span class="lineNum">     796</span>              : </span>
-<span id="L797"><span class="lineNum">     797</span> <span class="tlaGNC tlaBgGNC">        6803 :         m_finalReward = final_reward;</span></span>
+<span id="L797"><span class="lineNum">     797</span> <span class="tlaGNC">        6803 :         m_finalReward = final_reward;</span></span>
 <span id="L798"><span class="lineNum">     798</span>              : </span>
 <span id="L799"><span class="lineNum">     799</span> <span class="tlaGNC">        6803 :         m_blockTemplateBlob = m_blockHeader;</span></span>
 <span id="L800"><span class="lineNum">     800</span> <span class="tlaGNC">        6803 :         m_extraNonceOffsetInTemplate += m_blockHeader.size();</span></span>
@@ -918,10 +918,10 @@
 <span id="L856"><span class="lineNum">     856</span>              : </span>
 <span id="L857"><span class="lineNum">     857</span> <span class="tlaGNC">        6803 :                         keccak_step(in, inlen, m_sidechainHashKeccakState);</span></span>
 <span id="L858"><span class="lineNum">     858</span> <span class="tlaGNC">        6803 :                 }</span></span>
-<span id="L859"><span class="lineNum">     859</span> <span class="tlaUNC tlaBgUNC">           0 :                 else {</span></span>
+<span id="L859"><span class="lineNum">     859</span> <span class="tlaUNC">           0 :                 else {</span></span>
 <span id="L860"><span class="lineNum">     860</span> <span class="tlaUNC">           0 :                         m_sidechainHashInputLength = 0;</span></span>
 <span id="L861"><span class="lineNum">     861</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L862"><span class="lineNum">     862</span> <span class="tlaGNC tlaBgGNC">        6803 :         }</span></span>
+<span id="L862"><span class="lineNum">     862</span> <span class="tlaGNC">        6803 :         }</span></span>
 <span id="L863"><span class="lineNum">     863</span>              : </span>
 <span id="L864"><span class="lineNum">     864</span> <span class="tlaGNC">        6803 :         m_fullDataBlob = m_blockTemplateBlob;</span></span>
 <span id="L865"><span class="lineNum">     865</span> <span class="tlaGNC">        6803 :         m_fullDataBlob.insert(m_fullDataBlob.end(), sidechain_data.begin(), sidechain_data.end());</span></span>
@@ -943,7 +943,7 @@
 <span id="L881"><span class="lineNum">     881</span>              : </span>
 <span id="L882"><span class="lineNum">     882</span> <span class="tlaGNC">        6803 :                 const std::vector&lt;uint8_t&gt; mainchain_data = m_poolBlockTemplate-&gt;serialize_mainchain_data();</span></span>
 <span id="L883"><span class="lineNum">     883</span> <span class="tlaGNC">        6803 :                 if (mainchain_data != m_blockTemplateBlob) {</span></span>
-<span id="L884"><span class="lineNum">     884</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;serialize_mainchain_data() has a bug, fix it! &quot;);</span></span>
+<span id="L884"><span class="lineNum">     884</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;serialize_mainchain_data() has a bug, fix it! &quot;);</span></span>
 <span id="L885"><span class="lineNum">     885</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;mainchain_data.size()      = &quot; &lt;&lt; mainchain_data.size());</span></span>
 <span id="L886"><span class="lineNum">     886</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;m_blockTemplateBlob.size() = &quot; &lt;&lt; m_blockTemplateBlob.size());</span></span>
 <span id="L887"><span class="lineNum">     887</span> <span class="tlaUNC">           0 :                         for (size_t i = 0, n = std::min(mainchain_data.size(), m_blockTemplateBlob.size()); i &lt; n; ++i) {</span></span>
@@ -953,12 +953,12 @@
 <span id="L891"><span class="lineNum">     891</span> <span class="tlaUNC">           0 :                                 }</span></span>
 <span id="L892"><span class="lineNum">     892</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L893"><span class="lineNum">     893</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L894"><span class="lineNum">     894</span> <span class="tlaGNC tlaBgGNC">        6803 :                 PoolBlock check;</span></span>
+<span id="L894"><span class="lineNum">     894</span> <span class="tlaGNC">        6803 :                 PoolBlock check;</span></span>
 <span id="L895"><span class="lineNum">     895</span> <span class="tlaGNC">        6803 :                 const int result = check.deserialize(m_fullDataBlob.data(), m_fullDataBlob.size(), *m_sidechain, false, false);</span></span>
 <span id="L896"><span class="lineNum">     896</span> <span class="tlaGNC">        6803 :                 if (result != 0) {</span></span>
-<span id="L897"><span class="lineNum">     897</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;pool block blob generation and/or parsing is broken, error &quot; &lt;&lt; result);</span></span>
+<span id="L897"><span class="lineNum">     897</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;pool block blob generation and/or parsing is broken, error &quot; &lt;&lt; result);</span></span>
 <span id="L898"><span class="lineNum">     898</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L899"><span class="lineNum">     899</span> <span class="tlaGNC tlaBgGNC">        6803 :         }</span></span>
+<span id="L899"><span class="lineNum">     899</span> <span class="tlaGNC">        6803 :         }</span></span>
 <span id="L900"><span class="lineNum">     900</span>              : </span>
 <span id="L901"><span class="lineNum">     901</span> <span class="tlaGNC">        6803 :         m_minerTxKeccakState = {};</span></span>
 <span id="L902"><span class="lineNum">     902</span>              : </span>
@@ -1221,9 +1221,9 @@
 <span id="L1159"><span class="lineNum">    1159</span> <span class="tlaGNC">        6803 :         LOGINFO(6, max_transactions &lt;&lt; &quot; transactions can be taken with current block size limit&quot;);</span></span>
 <span id="L1160"><span class="lineNum">    1160</span>              : </span>
 <span id="L1161"><span class="lineNum">    1161</span> <span class="tlaGNC">        6803 :         if (max_transactions == 0) {</span></span>
-<span id="L1162"><span class="lineNum">    1162</span> <span class="tlaUNC tlaBgUNC">           0 :                 m_mempoolTxs.clear();</span></span>
+<span id="L1162"><span class="lineNum">    1162</span> <span class="tlaUNC">           0 :                 m_mempoolTxs.clear();</span></span>
 <span id="L1163"><span class="lineNum">    1163</span> <span class="tlaUNC">           0 :         }</span></span>
-<span id="L1164"><span class="lineNum">    1164</span> <span class="tlaGNC tlaBgGNC">        6803 :         else if (m_mempoolTxs.size() &gt; max_transactions) {</span></span>
+<span id="L1164"><span class="lineNum">    1164</span> <span class="tlaGNC">        6803 :         else if (m_mempoolTxs.size() &gt; max_transactions) {</span></span>
 <span id="L1165"><span class="lineNum">    1165</span> <span class="tlaGNC">           7 :                 std::nth_element(m_mempoolTxs.begin(), m_mempoolTxs.begin() + max_transactions, m_mempoolTxs.end());</span></span>
 <span id="L1166"><span class="lineNum">    1166</span> <span class="tlaGNC">           7 :                 m_mempoolTxs.resize(max_transactions);</span></span>
 <span id="L1167"><span class="lineNum">    1167</span> <span class="tlaGNC">           7 :         }</span></span>
@@ -1305,10 +1305,10 @@
 <span id="L1243"><span class="lineNum">    1243</span> <span class="tlaGNC">          47 :                         );</span></span>
 <span id="L1244"><span class="lineNum">    1244</span>              : </span>
 <span id="L1245"><span class="lineNum">    1245</span> <span class="tlaGNC">          47 :                         if (!result) {</span></span>
-<span id="L1246"><span class="lineNum">    1246</span> <span class="tlaUNC tlaBgUNC">           0 :                                 LOGERR(1, &quot;create_miner_tx: failed to generate Carrot coinbase outputs&quot;);</span></span>
+<span id="L1246"><span class="lineNum">    1246</span> <span class="tlaUNC">           0 :                                 LOGERR(1, &quot;create_miner_tx: failed to generate Carrot coinbase outputs&quot;);</span></span>
 <span id="L1247"><span class="lineNum">    1247</span> <span class="tlaUNC">           0 :                                 return -4;</span></span>
 <span id="L1248"><span class="lineNum">    1248</span> <span class="tlaUNC">           0 :                         }</span></span>
-<span id="L1249"><span class="lineNum">    1249</span> <span class="tlaGNC tlaBgGNC">          47 :                 }</span></span>
+<span id="L1249"><span class="lineNum">    1249</span> <span class="tlaGNC">          47 :                 }</span></span>
 <span id="L1250"><span class="lineNum">    1250</span>              : </span>
 <span id="L1251"><span class="lineNum">    1251</span> <span class="tlaGNC">         390 :                 for (size_t i = 0; i &lt; num_outputs; ++i) {</span></span>
 <span id="L1252"><span class="lineNum">    1252</span> <span class="tlaGNC">         249 :                         const carrot::coinbase_tx_output&amp; o = m_poolBlockTemplate-&gt;m_carrotOutputs[i];</span></span>
@@ -1352,9 +1352,9 @@
 <span id="L1290"><span class="lineNum">    1290</span> <span class="tlaGNC">        8274 :                         else {</span></span>
 <span id="L1291"><span class="lineNum">    1291</span> <span class="tlaGNC">        8274 :                                 hash eph_public_key;</span></span>
 <span id="L1292"><span class="lineNum">    1292</span> <span class="tlaGNC">        8274 :                                 if (!m_wallets[i]-&gt;get_eph_public_key(m_poolBlockTemplate-&gt;m_txkeySec, i, eph_public_key, view_tag)) {</span></span>
-<span id="L1293"><span class="lineNum">    1293</span> <span class="tlaUNC tlaBgUNC">           0 :                                         LOGERR(1, &quot;get_eph_public_key failed at index &quot; &lt;&lt; i);</span></span>
+<span id="L1293"><span class="lineNum">    1293</span> <span class="tlaUNC">           0 :                                         LOGERR(1, &quot;get_eph_public_key failed at index &quot; &lt;&lt; i);</span></span>
 <span id="L1294"><span class="lineNum">    1294</span> <span class="tlaUNC">           0 :                                 }</span></span>
-<span id="L1295"><span class="lineNum">    1295</span> <span class="tlaGNC tlaBgGNC">        8274 :                                 m_minerTx.insert(m_minerTx.end(), eph_public_key.h, eph_public_key.h + HASH_SIZE);</span></span>
+<span id="L1295"><span class="lineNum">    1295</span> <span class="tlaGNC">        8274 :                                 m_minerTx.insert(m_minerTx.end(), eph_public_key.h, eph_public_key.h + HASH_SIZE);</span></span>
 <span id="L1296"><span class="lineNum">    1296</span> <span class="tlaGNC">        8274 :                                 m_poolBlockTemplate-&gt;m_ephPublicKeys.emplace_back(eph_public_key);</span></span>
 <span id="L1297"><span class="lineNum">    1297</span> <span class="tlaGNC">        8274 :                                 m_poolBlockTemplate-&gt;m_outputAmounts.emplace_back(m_rewards[i]);</span></span>
 <span id="L1298"><span class="lineNum">    1298</span> <span class="tlaGNC">        8274 :                                 m_poolBlockTemplate-&gt;m_viewTags.emplace_back(view_tag);</span></span>
@@ -1417,145 +1417,145 @@
 <span id="L1355"><span class="lineNum">    1355</span> <span class="tlaGNC">       20409 : }</span></span>
 <span id="L1356"><span class="lineNum">    1356</span>              : </span>
 <span id="L1357"><span class="lineNum">    1357</span>              : hash BlockTemplate::calc_sidechain_hash(uint32_t sidechain_extra_nonce) const</span>
-<span id="L1358"><span class="lineNum">    1358</span> <span class="tlaGNC">       30340 : {</span></span>
+<span id="L1358"><span class="lineNum">    1358</span> <span class="tlaGNC">       30024 : {</span></span>
 <span id="L1359"><span class="lineNum">    1359</span>              :         // Calculate side-chain hash (all block template bytes + all side-chain bytes + consensus ID, replacing NONCE, EXTRA_NONCE and HASH itself with 0's)</span>
-<span id="L1360"><span class="lineNum">    1360</span> <span class="tlaGNC">       30340 :         const size_t size = m_sidechainHashBlob.size();</span></span>
-<span id="L1361"><span class="lineNum">    1361</span> <span class="tlaGNC">       30340 :         const size_t N = m_sidechainHashInputLength;</span></span>
+<span id="L1360"><span class="lineNum">    1360</span> <span class="tlaGNC">       30024 :         const size_t size = m_sidechainHashBlob.size();</span></span>
+<span id="L1361"><span class="lineNum">    1361</span> <span class="tlaGNC">       30024 :         const size_t N = m_sidechainHashInputLength;</span></span>
 <span id="L1362"><span class="lineNum">    1362</span>              : </span>
-<span id="L1363"><span class="lineNum">    1363</span> <span class="tlaGNC">       30340 :         const size_t sidechain_extra_nonce_offset = size - HASH_SIZE - EXTRA_NONCE_SIZE;</span></span>
-<span id="L1364"><span class="lineNum">    1364</span> <span class="tlaGNC">       30340 :         const uint8_t sidechain_extra_nonce_buf[EXTRA_NONCE_SIZE] = {</span></span>
-<span id="L1365"><span class="lineNum">    1365</span> <span class="tlaGNC">       30340 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 0),</span></span>
-<span id="L1366"><span class="lineNum">    1366</span> <span class="tlaGNC">       30340 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 8),</span></span>
-<span id="L1367"><span class="lineNum">    1367</span> <span class="tlaGNC">       30340 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 16),</span></span>
-<span id="L1368"><span class="lineNum">    1368</span> <span class="tlaGNC">       30340 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 24)</span></span>
-<span id="L1369"><span class="lineNum">    1369</span> <span class="tlaGNC">       30340 :         };</span></span>
+<span id="L1363"><span class="lineNum">    1363</span> <span class="tlaGNC">       30024 :         const size_t sidechain_extra_nonce_offset = size - HASH_SIZE - EXTRA_NONCE_SIZE;</span></span>
+<span id="L1364"><span class="lineNum">    1364</span> <span class="tlaGNC">       30024 :         const uint8_t sidechain_extra_nonce_buf[EXTRA_NONCE_SIZE] = {</span></span>
+<span id="L1365"><span class="lineNum">    1365</span> <span class="tlaGNC">       30024 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 0),</span></span>
+<span id="L1366"><span class="lineNum">    1366</span> <span class="tlaGNC">       30024 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 8),</span></span>
+<span id="L1367"><span class="lineNum">    1367</span> <span class="tlaGNC">       30024 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 16),</span></span>
+<span id="L1368"><span class="lineNum">    1368</span> <span class="tlaGNC">       30024 :                 static_cast&lt;uint8_t&gt;(sidechain_extra_nonce &gt;&gt; 24)</span></span>
+<span id="L1369"><span class="lineNum">    1369</span> <span class="tlaGNC">       30024 :         };</span></span>
 <span id="L1370"><span class="lineNum">    1370</span>              : </span>
-<span id="L1371"><span class="lineNum">    1371</span> <span class="tlaGNC">       30340 :         hash result;</span></span>
-<span id="L1372"><span class="lineNum">    1372</span> <span class="tlaGNC">       30340 :         uint8_t buf[288];</span></span>
+<span id="L1371"><span class="lineNum">    1371</span> <span class="tlaGNC">       30024 :         hash result;</span></span>
+<span id="L1372"><span class="lineNum">    1372</span> <span class="tlaGNC">       30024 :         uint8_t buf[288];</span></span>
 <span id="L1373"><span class="lineNum">    1373</span>              : </span>
-<span id="L1374"><span class="lineNum">    1374</span> <span class="tlaGNC">       30355 :         const bool b = N &amp;&amp; (N &lt;= sidechain_extra_nonce_offset) &amp;&amp; (N &lt; size) &amp;&amp; (size - N &lt;= sizeof(buf));</span></span>
+<span id="L1374"><span class="lineNum">    1374</span> <span class="tlaGNC">       30062 :         const bool b = N &amp;&amp; (N &lt;= sidechain_extra_nonce_offset) &amp;&amp; (N &lt; size) &amp;&amp; (size - N &lt;= sizeof(buf));</span></span>
 <span id="L1375"><span class="lineNum">    1375</span>              : </span>
 <span id="L1376"><span class="lineNum">    1376</span>              :         // Slow path: O(N)</span>
-<span id="L1377"><span class="lineNum">    1377</span> <span class="tlaGNC">       30356 :         if (!b || pool_block_debug()) {</span></span>
-<span id="L1378"><span class="lineNum">    1378</span> <span class="tlaGNC">    56947213 :                 keccak_custom([this, sidechain_extra_nonce_offset, &amp;sidechain_extra_nonce_buf](int offset) -&gt; uint8_t {</span></span>
-<span id="L1379"><span class="lineNum">    1379</span> <span class="tlaGNC">    56947213 :                         const uint32_t k = static_cast&lt;uint32_t&gt;(offset - sidechain_extra_nonce_offset);</span></span>
-<span id="L1380"><span class="lineNum">    1380</span> <span class="tlaGNC">    56947213 :                         if (k &lt; EXTRA_NONCE_SIZE) {</span></span>
+<span id="L1377"><span class="lineNum">    1377</span> <span class="tlaGNC">       30135 :         if (!b || pool_block_debug()) {</span></span>
+<span id="L1378"><span class="lineNum">    1378</span> <span class="tlaGNC">    54293239 :                 keccak_custom([this, sidechain_extra_nonce_offset, &amp;sidechain_extra_nonce_buf](int offset) -&gt; uint8_t {</span></span>
+<span id="L1379"><span class="lineNum">    1379</span> <span class="tlaGNC">    54293239 :                         const uint32_t k = static_cast&lt;uint32_t&gt;(offset - sidechain_extra_nonce_offset);</span></span>
+<span id="L1380"><span class="lineNum">    1380</span> <span class="tlaGNC">    54293239 :                         if (k &lt; EXTRA_NONCE_SIZE) {</span></span>
 <span id="L1381"><span class="lineNum">    1381</span>              :                                 // cppcheck-suppress objectIndex</span>
-<span id="L1382"><span class="lineNum">    1382</span> <span class="tlaGNC">      119903 :                                 return sidechain_extra_nonce_buf[k];</span></span>
-<span id="L1383"><span class="lineNum">    1383</span> <span class="tlaGNC">      119903 :                         }</span></span>
-<span id="L1384"><span class="lineNum">    1384</span> <span class="tlaGNC">    56827310 :                         return m_sidechainHashBlob[offset];</span></span>
-<span id="L1385"><span class="lineNum">    1385</span> <span class="tlaGNC">    56947213 :                 }, static_cast&lt;int&gt;(size), result.h, HASH_SIZE);</span></span>
-<span id="L1386"><span class="lineNum">    1386</span> <span class="tlaGNC">       30353 :         }</span></span>
+<span id="L1382"><span class="lineNum">    1382</span> <span class="tlaGNC">      118045 :                                 return sidechain_extra_nonce_buf[k];</span></span>
+<span id="L1383"><span class="lineNum">    1383</span> <span class="tlaGNC">      118045 :                         }</span></span>
+<span id="L1384"><span class="lineNum">    1384</span> <span class="tlaGNC">    54175194 :                         return m_sidechainHashBlob[offset];</span></span>
+<span id="L1385"><span class="lineNum">    1385</span> <span class="tlaGNC">    54293239 :                 }, static_cast&lt;int&gt;(size), result.h, HASH_SIZE);</span></span>
+<span id="L1386"><span class="lineNum">    1386</span> <span class="tlaGNC">       30135 :         }</span></span>
 <span id="L1387"><span class="lineNum">    1387</span>              : </span>
 <span id="L1388"><span class="lineNum">    1388</span>              :         // Fast path: O(1)</span>
-<span id="L1389"><span class="lineNum">    1389</span> <span class="tlaGNC">       30379 :         if (b) {</span></span>
-<span id="L1390"><span class="lineNum">    1390</span> <span class="tlaGNC">       30379 :                 const int inlen = static_cast&lt;int&gt;(size - N);</span></span>
+<span id="L1389"><span class="lineNum">    1389</span> <span class="tlaGNC">       30075 :         if (b) {</span></span>
+<span id="L1390"><span class="lineNum">    1390</span> <span class="tlaGNC">       30075 :                 const int inlen = static_cast&lt;int&gt;(size - N);</span></span>
 <span id="L1391"><span class="lineNum">    1391</span>              : </span>
-<span id="L1392"><span class="lineNum">    1392</span> <span class="tlaGNC">       30379 :                 memcpy(buf, m_sidechainHashBlob.data() + N, size - N);</span></span>
-<span id="L1393"><span class="lineNum">    1393</span> <span class="tlaGNC">       30379 :                 memcpy(buf + (sidechain_extra_nonce_offset - N), sidechain_extra_nonce_buf, EXTRA_NONCE_SIZE);</span></span>
+<span id="L1392"><span class="lineNum">    1392</span> <span class="tlaGNC">       30075 :                 memcpy(buf, m_sidechainHashBlob.data() + N, size - N);</span></span>
+<span id="L1393"><span class="lineNum">    1393</span> <span class="tlaGNC">       30075 :                 memcpy(buf + (sidechain_extra_nonce_offset - N), sidechain_extra_nonce_buf, EXTRA_NONCE_SIZE);</span></span>
 <span id="L1394"><span class="lineNum">    1394</span>              : </span>
-<span id="L1395"><span class="lineNum">    1395</span> <span class="tlaGNC">       30379 :                 std::array&lt;uint64_t, 25&gt; st = m_sidechainHashKeccakState;</span></span>
-<span id="L1396"><span class="lineNum">    1396</span> <span class="tlaGNC">       30379 :                 keccak_finish(buf, inlen, st);</span></span>
+<span id="L1395"><span class="lineNum">    1395</span> <span class="tlaGNC">       30075 :                 std::array&lt;uint64_t, 25&gt; st = m_sidechainHashKeccakState;</span></span>
+<span id="L1396"><span class="lineNum">    1396</span> <span class="tlaGNC">       30075 :                 keccak_finish(buf, inlen, st);</span></span>
 <span id="L1397"><span class="lineNum">    1397</span>              : </span>
-<span id="L1398"><span class="lineNum">    1398</span> <span class="tlaGNC">       30379 :                 if (pool_block_debug() &amp;&amp; (memcmp(st.data(), result.h, HASH_SIZE) != 0)) {</span></span>
-<span id="L1399"><span class="lineNum">    1399</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;calc_sidechain_hash fast path is broken. Fix the code!&quot;);</span></span>
+<span id="L1398"><span class="lineNum">    1398</span> <span class="tlaGNC">       30075 :                 if (pool_block_debug() &amp;&amp; (memcmp(st.data(), result.h, HASH_SIZE) != 0)) {</span></span>
+<span id="L1399"><span class="lineNum">    1399</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;calc_sidechain_hash fast path is broken. Fix the code!&quot;);</span></span>
 <span id="L1400"><span class="lineNum">    1400</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L1401"><span class="lineNum">    1401</span>              : </span>
-<span id="L1402"><span class="lineNum">    1402</span> <span class="tlaGNC tlaBgGNC">       30379 :                 memcpy(result.h, st.data(), HASH_SIZE);</span></span>
-<span id="L1403"><span class="lineNum">    1403</span> <span class="tlaGNC">       30379 :         }</span></span>
+<span id="L1402"><span class="lineNum">    1402</span> <span class="tlaGNC">       30075 :                 memcpy(result.h, st.data(), HASH_SIZE);</span></span>
+<span id="L1403"><span class="lineNum">    1403</span> <span class="tlaGNC">       30075 :         }</span></span>
 <span id="L1404"><span class="lineNum">    1404</span>              : </span>
-<span id="L1405"><span class="lineNum">    1405</span> <span class="tlaGNC">       30340 :         return result;</span></span>
-<span id="L1406"><span class="lineNum">    1406</span> <span class="tlaGNC">       30340 : }</span></span>
+<span id="L1405"><span class="lineNum">    1405</span> <span class="tlaGNC">       30024 :         return result;</span></span>
+<span id="L1406"><span class="lineNum">    1406</span> <span class="tlaGNC">       30024 : }</span></span>
 <span id="L1407"><span class="lineNum">    1407</span>              : </span>
 <span id="L1408"><span class="lineNum">    1408</span>              : hash BlockTemplate::calc_miner_tx_hash(uint32_t extra_nonce) const</span>
-<span id="L1409"><span class="lineNum">    1409</span> <span class="tlaGNC">       16760 : {</span></span>
+<span id="L1409"><span class="lineNum">    1409</span> <span class="tlaGNC">       16436 : {</span></span>
 <span id="L1410"><span class="lineNum">    1410</span>              :         // Calculate 3 partial hashes</span>
-<span id="L1411"><span class="lineNum">    1411</span> <span class="tlaGNC">       16760 :         uint8_t hashes[HASH_SIZE * 3];</span></span>
+<span id="L1411"><span class="lineNum">    1411</span> <span class="tlaGNC">       16436 :         uint8_t hashes[HASH_SIZE * 3];</span></span>
 <span id="L1412"><span class="lineNum">    1412</span>              : </span>
-<span id="L1413"><span class="lineNum">    1413</span> <span class="tlaGNC">       16760 :         const uint8_t* data = m_blockTemplateBlob.data() + m_minerTxOffsetInTemplate;</span></span>
+<span id="L1413"><span class="lineNum">    1413</span> <span class="tlaGNC">       16436 :         const uint8_t* data = m_blockTemplateBlob.data() + m_minerTxOffsetInTemplate;</span></span>
 <span id="L1414"><span class="lineNum">    1414</span>              : </span>
-<span id="L1415"><span class="lineNum">    1415</span> <span class="tlaGNC">       16760 :         const size_t extra_nonce_offset = m_extraNonceOffsetInTemplate - m_minerTxOffsetInTemplate;</span></span>
-<span id="L1416"><span class="lineNum">    1416</span> <span class="tlaGNC">       16760 :         const uint8_t extra_nonce_buf[EXTRA_NONCE_SIZE] = {</span></span>
-<span id="L1417"><span class="lineNum">    1417</span> <span class="tlaGNC">       16760 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 0),</span></span>
-<span id="L1418"><span class="lineNum">    1418</span> <span class="tlaGNC">       16760 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 8),</span></span>
-<span id="L1419"><span class="lineNum">    1419</span> <span class="tlaGNC">       16760 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 16),</span></span>
-<span id="L1420"><span class="lineNum">    1420</span> <span class="tlaGNC">       16760 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 24)</span></span>
-<span id="L1421"><span class="lineNum">    1421</span> <span class="tlaGNC">       16760 :         };</span></span>
+<span id="L1415"><span class="lineNum">    1415</span> <span class="tlaGNC">       16436 :         const size_t extra_nonce_offset = m_extraNonceOffsetInTemplate - m_minerTxOffsetInTemplate;</span></span>
+<span id="L1416"><span class="lineNum">    1416</span> <span class="tlaGNC">       16436 :         const uint8_t extra_nonce_buf[EXTRA_NONCE_SIZE] = {</span></span>
+<span id="L1417"><span class="lineNum">    1417</span> <span class="tlaGNC">       16436 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 0),</span></span>
+<span id="L1418"><span class="lineNum">    1418</span> <span class="tlaGNC">       16436 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 8),</span></span>
+<span id="L1419"><span class="lineNum">    1419</span> <span class="tlaGNC">       16436 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 16),</span></span>
+<span id="L1420"><span class="lineNum">    1420</span> <span class="tlaGNC">       16436 :                 static_cast&lt;uint8_t&gt;(extra_nonce &gt;&gt; 24)</span></span>
+<span id="L1421"><span class="lineNum">    1421</span> <span class="tlaGNC">       16436 :         };</span></span>
 <span id="L1422"><span class="lineNum">    1422</span>              : </span>
 <span id="L1423"><span class="lineNum">    1423</span>              :         // Calculate sidechain id and merge mining root hash with this extra_nonce</span>
-<span id="L1424"><span class="lineNum">    1424</span> <span class="tlaGNC">       16760 :         hash merge_mining_root;</span></span>
-<span id="L1425"><span class="lineNum">    1425</span> <span class="tlaGNC">       16760 :         {</span></span>
-<span id="L1426"><span class="lineNum">    1426</span> <span class="tlaGNC">       16760 :                 const hash sidechain_id = calc_sidechain_hash(extra_nonce);</span></span>
-<span id="L1427"><span class="lineNum">    1427</span> <span class="tlaGNC">       16760 :                 const uint32_t n_aux_chains = static_cast&lt;uint32_t&gt;(m_poolBlockTemplate-&gt;m_auxChains.size() + 1);</span></span>
-<span id="L1428"><span class="lineNum">    1428</span> <span class="tlaGNC">       16760 :                 const uint32_t aux_slot = get_aux_slot(m_sidechain-&gt;consensus_hash(), m_poolBlockTemplate-&gt;m_auxNonce, n_aux_chains);</span></span>
-<span id="L1429"><span class="lineNum">    1429</span> <span class="tlaGNC">       16760 :                 merge_mining_root = get_root_from_proof(sidechain_id, m_poolBlockTemplate-&gt;m_merkleProof, aux_slot, n_aux_chains);</span></span>
-<span id="L1430"><span class="lineNum">    1430</span> <span class="tlaGNC">       16760 :         }</span></span>
+<span id="L1424"><span class="lineNum">    1424</span> <span class="tlaGNC">       16436 :         hash merge_mining_root;</span></span>
+<span id="L1425"><span class="lineNum">    1425</span> <span class="tlaGNC">       16436 :         {</span></span>
+<span id="L1426"><span class="lineNum">    1426</span> <span class="tlaGNC">       16436 :                 const hash sidechain_id = calc_sidechain_hash(extra_nonce);</span></span>
+<span id="L1427"><span class="lineNum">    1427</span> <span class="tlaGNC">       16436 :                 const uint32_t n_aux_chains = static_cast&lt;uint32_t&gt;(m_poolBlockTemplate-&gt;m_auxChains.size() + 1);</span></span>
+<span id="L1428"><span class="lineNum">    1428</span> <span class="tlaGNC">       16436 :                 const uint32_t aux_slot = get_aux_slot(m_sidechain-&gt;consensus_hash(), m_poolBlockTemplate-&gt;m_auxNonce, n_aux_chains);</span></span>
+<span id="L1429"><span class="lineNum">    1429</span> <span class="tlaGNC">       16436 :                 merge_mining_root = get_root_from_proof(sidechain_id, m_poolBlockTemplate-&gt;m_merkleProof, aux_slot, n_aux_chains);</span></span>
+<span id="L1430"><span class="lineNum">    1430</span> <span class="tlaGNC">       16436 :         }</span></span>
 <span id="L1431"><span class="lineNum">    1431</span>              : </span>
-<span id="L1432"><span class="lineNum">    1432</span> <span class="tlaGNC">       16760 :         const size_t merkle_root_offset = extra_nonce_offset + m_poolBlockTemplate-&gt;m_extraNonceSize + 2 + m_poolBlockTemplate-&gt;m_merkleTreeDataSize;</span></span>
+<span id="L1432"><span class="lineNum">    1432</span> <span class="tlaGNC">       16436 :         const size_t merkle_root_offset = extra_nonce_offset + m_poolBlockTemplate-&gt;m_extraNonceSize + 2 + m_poolBlockTemplate-&gt;m_merkleTreeDataSize;</span></span>
 <span id="L1433"><span class="lineNum">    1433</span>              : </span>
 <span id="L1434"><span class="lineNum">    1434</span>              :         // 1. Prefix (everything except vin_rct_type byte in the end)</span>
 <span id="L1435"><span class="lineNum">    1435</span>              :         // Apply extra_nonce in-place because we can't write to the block template here</span>
-<span id="L1436"><span class="lineNum">    1436</span> <span class="tlaGNC">       16760 :         const size_t tx_size = m_minerTxSize - 1;</span></span>
+<span id="L1436"><span class="lineNum">    1436</span> <span class="tlaGNC">       16436 :         const size_t tx_size = m_minerTxSize - 1;</span></span>
 <span id="L1437"><span class="lineNum">    1437</span>              : </span>
-<span id="L1438"><span class="lineNum">    1438</span> <span class="tlaGNC">       16760 :         hash full_hash;</span></span>
-<span id="L1439"><span class="lineNum">    1439</span> <span class="tlaGNC">       16760 :         uint8_t tx_buf[288];</span></span>
+<span id="L1438"><span class="lineNum">    1438</span> <span class="tlaGNC">       16436 :         hash full_hash;</span></span>
+<span id="L1439"><span class="lineNum">    1439</span> <span class="tlaGNC">       16436 :         uint8_t tx_buf[288];</span></span>
 <span id="L1440"><span class="lineNum">    1440</span>              : </span>
-<span id="L1441"><span class="lineNum">    1441</span> <span class="tlaGNC">       16760 :         const size_t N = m_minerTxKeccakStateInputLength;</span></span>
-<span id="L1442"><span class="lineNum">    1442</span> <span class="tlaGNC">       16760 :         const bool b = N &amp;&amp; (N &lt;= extra_nonce_offset) &amp;&amp; (N &lt; tx_size) &amp;&amp; (tx_size - N &lt;= sizeof(tx_buf));</span></span>
+<span id="L1441"><span class="lineNum">    1441</span> <span class="tlaGNC">       16436 :         const size_t N = m_minerTxKeccakStateInputLength;</span></span>
+<span id="L1442"><span class="lineNum">    1442</span> <span class="tlaGNC">       16436 :         const bool b = N &amp;&amp; (N &lt;= extra_nonce_offset) &amp;&amp; (N &lt; tx_size) &amp;&amp; (tx_size - N &lt;= sizeof(tx_buf));</span></span>
 <span id="L1443"><span class="lineNum">    1443</span>              : </span>
 <span id="L1444"><span class="lineNum">    1444</span>              :         // Slow path: O(N)</span>
-<span id="L1445"><span class="lineNum">    1445</span> <span class="tlaGNC">       16760 :         if (!b || pool_block_debug())</span></span>
-<span id="L1446"><span class="lineNum">    1446</span> <span class="tlaGNC">       16790 :         {</span></span>
-<span id="L1447"><span class="lineNum">    1447</span> <span class="tlaGNC">    45518938 :                 keccak_custom([data, extra_nonce_offset, &amp;extra_nonce_buf, merkle_root_offset, &amp;merge_mining_root](int offset) {</span></span>
-<span id="L1448"><span class="lineNum">    1448</span> <span class="tlaGNC">    45518938 :                         uint32_t k = static_cast&lt;uint32_t&gt;(offset - static_cast&lt;int&gt;(extra_nonce_offset));</span></span>
-<span id="L1449"><span class="lineNum">    1449</span> <span class="tlaGNC">    45518938 :                         if (k &lt; EXTRA_NONCE_SIZE) {</span></span>
+<span id="L1445"><span class="lineNum">    1445</span> <span class="tlaGNC">       16436 :         if (!b || pool_block_debug())</span></span>
+<span id="L1446"><span class="lineNum">    1446</span> <span class="tlaGNC">       16565 :         {</span></span>
+<span id="L1447"><span class="lineNum">    1447</span> <span class="tlaGNC">    45861298 :                 keccak_custom([data, extra_nonce_offset, &amp;extra_nonce_buf, merkle_root_offset, &amp;merge_mining_root](int offset) {</span></span>
+<span id="L1448"><span class="lineNum">    1448</span> <span class="tlaGNC">    45861298 :                         uint32_t k = static_cast&lt;uint32_t&gt;(offset - static_cast&lt;int&gt;(extra_nonce_offset));</span></span>
+<span id="L1449"><span class="lineNum">    1449</span> <span class="tlaGNC">    45861298 :                         if (k &lt; EXTRA_NONCE_SIZE) {</span></span>
 <span id="L1450"><span class="lineNum">    1450</span>              :                                 // cppcheck-suppress objectIndex</span>
-<span id="L1451"><span class="lineNum">    1451</span> <span class="tlaGNC">       66692 :                                 return extra_nonce_buf[k];</span></span>
-<span id="L1452"><span class="lineNum">    1452</span> <span class="tlaGNC">       66692 :                         }</span></span>
+<span id="L1451"><span class="lineNum">    1451</span> <span class="tlaGNC">       63728 :                                 return extra_nonce_buf[k];</span></span>
+<span id="L1452"><span class="lineNum">    1452</span> <span class="tlaGNC">       63728 :                         }</span></span>
 <span id="L1453"><span class="lineNum">    1453</span>              : </span>
-<span id="L1454"><span class="lineNum">    1454</span> <span class="tlaGNC">    45452246 :                         k = static_cast&lt;uint32_t&gt;(offset - static_cast&lt;int&gt;(merkle_root_offset));</span></span>
-<span id="L1455"><span class="lineNum">    1455</span> <span class="tlaGNC">    45452246 :                         if (k &lt; HASH_SIZE) {</span></span>
-<span id="L1456"><span class="lineNum">    1456</span> <span class="tlaGNC">      532594 :                                 return merge_mining_root.h[k];</span></span>
-<span id="L1457"><span class="lineNum">    1457</span> <span class="tlaGNC">      532594 :                         }</span></span>
+<span id="L1454"><span class="lineNum">    1454</span> <span class="tlaGNC">    45797570 :                         k = static_cast&lt;uint32_t&gt;(offset - static_cast&lt;int&gt;(merkle_root_offset));</span></span>
+<span id="L1455"><span class="lineNum">    1455</span> <span class="tlaGNC">    45797570 :                         if (k &lt; HASH_SIZE) {</span></span>
+<span id="L1456"><span class="lineNum">    1456</span> <span class="tlaGNC">      507412 :                                 return merge_mining_root.h[k];</span></span>
+<span id="L1457"><span class="lineNum">    1457</span> <span class="tlaGNC">      507412 :                         }</span></span>
 <span id="L1458"><span class="lineNum">    1458</span>              : </span>
-<span id="L1459"><span class="lineNum">    1459</span> <span class="tlaGNC">    44919652 :                         return data[offset];</span></span>
-<span id="L1460"><span class="lineNum">    1460</span> <span class="tlaGNC">    45452246 :                 }, static_cast&lt;int&gt;(tx_size), full_hash.h, HASH_SIZE);</span></span>
-<span id="L1461"><span class="lineNum">    1461</span> <span class="tlaGNC">       16790 :                 memcpy(hashes, full_hash.h, HASH_SIZE);</span></span>
-<span id="L1462"><span class="lineNum">    1462</span> <span class="tlaGNC">       16790 :         }</span></span>
+<span id="L1459"><span class="lineNum">    1459</span> <span class="tlaGNC">    45290158 :                         return data[offset];</span></span>
+<span id="L1460"><span class="lineNum">    1460</span> <span class="tlaGNC">    45797570 :                 }, static_cast&lt;int&gt;(tx_size), full_hash.h, HASH_SIZE);</span></span>
+<span id="L1461"><span class="lineNum">    1461</span> <span class="tlaGNC">       16565 :                 memcpy(hashes, full_hash.h, HASH_SIZE);</span></span>
+<span id="L1462"><span class="lineNum">    1462</span> <span class="tlaGNC">       16565 :         }</span></span>
 <span id="L1463"><span class="lineNum">    1463</span>              : </span>
 <span id="L1464"><span class="lineNum">    1464</span>              :         // Fast path: O(1)</span>
-<span id="L1465"><span class="lineNum">    1465</span> <span class="tlaGNC">       16760 :         if (b) {</span></span>
-<span id="L1466"><span class="lineNum">    1466</span> <span class="tlaGNC">        6041 :                 const int inlen = static_cast&lt;int&gt;(tx_size - N);</span></span>
+<span id="L1465"><span class="lineNum">    1465</span> <span class="tlaGNC">       16436 :         if (b) {</span></span>
+<span id="L1466"><span class="lineNum">    1466</span> <span class="tlaGNC">        5953 :                 const int inlen = static_cast&lt;int&gt;(tx_size - N);</span></span>
 <span id="L1467"><span class="lineNum">    1467</span>              : </span>
-<span id="L1468"><span class="lineNum">    1468</span> <span class="tlaGNC">        6041 :                 memcpy(tx_buf, data + N, inlen);</span></span>
-<span id="L1469"><span class="lineNum">    1469</span> <span class="tlaGNC">        6041 :                 memcpy(tx_buf + (extra_nonce_offset - N), extra_nonce_buf, EXTRA_NONCE_SIZE);</span></span>
-<span id="L1470"><span class="lineNum">    1470</span> <span class="tlaGNC">        6041 :                 memcpy(tx_buf + (merkle_root_offset - N), merge_mining_root.h, HASH_SIZE);</span></span>
+<span id="L1468"><span class="lineNum">    1468</span> <span class="tlaGNC">        5953 :                 memcpy(tx_buf, data + N, inlen);</span></span>
+<span id="L1469"><span class="lineNum">    1469</span> <span class="tlaGNC">        5953 :                 memcpy(tx_buf + (extra_nonce_offset - N), extra_nonce_buf, EXTRA_NONCE_SIZE);</span></span>
+<span id="L1470"><span class="lineNum">    1470</span> <span class="tlaGNC">        5953 :                 memcpy(tx_buf + (merkle_root_offset - N), merge_mining_root.h, HASH_SIZE);</span></span>
 <span id="L1471"><span class="lineNum">    1471</span>              : </span>
-<span id="L1472"><span class="lineNum">    1472</span> <span class="tlaGNC">        6041 :                 std::array&lt;uint64_t, 25&gt; st = m_minerTxKeccakState;</span></span>
-<span id="L1473"><span class="lineNum">    1473</span> <span class="tlaGNC">        6041 :                 keccak_finish(tx_buf, inlen, st);</span></span>
+<span id="L1472"><span class="lineNum">    1472</span> <span class="tlaGNC">        5953 :                 std::array&lt;uint64_t, 25&gt; st = m_minerTxKeccakState;</span></span>
+<span id="L1473"><span class="lineNum">    1473</span> <span class="tlaGNC">        5953 :                 keccak_finish(tx_buf, inlen, st);</span></span>
 <span id="L1474"><span class="lineNum">    1474</span>              : </span>
-<span id="L1475"><span class="lineNum">    1475</span> <span class="tlaGNC">        6041 :                 if (pool_block_debug() &amp;&amp; (memcmp(st.data(), full_hash.h, HASH_SIZE) != 0)) {</span></span>
-<span id="L1476"><span class="lineNum">    1476</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;calc_miner_tx_hash fast path is broken. Fix the code!&quot;);</span></span>
+<span id="L1475"><span class="lineNum">    1475</span> <span class="tlaGNC">        5953 :                 if (pool_block_debug() &amp;&amp; (memcmp(st.data(), full_hash.h, HASH_SIZE) != 0)) {</span></span>
+<span id="L1476"><span class="lineNum">    1476</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;calc_miner_tx_hash fast path is broken. Fix the code!&quot;);</span></span>
 <span id="L1477"><span class="lineNum">    1477</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L1478"><span class="lineNum">    1478</span>              : </span>
-<span id="L1479"><span class="lineNum">    1479</span> <span class="tlaGNC tlaBgGNC">        6041 :                 memcpy(hashes, st.data(), HASH_SIZE);</span></span>
-<span id="L1480"><span class="lineNum">    1480</span> <span class="tlaGNC">        6041 :         }</span></span>
+<span id="L1479"><span class="lineNum">    1479</span> <span class="tlaGNC">        5953 :                 memcpy(hashes, st.data(), HASH_SIZE);</span></span>
+<span id="L1480"><span class="lineNum">    1480</span> <span class="tlaGNC">        5953 :         }</span></span>
 <span id="L1481"><span class="lineNum">    1481</span>              : </span>
 <span id="L1482"><span class="lineNum">    1482</span>              :         // 2. Base RCT, single 0 byte in miner tx</span>
-<span id="L1483"><span class="lineNum">    1483</span> <span class="tlaGNC">       16760 :         static constexpr uint8_t known_second_hash[HASH_SIZE] = {</span></span>
-<span id="L1484"><span class="lineNum">    1484</span> <span class="tlaGNC">       16760 :                 188,54,120,158,122,30,40,20,54,70,66,41,130,143,129,125,102,18,247,180,119,214,101,145,255,150,169,224,100,188,201,138</span></span>
-<span id="L1485"><span class="lineNum">    1485</span> <span class="tlaGNC">       16760 :         };</span></span>
-<span id="L1486"><span class="lineNum">    1486</span> <span class="tlaGNC">       16760 :         memcpy(hashes + HASH_SIZE, known_second_hash, HASH_SIZE);</span></span>
+<span id="L1483"><span class="lineNum">    1483</span> <span class="tlaGNC">       16436 :         static constexpr uint8_t known_second_hash[HASH_SIZE] = {</span></span>
+<span id="L1484"><span class="lineNum">    1484</span> <span class="tlaGNC">       16436 :                 188,54,120,158,122,30,40,20,54,70,66,41,130,143,129,125,102,18,247,180,119,214,101,145,255,150,169,224,100,188,201,138</span></span>
+<span id="L1485"><span class="lineNum">    1485</span> <span class="tlaGNC">       16436 :         };</span></span>
+<span id="L1486"><span class="lineNum">    1486</span> <span class="tlaGNC">       16436 :         memcpy(hashes + HASH_SIZE, known_second_hash, HASH_SIZE);</span></span>
 <span id="L1487"><span class="lineNum">    1487</span>              : </span>
 <span id="L1488"><span class="lineNum">    1488</span>              :         // 3. Prunable RCT, empty in miner tx</span>
-<span id="L1489"><span class="lineNum">    1489</span> <span class="tlaGNC">       16760 :         memset(hashes + HASH_SIZE * 2, 0, HASH_SIZE);</span></span>
+<span id="L1489"><span class="lineNum">    1489</span> <span class="tlaGNC">       16436 :         memset(hashes + HASH_SIZE * 2, 0, HASH_SIZE);</span></span>
 <span id="L1490"><span class="lineNum">    1490</span>              : </span>
 <span id="L1491"><span class="lineNum">    1491</span>              :         // Calculate miner transaction hash</span>
-<span id="L1492"><span class="lineNum">    1492</span> <span class="tlaGNC">       16760 :         hash result;</span></span>
-<span id="L1493"><span class="lineNum">    1493</span> <span class="tlaGNC">       16760 :         keccak(hashes, sizeof(hashes), result.h);</span></span>
+<span id="L1492"><span class="lineNum">    1492</span> <span class="tlaGNC">       16436 :         hash result;</span></span>
+<span id="L1493"><span class="lineNum">    1493</span> <span class="tlaGNC">       16436 :         keccak(hashes, sizeof(hashes), result.h);</span></span>
 <span id="L1494"><span class="lineNum">    1494</span>              : </span>
-<span id="L1495"><span class="lineNum">    1495</span> <span class="tlaGNC">       16760 :         return result;</span></span>
-<span id="L1496"><span class="lineNum">    1496</span> <span class="tlaGNC">       16760 : }</span></span>
+<span id="L1495"><span class="lineNum">    1495</span> <span class="tlaGNC">       16436 :         return result;</span></span>
+<span id="L1496"><span class="lineNum">    1496</span> <span class="tlaGNC">       16436 : }</span></span>
 <span id="L1497"><span class="lineNum">    1497</span>              : </span>
 <span id="L1498"><span class="lineNum">    1498</span>              : void BlockTemplate::calc_merkle_tree_main_branch()</span>
 <span id="L1499"><span class="lineNum">    1499</span> <span class="tlaGNC">        6803 : {</span></span>
@@ -1569,9 +1569,9 @@
 <span id="L1507"><span class="lineNum">    1507</span> <span class="tlaGNC">          56 :         const uint8_t* h = m_transactionHashes.data();</span></span>
 <span id="L1508"><span class="lineNum">    1508</span>              : </span>
 <span id="L1509"><span class="lineNum">    1509</span> <span class="tlaGNC">          56 :         if (count == 2) {</span></span>
-<span id="L1510"><span class="lineNum">    1510</span> <span class="tlaUNC tlaBgUNC">           0 :                 m_merkleTreeMainBranch.insert(m_merkleTreeMainBranch.end(), h + HASH_SIZE, h + HASH_SIZE * 2);</span></span>
+<span id="L1510"><span class="lineNum">    1510</span> <span class="tlaUNC">           0 :                 m_merkleTreeMainBranch.insert(m_merkleTreeMainBranch.end(), h + HASH_SIZE, h + HASH_SIZE * 2);</span></span>
 <span id="L1511"><span class="lineNum">    1511</span> <span class="tlaUNC">           0 :         }</span></span>
-<span id="L1512"><span class="lineNum">    1512</span> <span class="tlaGNC tlaBgGNC">          56 :         else {</span></span>
+<span id="L1512"><span class="lineNum">    1512</span> <span class="tlaGNC">          56 :         else {</span></span>
 <span id="L1513"><span class="lineNum">    1513</span> <span class="tlaGNC">          56 :                 size_t i, j, cnt;</span></span>
 <span id="L1514"><span class="lineNum">    1514</span>              : </span>
 <span id="L1515"><span class="lineNum">    1515</span> <span class="tlaGNC">         218 :                 for (i = 0, cnt = 1; cnt &lt;= count; ++i, cnt &lt;&lt;= 1) {}</span></span>
@@ -1585,9 +1585,9 @@
 <span id="L1523"><span class="lineNum">    1523</span>              : </span>
 <span id="L1524"><span class="lineNum">    1524</span> <span class="tlaGNC">         403 :                 for (i = cnt * 2 - count, j = cnt * 2 - count; j &lt; cnt; i += 2, ++j) {</span></span>
 <span id="L1525"><span class="lineNum">    1525</span> <span class="tlaGNC">         347 :                         if (i == 0) {</span></span>
-<span id="L1526"><span class="lineNum">    1526</span> <span class="tlaUNC tlaBgUNC">           0 :                                 m_merkleTreeMainBranch.insert(m_merkleTreeMainBranch.end(), h + HASH_SIZE, h + HASH_SIZE * 2);</span></span>
+<span id="L1526"><span class="lineNum">    1526</span> <span class="tlaUNC">           0 :                                 m_merkleTreeMainBranch.insert(m_merkleTreeMainBranch.end(), h + HASH_SIZE, h + HASH_SIZE * 2);</span></span>
 <span id="L1527"><span class="lineNum">    1527</span> <span class="tlaUNC">           0 :                         }</span></span>
-<span id="L1528"><span class="lineNum">    1528</span> <span class="tlaGNC tlaBgGNC">         347 :                         keccak(h + i * HASH_SIZE, HASH_SIZE * 2, tmp.h);</span></span>
+<span id="L1528"><span class="lineNum">    1528</span> <span class="tlaGNC">         347 :                         keccak(h + i * HASH_SIZE, HASH_SIZE * 2, tmp.h);</span></span>
 <span id="L1529"><span class="lineNum">    1529</span> <span class="tlaGNC">         347 :                         memcpy(ints.data() + j * HASH_SIZE, tmp.h, HASH_SIZE);</span></span>
 <span id="L1530"><span class="lineNum">    1530</span> <span class="tlaGNC">         347 :                 }</span></span>
 <span id="L1531"><span class="lineNum">    1531</span>              : </span>
@@ -1607,7 +1607,7 @@
 <span id="L1545"><span class="lineNum">    1545</span> <span class="tlaGNC">          56 : }</span></span>
 <span id="L1546"><span class="lineNum">    1546</span>              : </span>
 <span id="L1547"><span class="lineNum">    1547</span>              : bool BlockTemplate::get_difficulties(const uint32_t template_id, uint64_t&amp; height, uint64_t&amp; sidechain_height, difficulty_type&amp; mainchain_difficulty, difficulty_type&amp; aux_diff, difficulty_type&amp; sidechain_difficulty) const</span>
-<span id="L1548"><span class="lineNum">    1548</span> <span class="tlaUNC tlaBgUNC">           0 : {</span></span>
+<span id="L1548"><span class="lineNum">    1548</span> <span class="tlaUNC">           0 : {</span></span>
 <span id="L1549"><span class="lineNum">    1549</span> <span class="tlaUNC">           0 :         ReadLock lock(m_lock);</span></span>
 <span id="L1550"><span class="lineNum">    1550</span>              : </span>
 <span id="L1551"><span class="lineNum">    1551</span> <span class="tlaUNC">           0 :         if (template_id == m_templateId) {</span></span>
@@ -1669,7 +1669,7 @@
 <span id="L1607"><span class="lineNum">    1607</span> <span class="tlaUNC">           0 : }</span></span>
 <span id="L1608"><span class="lineNum">    1608</span>              : </span>
 <span id="L1609"><span class="lineNum">    1609</span>              : uint32_t BlockTemplate::get_hashing_blob_nolock(uint32_t extra_nonce, uint8_t* blob) const</span>
-<span id="L1610"><span class="lineNum">    1610</span> <span class="tlaGNC tlaBgGNC">        9992 : {</span></span>
+<span id="L1610"><span class="lineNum">    1610</span> <span class="tlaGNC">        9992 : {</span></span>
 <span id="L1611"><span class="lineNum">    1611</span> <span class="tlaGNC">        9992 :         uint8_t* p = blob;</span></span>
 <span id="L1612"><span class="lineNum">    1612</span>              : </span>
 <span id="L1613"><span class="lineNum">    1613</span>              :         // Block header</span>
@@ -1679,20 +1679,20 @@
 <span id="L1617"><span class="lineNum">    1617</span>              :         // Merkle tree hash</span>
 <span id="L1618"><span class="lineNum">    1618</span> <span class="tlaGNC">        9992 :         hash root_hash = calc_miner_tx_hash(extra_nonce);</span></span>
 <span id="L1619"><span class="lineNum">    1619</span>              : </span>
-<span id="L1620"><span class="lineNum">    1620</span> <span class="tlaGNC">       68909 :         for (size_t i = 0; i &lt; m_merkleTreeMainBranch.size(); i += HASH_SIZE) {</span></span>
-<span id="L1621"><span class="lineNum">    1621</span> <span class="tlaGNC">       58917 :                 uint8_t h[HASH_SIZE * 2];</span></span>
+<span id="L1620"><span class="lineNum">    1620</span> <span class="tlaGNC">       65292 :         for (size_t i = 0; i &lt; m_merkleTreeMainBranch.size(); i += HASH_SIZE) {</span></span>
+<span id="L1621"><span class="lineNum">    1621</span> <span class="tlaGNC">       55300 :                 uint8_t h[HASH_SIZE * 2];</span></span>
 <span id="L1622"><span class="lineNum">    1622</span>              : </span>
-<span id="L1623"><span class="lineNum">    1623</span> <span class="tlaGNC">       58917 :                 memcpy(h, root_hash.h, HASH_SIZE);</span></span>
-<span id="L1624"><span class="lineNum">    1624</span> <span class="tlaGNC">       58917 :                 memcpy(h + HASH_SIZE, m_merkleTreeMainBranch.data() + i, HASH_SIZE);</span></span>
+<span id="L1623"><span class="lineNum">    1623</span> <span class="tlaGNC">       55300 :                 memcpy(h, root_hash.h, HASH_SIZE);</span></span>
+<span id="L1624"><span class="lineNum">    1624</span> <span class="tlaGNC">       55300 :                 memcpy(h + HASH_SIZE, m_merkleTreeMainBranch.data() + i, HASH_SIZE);</span></span>
 <span id="L1625"><span class="lineNum">    1625</span>              : </span>
-<span id="L1626"><span class="lineNum">    1626</span> <span class="tlaGNC">       58917 :                 keccak(h, HASH_SIZE * 2, root_hash.h);</span></span>
-<span id="L1627"><span class="lineNum">    1627</span> <span class="tlaGNC">       58917 :         }</span></span>
+<span id="L1626"><span class="lineNum">    1626</span> <span class="tlaGNC">       55300 :                 keccak(h, HASH_SIZE * 2, root_hash.h);</span></span>
+<span id="L1627"><span class="lineNum">    1627</span> <span class="tlaGNC">       55300 :         }</span></span>
 <span id="L1628"><span class="lineNum">    1628</span>              : </span>
 <span id="L1629"><span class="lineNum">    1629</span> <span class="tlaGNC">        9992 :         memcpy(p, root_hash.h, HASH_SIZE);</span></span>
 <span id="L1630"><span class="lineNum">    1630</span> <span class="tlaGNC">        9992 :         p += HASH_SIZE;</span></span>
 <span id="L1631"><span class="lineNum">    1631</span>              : </span>
 <span id="L1632"><span class="lineNum">    1632</span>              :         // Total number of transactions in this block (including the miner tx)</span>
-<span id="L1633"><span class="lineNum">    1633</span> <span class="tlaGNC">       17982 :         writeVarint(m_numTransactionHashes + 1, [&amp;p](uint8_t b) { *(p++) = b; });</span></span>
+<span id="L1633"><span class="lineNum">    1633</span> <span class="tlaGNC">       17595 :         writeVarint(m_numTransactionHashes + 1, [&amp;p](uint8_t b) { *(p++) = b; });</span></span>
 <span id="L1634"><span class="lineNum">    1634</span>              : </span>
 <span id="L1635"><span class="lineNum">    1635</span> <span class="tlaGNC">        9992 :         return static_cast&lt;uint32_t&gt;(p - blob);</span></span>
 <span id="L1636"><span class="lineNum">    1636</span> <span class="tlaGNC">        9992 : }</span></span>
@@ -1720,40 +1720,40 @@
 <span id="L1658"><span class="lineNum">    1658</span> <span class="tlaGNC">          10 :         const uint32_t blob_size = get_hashing_blob_nolock(extra_nonce_start, blobs.data());</span></span>
 <span id="L1659"><span class="lineNum">    1659</span>              : </span>
 <span id="L1660"><span class="lineNum">    1660</span> <span class="tlaGNC">          10 :         if (blob_size &gt; HASHING_BLOB_MAX_SIZE) {</span></span>
-<span id="L1661"><span class="lineNum">    1661</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;internal error: get_hashing_blob_nolock returned too large blob size &quot; &lt;&lt; blob_size &lt;&lt; &quot;, expected &lt;= &quot; &lt;&lt; HASHING_BLOB_MAX_SIZE);</span></span>
+<span id="L1661"><span class="lineNum">    1661</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;internal error: get_hashing_blob_nolock returned too large blob size &quot; &lt;&lt; blob_size &lt;&lt; &quot;, expected &lt;= &quot; &lt;&lt; HASHING_BLOB_MAX_SIZE);</span></span>
 <span id="L1662"><span class="lineNum">    1662</span> <span class="tlaUNC">           0 :                 PANIC_STOP();</span></span>
 <span id="L1663"><span class="lineNum">    1663</span> <span class="tlaUNC">           0 :         }</span></span>
-<span id="L1664"><span class="lineNum">    1664</span> <span class="tlaGNC tlaBgGNC">          10 :         else if (blob_size &lt; HASHING_BLOB_MIN_SIZE) {</span></span>
-<span id="L1665"><span class="lineNum">    1665</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;internal error: get_hashing_blob_nolock returned too little blob size &quot; &lt;&lt; blob_size &lt;&lt; &quot;, expected &gt;= &quot; &lt;&lt; HASHING_BLOB_MIN_SIZE);</span></span>
+<span id="L1664"><span class="lineNum">    1664</span> <span class="tlaGNC">          10 :         else if (blob_size &lt; HASHING_BLOB_MIN_SIZE) {</span></span>
+<span id="L1665"><span class="lineNum">    1665</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;internal error: get_hashing_blob_nolock returned too little blob size &quot; &lt;&lt; blob_size &lt;&lt; &quot;, expected &gt;= &quot; &lt;&lt; HASHING_BLOB_MIN_SIZE);</span></span>
 <span id="L1666"><span class="lineNum">    1666</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L1667"><span class="lineNum">    1667</span>              : </span>
-<span id="L1668"><span class="lineNum">    1668</span> <span class="tlaGNC tlaBgGNC">          10 :         blobs.resize(static_cast&lt;size_t&gt;(blob_size) * count);</span></span>
+<span id="L1668"><span class="lineNum">    1668</span> <span class="tlaGNC">          10 :         blobs.resize(static_cast&lt;size_t&gt;(blob_size) * count);</span></span>
 <span id="L1669"><span class="lineNum">    1669</span>              : </span>
 <span id="L1670"><span class="lineNum">    1670</span> <span class="tlaGNC">          10 :         if (count &gt; 1) {</span></span>
 <span id="L1671"><span class="lineNum">    1671</span> <span class="tlaGNC">          10 :                 uint8_t* blobs_data = blobs.data();</span></span>
 <span id="L1672"><span class="lineNum">    1672</span>              : </span>
 <span id="L1673"><span class="lineNum">    1673</span> <span class="tlaGNC">          10 :                 std::atomic&lt;uint32_t&gt; counter = 1;</span></span>
 <span id="L1674"><span class="lineNum">    1674</span>              : </span>
-<span id="L1675"><span class="lineNum">    1675</span> <span class="tlaGNC">          40 :                 parallel_run([this, blob_size, extra_nonce_start, count, &amp;counter, blobs_data]() {</span></span>
-<span id="L1676"><span class="lineNum">    1676</span> <span class="tlaGNC">       10016 :                         for (;;) {</span></span>
-<span id="L1677"><span class="lineNum">    1677</span> <span class="tlaGNC">       10016 :                                 const uint32_t i = counter.fetch_add(1);</span></span>
-<span id="L1678"><span class="lineNum">    1678</span> <span class="tlaGNC">       10016 :                                 if (i &gt;= count) {</span></span>
-<span id="L1679"><span class="lineNum">    1679</span> <span class="tlaGNC">          40 :                                         return;</span></span>
-<span id="L1680"><span class="lineNum">    1680</span> <span class="tlaGNC">          40 :                                 }</span></span>
+<span id="L1675"><span class="lineNum">    1675</span> <span class="tlaGNC">          39 :                 parallel_run([this, blob_size, extra_nonce_start, count, &amp;counter, blobs_data]() {</span></span>
+<span id="L1676"><span class="lineNum">    1676</span> <span class="tlaGNC">        9826 :                         for (;;) {</span></span>
+<span id="L1677"><span class="lineNum">    1677</span> <span class="tlaGNC">        9826 :                                 const uint32_t i = counter.fetch_add(1);</span></span>
+<span id="L1678"><span class="lineNum">    1678</span> <span class="tlaGNC">        9826 :                                 if (i &gt;= count) {</span></span>
+<span id="L1679"><span class="lineNum">    1679</span> <span class="tlaGNC">          39 :                                         return;</span></span>
+<span id="L1680"><span class="lineNum">    1680</span> <span class="tlaGNC">          39 :                                 }</span></span>
 <span id="L1681"><span class="lineNum">    1681</span>              : </span>
-<span id="L1682"><span class="lineNum">    1682</span> <span class="tlaGNC">        9976 :                                 const uint32_t n = get_hashing_blob_nolock(extra_nonce_start + i, blobs_data + static_cast&lt;size_t&gt;(i) * blob_size);</span></span>
-<span id="L1683"><span class="lineNum">    1683</span> <span class="tlaGNC">        9976 :                                 if (n != blob_size) {</span></span>
-<span id="L1684"><span class="lineNum">    1684</span> <span class="tlaUNC tlaBgUNC">           0 :                                         LOGERR(1, &quot;internal error: get_hashing_blob_nolock returned different blob size &quot; &lt;&lt; n &lt;&lt; &quot;, expected &quot; &lt;&lt; blob_size);</span></span>
+<span id="L1682"><span class="lineNum">    1682</span> <span class="tlaGNC">        9787 :                                 const uint32_t n = get_hashing_blob_nolock(extra_nonce_start + i, blobs_data + static_cast&lt;size_t&gt;(i) * blob_size);</span></span>
+<span id="L1683"><span class="lineNum">    1683</span> <span class="tlaGNC">        9787 :                                 if (n != blob_size) {</span></span>
+<span id="L1684"><span class="lineNum">    1684</span> <span class="tlaUNC">           0 :                                         LOGERR(1, &quot;internal error: get_hashing_blob_nolock returned different blob size &quot; &lt;&lt; n &lt;&lt; &quot;, expected &quot; &lt;&lt; blob_size);</span></span>
 <span id="L1685"><span class="lineNum">    1685</span> <span class="tlaUNC">           0 :                                 }</span></span>
-<span id="L1686"><span class="lineNum">    1686</span> <span class="tlaGNC tlaBgGNC">        9976 :                         }</span></span>
-<span id="L1687"><span class="lineNum">    1687</span> <span class="tlaGNC">          40 :                 }, true);</span></span>
+<span id="L1686"><span class="lineNum">    1686</span> <span class="tlaGNC">        9787 :                         }</span></span>
+<span id="L1687"><span class="lineNum">    1687</span> <span class="tlaGNC">          39 :                 }, true);</span></span>
 <span id="L1688"><span class="lineNum">    1688</span> <span class="tlaGNC">          10 :         }</span></span>
 <span id="L1689"><span class="lineNum">    1689</span>              : </span>
 <span id="L1690"><span class="lineNum">    1690</span> <span class="tlaGNC">          10 :         return blob_size;</span></span>
 <span id="L1691"><span class="lineNum">    1691</span> <span class="tlaGNC">          10 : }</span></span>
 <span id="L1692"><span class="lineNum">    1692</span>              : </span>
 <span id="L1693"><span class="lineNum">    1693</span>              : std::vector&lt;AuxChainData&gt; BlockTemplate::get_aux_chains(const uint32_t template_id) const</span>
-<span id="L1694"><span class="lineNum">    1694</span> <span class="tlaUNC tlaBgUNC">           0 : {</span></span>
+<span id="L1694"><span class="lineNum">    1694</span> <span class="tlaUNC">           0 : {</span></span>
 <span id="L1695"><span class="lineNum">    1695</span> <span class="tlaUNC">           0 :         ReadLock lock(m_lock);</span></span>
 <span id="L1696"><span class="lineNum">    1696</span>              : </span>
 <span id="L1697"><span class="lineNum">    1697</span> <span class="tlaUNC">           0 :         if (template_id != m_templateId) {</span></span>
@@ -1861,7 +1861,7 @@
 <span id="L1799"><span class="lineNum">    1799</span> <span class="tlaUNC">           0 : }</span></span>
 <span id="L1800"><span class="lineNum">    1800</span>              : </span>
 <span id="L1801"><span class="lineNum">    1801</span>              : bool BlockTemplate::submit_sidechain_block(uint32_t template_id, uint32_t nonce, uint32_t extra_nonce, const hash&amp; pow_hash)</span>
-<span id="L1802"><span class="lineNum">    1802</span> <span class="tlaGNC tlaBgGNC">        6776 : {</span></span>
+<span id="L1802"><span class="lineNum">    1802</span> <span class="tlaGNC">        6776 : {</span></span>
 <span id="L1803"><span class="lineNum">    1803</span> <span class="tlaGNC">        6776 :         const uint64_t received_timestamp = microseconds_since_epoch();</span></span>
 <span id="L1804"><span class="lineNum">    1804</span>              : </span>
 <span id="L1805"><span class="lineNum">    1805</span> <span class="tlaGNC">        6776 :         WriteLock lock(m_lock);</span></span>
@@ -1891,11 +1891,11 @@
 <span id="L1829"><span class="lineNum">    1829</span> <span class="tlaGNC">        6775 :                         PoolBlock check;</span></span>
 <span id="L1830"><span class="lineNum">    1830</span> <span class="tlaGNC">        6775 :                         const int result = check.deserialize(buf.data(), buf.size(), *m_sidechain, false, false);</span></span>
 <span id="L1831"><span class="lineNum">    1831</span> <span class="tlaGNC">        6775 :                         if (result != 0) {</span></span>
-<span id="L1832"><span class="lineNum">    1832</span> <span class="tlaUNC tlaBgUNC">           0 :                                 LOGERR(1, &quot;pool block blob generation and/or parsing is broken, error &quot; &lt;&lt; result);</span></span>
+<span id="L1832"><span class="lineNum">    1832</span> <span class="tlaUNC">           0 :                                 LOGERR(1, &quot;pool block blob generation and/or parsing is broken, error &quot; &lt;&lt; result);</span></span>
 <span id="L1833"><span class="lineNum">    1833</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L1834"><span class="lineNum">    1834</span>              : </span>
-<span id="L1835"><span class="lineNum">    1835</span> <span class="tlaGNC tlaBgGNC">        6775 :                         if (m_hasher) {</span></span>
-<span id="L1836"><span class="lineNum">    1836</span> <span class="tlaUNC tlaBgUNC">           0 :                                 hash h;</span></span>
+<span id="L1835"><span class="lineNum">    1835</span> <span class="tlaGNC">        6775 :                         if (m_hasher) {</span></span>
+<span id="L1836"><span class="lineNum">    1836</span> <span class="tlaUNC">           0 :                                 hash h;</span></span>
 <span id="L1837"><span class="lineNum">    1837</span> <span class="tlaUNC">           0 :                                 if (!check.get_pow_hash(m_hasher, check.m_txinGenHeight, m_seedHash, h, false, RandomX_Hasher_Base::VM_LANE_STRATUM)) {</span></span>
 <span id="L1838"><span class="lineNum">    1838</span> <span class="tlaUNC">           0 :                                         LOGERR(1, &quot;PoW check failed for the sidechain block. Fix it! &quot;);</span></span>
 <span id="L1839"><span class="lineNum">    1839</span> <span class="tlaUNC">           0 :                                 }</span></span>
@@ -1903,7 +1903,7 @@
 <span id="L1841"><span class="lineNum">    1841</span> <span class="tlaUNC">           0 :                                         LOGERR(1, &quot;Sidechain block has wrong PoW. Fix it! &quot;);</span></span>
 <span id="L1842"><span class="lineNum">    1842</span> <span class="tlaUNC">           0 :                                 }</span></span>
 <span id="L1843"><span class="lineNum">    1843</span> <span class="tlaUNC">           0 :                         }</span></span>
-<span id="L1844"><span class="lineNum">    1844</span> <span class="tlaGNC tlaBgGNC">        6775 :                 }</span></span>
+<span id="L1844"><span class="lineNum">    1844</span> <span class="tlaGNC">        6775 :                 }</span></span>
 <span id="L1845"><span class="lineNum">    1845</span>              : </span>
 <span id="L1846"><span class="lineNum">    1846</span> <span class="tlaGNC">        6775 :                 m_poolBlockTemplate-&gt;m_powHash = pow_hash;</span></span>
 <span id="L1847"><span class="lineNum">    1847</span> <span class="tlaGNC">        6775 :                 m_poolBlockTemplate-&gt;m_seed = m_seedHash;</span></span>
@@ -1918,10 +1918,10 @@
 <span id="L1856"><span class="lineNum">    1856</span> <span class="tlaGNC">        6775 :                         return result;</span></span>
 <span id="L1857"><span class="lineNum">    1857</span> <span class="tlaGNC">        6775 :                 }</span></span>
 <span id="L1858"><span class="lineNum">    1858</span>              : </span>
-<span id="L1859"><span class="lineNum">    1859</span> <span class="tlaUNC tlaBgUNC">           0 :                 const PoolBlock* b = m_poolBlockTemplate;</span></span>
+<span id="L1859"><span class="lineNum">    1859</span> <span class="tlaUNC">           0 :                 const PoolBlock* b = m_poolBlockTemplate;</span></span>
 <span id="L1860"><span class="lineNum">    1860</span> <span class="tlaUNC">           0 :                 LOGWARN(3, &quot;failed to submit a share: template id &quot; &lt;&lt; template_id &lt;&lt; &quot;, block &quot; &lt;&lt; b-&gt;m_sidechainId &lt;&lt; &quot;, nonce = &quot; &lt;&lt; b-&gt;m_nonce &lt;&lt; &quot;, extra_nonce = &quot; &lt;&lt; b-&gt;m_extraNonce &lt;&lt; &quot; was already added before&quot;);</span></span>
 <span id="L1861"><span class="lineNum">    1861</span> <span class="tlaUNC">           0 :                 return false;</span></span>
-<span id="L1862"><span class="lineNum">    1862</span> <span class="tlaGNC tlaBgGNC">        6775 :         }</span></span>
+<span id="L1862"><span class="lineNum">    1862</span> <span class="tlaGNC">        6775 :         }</span></span>
 <span id="L1863"><span class="lineNum">    1863</span>              : </span>
 <span id="L1864"><span class="lineNum">    1864</span> <span class="tlaGNC">           1 :         BlockTemplate* old = m_oldTemplates[template_id % array_size(&amp;BlockTemplate::m_oldTemplates)];</span></span>
 <span id="L1865"><span class="lineNum">    1865</span>              : </span>
@@ -1929,9 +1929,9 @@
 <span id="L1867"><span class="lineNum">    1867</span> <span class="tlaGNC">           1 :                 return old-&gt;submit_sidechain_block(template_id, nonce, extra_nonce, pow_hash);</span></span>
 <span id="L1868"><span class="lineNum">    1868</span> <span class="tlaGNC">           1 :         }</span></span>
 <span id="L1869"><span class="lineNum">    1869</span>              : </span>
-<span id="L1870"><span class="lineNum">    1870</span> <span class="tlaUNC tlaBgUNC">           0 :         LOGWARN(3, &quot;failed to submit a share: template id &quot; &lt;&lt; template_id &lt;&lt; &quot; is too old/out of range, current template id is &quot; &lt;&lt; m_templateId);</span></span>
+<span id="L1870"><span class="lineNum">    1870</span> <span class="tlaUNC">           0 :         LOGWARN(3, &quot;failed to submit a share: template id &quot; &lt;&lt; template_id &lt;&lt; &quot; is too old/out of range, current template id is &quot; &lt;&lt; m_templateId);</span></span>
 <span id="L1871"><span class="lineNum">    1871</span> <span class="tlaUNC">           0 :         return false;</span></span>
-<span id="L1872"><span class="lineNum">    1872</span> <span class="tlaGNC tlaBgGNC">           1 : }</span></span>
+<span id="L1872"><span class="lineNum">    1872</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L1873"><span class="lineNum">    1873</span>              : </span>
 <span id="L1874"><span class="lineNum">    1874</span>              : void BlockTemplate::init_merge_mining_merkle_proof()</span>
 <span id="L1875"><span class="lineNum">    1875</span> <span class="tlaGNC">        6803 : {</span></span>
@@ -1963,19 +1963,19 @@
 <span id="L1901"><span class="lineNum">    1901</span>              : </span>
 <span id="L1902"><span class="lineNum">    1902</span> <span class="tlaGNC">           4 :         for (bool b : used) {</span></span>
 <span id="L1903"><span class="lineNum">    1903</span> <span class="tlaGNC">           4 :                 if (!b) {</span></span>
-<span id="L1904"><span class="lineNum">    1904</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;aux nonce is invalid. Fix the code!&quot;);</span></span>
+<span id="L1904"><span class="lineNum">    1904</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;aux nonce is invalid. Fix the code!&quot;);</span></span>
 <span id="L1905"><span class="lineNum">    1905</span> <span class="tlaUNC">           0 :                         break;</span></span>
 <span id="L1906"><span class="lineNum">    1906</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L1907"><span class="lineNum">    1907</span> <span class="tlaGNC tlaBgGNC">           4 :         }</span></span>
+<span id="L1907"><span class="lineNum">    1907</span> <span class="tlaGNC">           4 :         }</span></span>
 <span id="L1908"><span class="lineNum">    1908</span>              : </span>
 <span id="L1909"><span class="lineNum">    1909</span> <span class="tlaGNC">           2 :         root_hash root;</span></span>
 <span id="L1910"><span class="lineNum">    1910</span> <span class="tlaGNC">           2 :         uint32_t merkle_proof_path;</span></span>
 <span id="L1911"><span class="lineNum">    1911</span> <span class="tlaGNC">           2 :         if (!merkle_hash_with_proof(hashes, aux_slot, m_poolBlockTemplate-&gt;m_merkleProof, merkle_proof_path, root)) {</span></span>
-<span id="L1912"><span class="lineNum">    1912</span> <span class="tlaUNC tlaBgUNC">           0 :                 LOGERR(1, &quot;init_merge_mining_merkle_proof: merkle_hash_with_proof failed. Fix the code!&quot;);</span></span>
+<span id="L1912"><span class="lineNum">    1912</span> <span class="tlaUNC">           0 :                 LOGERR(1, &quot;init_merge_mining_merkle_proof: merkle_hash_with_proof failed. Fix the code!&quot;);</span></span>
 <span id="L1913"><span class="lineNum">    1913</span> <span class="tlaUNC">           0 :                 return;</span></span>
 <span id="L1914"><span class="lineNum">    1914</span> <span class="tlaUNC">           0 :         }</span></span>
 <span id="L1915"><span class="lineNum">    1915</span>              : </span>
-<span id="L1916"><span class="lineNum">    1916</span> <span class="tlaGNC tlaBgGNC">           2 :         if (pool_block_debug()) {</span></span>
+<span id="L1916"><span class="lineNum">    1916</span> <span class="tlaGNC">           2 :         if (pool_block_debug()) {</span></span>
 <span id="L1917"><span class="lineNum">    1917</span> <span class="tlaGNC">           2 :                 std::vector&lt;std::vector&lt;hash&gt;&gt; tree;</span></span>
 <span id="L1918"><span class="lineNum">    1918</span> <span class="tlaGNC">           2 :                 merkle_hash_full_tree(hashes, tree);</span></span>
 <span id="L1919"><span class="lineNum">    1919</span>              : </span>
@@ -1983,14 +1983,14 @@
 <span id="L1921"><span class="lineNum">    1921</span> <span class="tlaGNC">           2 :                 uint32_t path = 0;</span></span>
 <span id="L1922"><span class="lineNum">    1922</span>              : </span>
 <span id="L1923"><span class="lineNum">    1923</span> <span class="tlaGNC">           2 :                 if (!get_merkle_proof(tree, m_poolBlockTemplate-&gt;m_sidechainId, proof, path)) {</span></span>
-<span id="L1924"><span class="lineNum">    1924</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;init_merge_mining_merkle_proof: get_merkle_proof failed. Fix the code!&quot;);</span></span>
+<span id="L1924"><span class="lineNum">    1924</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;init_merge_mining_merkle_proof: get_merkle_proof failed. Fix the code!&quot;);</span></span>
 <span id="L1925"><span class="lineNum">    1925</span> <span class="tlaUNC">           0 :                         return;</span></span>
 <span id="L1926"><span class="lineNum">    1926</span> <span class="tlaUNC">           0 :                 }</span></span>
 <span id="L1927"><span class="lineNum">    1927</span>              : </span>
-<span id="L1928"><span class="lineNum">    1928</span> <span class="tlaGNC tlaBgGNC">           2 :                 if ((proof != m_poolBlockTemplate-&gt;m_merkleProof) || (path != merkle_proof_path)) {</span></span>
-<span id="L1929"><span class="lineNum">    1929</span> <span class="tlaUNC tlaBgUNC">           0 :                         LOGERR(1, &quot;init_merge_mining_merkle_proof: merkle_hash_with_proof and get_merkle_proof returned different results. Fix the code!&quot;);</span></span>
+<span id="L1928"><span class="lineNum">    1928</span> <span class="tlaGNC">           2 :                 if ((proof != m_poolBlockTemplate-&gt;m_merkleProof) || (path != merkle_proof_path)) {</span></span>
+<span id="L1929"><span class="lineNum">    1929</span> <span class="tlaUNC">           0 :                         LOGERR(1, &quot;init_merge_mining_merkle_proof: merkle_hash_with_proof and get_merkle_proof returned different results. Fix the code!&quot;);</span></span>
 <span id="L1930"><span class="lineNum">    1930</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L1931"><span class="lineNum">    1931</span> <span class="tlaGNC tlaBgGNC">           2 :         }</span></span>
+<span id="L1931"><span class="lineNum">    1931</span> <span class="tlaGNC">           2 :         }</span></span>
 <span id="L1932"><span class="lineNum">    1932</span> <span class="tlaGNC">           2 : }</span></span>
 <span id="L1933"><span class="lineNum">    1933</span>              : </span>
 <span id="L1934"><span class="lineNum">    1934</span>              : } // namespace p2pool</span>
