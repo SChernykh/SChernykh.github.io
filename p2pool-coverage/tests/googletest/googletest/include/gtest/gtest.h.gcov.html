@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../../../../index.html">top level</a> - <a href="index.html">tests/googletest/googletest/include/gtest</a> - gtest.h<span style="font-size: 80%;"> (source / <a href="gtest.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory tests/googletest/googletest/include/gtest">tests/googletest/googletest/include/gtest</a> - gtest.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-24 19:13:27</td>
+            <td class="headerValue">2026-12-14 12:12:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">34.0&nbsp;%</td>
-            <td class="headerCovTableEntry">103</td>
-            <td class="headerCovTableEntry">35</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../../../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -319,7 +319,7 @@
 <span id="L257"><span class="lineNum">     257</span>              :   // test in test suite Foo.  Hence a sub-class can define its own</span>
 <span id="L258"><span class="lineNum">     258</span>              :   // SetUpTestSuite() method to shadow the one defined in the super</span>
 <span id="L259"><span class="lineNum">     259</span>              :   // class.</span>
-<span id="L260"><span class="lineNum">     260</span> <span class="tlaUNC tlaBgUNC">           0 :   static void SetUpTestSuite() {}</span></span>
+<span id="L260"><span class="lineNum">     260</span> <span class="tlaUNC">           0 :   static void SetUpTestSuite() {}</span></span>
 <span id="L261"><span class="lineNum">     261</span>              : </span>
 <span id="L262"><span class="lineNum">     262</span>              :   // Tears down the stuff shared by all tests in this test suite.</span>
 <span id="L263"><span class="lineNum">     263</span>              :   //</span>
@@ -399,7 +399,7 @@
 <span id="L337"><span class="lineNum">     337</span>              : </span>
 <span id="L338"><span class="lineNum">     338</span>              :   // Deletes self.  We deliberately pick an unusual name for this</span>
 <span id="L339"><span class="lineNum">     339</span>              :   // internal method to avoid clashing with names used in user TESTs.</span>
-<span id="L340"><span class="lineNum">     340</span> <span class="tlaGNC tlaBgGNC">          42 :   void DeleteSelf_() { delete this; }</span></span>
+<span id="L340"><span class="lineNum">     340</span> <span class="tlaGNC">          42 :   void DeleteSelf_() { delete this; }</span></span>
 <span id="L341"><span class="lineNum">     341</span>              : </span>
 <span id="L342"><span class="lineNum">     342</span>              :   const std::unique_ptr&lt;GTEST_FLAG_SAVER_&gt; gtest_flag_saver_;</span>
 <span id="L343"><span class="lineNum">     343</span>              : </span>
@@ -420,7 +420,7 @@
 <span id="L358"><span class="lineNum">     358</span>              :   // If you see an error about overriding the following function or</span>
 <span id="L359"><span class="lineNum">     359</span>              :   // about it being private, you have mis-spelled SetUp() as Setup().</span>
 <span id="L360"><span class="lineNum">     360</span>              :   struct Setup_should_be_spelled_SetUp {};</span>
-<span id="L361"><span class="lineNum">     361</span> <span class="tlaUNC tlaBgUNC">           0 :   virtual Setup_should_be_spelled_SetUp* Setup() { return nullptr; }</span></span>
+<span id="L361"><span class="lineNum">     361</span> <span class="tlaUNC">           0 :   virtual Setup_should_be_spelled_SetUp* Setup() { return nullptr; }</span></span>
 <span id="L362"><span class="lineNum">     362</span>              : </span>
 <span id="L363"><span class="lineNum">     363</span>              :   // We disallow copying Tests.</span>
 <span id="L364"><span class="lineNum">     364</span>              :   Test(const Test&amp;) = delete;</span>
@@ -479,7 +479,7 @@
 <span id="L417"><span class="lineNum">     417</span>              :   int test_property_count() const;</span>
 <span id="L418"><span class="lineNum">     418</span>              : </span>
 <span id="L419"><span class="lineNum">     419</span>              :   // Returns true if and only if the test passed (i.e. no test part failed).</span>
-<span id="L420"><span class="lineNum">     420</span> <span class="tlaGNC tlaBgGNC">          84 :   bool Passed() const { return !Skipped() &amp;&amp; !Failed(); }</span></span>
+<span id="L420"><span class="lineNum">     420</span> <span class="tlaGNC">          84 :   bool Passed() const { return !Skipped() &amp;&amp; !Failed(); }</span></span>
 <span id="L421"><span class="lineNum">     421</span>              : </span>
 <span id="L422"><span class="lineNum">     422</span>              :   // Returns true if and only if the test was skipped.</span>
 <span id="L423"><span class="lineNum">     423</span>              :   bool Skipped() const;</span>
@@ -498,7 +498,7 @@
 <span id="L436"><span class="lineNum">     436</span>              : </span>
 <span id="L437"><span class="lineNum">     437</span>              :   // Gets the time of the test case start, in ms from the start of the</span>
 <span id="L438"><span class="lineNum">     438</span>              :   // UNIX epoch.</span>
-<span id="L439"><span class="lineNum">     439</span> <span class="tlaUNC tlaBgUNC">           0 :   TimeInMillis start_timestamp() const { return start_timestamp_; }</span></span>
+<span id="L439"><span class="lineNum">     439</span> <span class="tlaUNC">           0 :   TimeInMillis start_timestamp() const { return start_timestamp_; }</span></span>
 <span id="L440"><span class="lineNum">     440</span>              : </span>
 <span id="L441"><span class="lineNum">     441</span>              :   // Returns the i-th test part result among all the results. i can range from 0</span>
 <span id="L442"><span class="lineNum">     442</span>              :   // to total_part_count() - 1. If i is not in that range, aborts the program.</span>
@@ -531,7 +531,7 @@
 <span id="L469"><span class="lineNum">     469</span> <span class="tlaUNC">           0 :   }</span></span>
 <span id="L470"><span class="lineNum">     470</span>              : </span>
 <span id="L471"><span class="lineNum">     471</span>              :   // Sets the start time.</span>
-<span id="L472"><span class="lineNum">     472</span> <span class="tlaGNC tlaBgGNC">          42 :   void set_start_timestamp(TimeInMillis start) { start_timestamp_ = start; }</span></span>
+<span id="L472"><span class="lineNum">     472</span> <span class="tlaGNC">          42 :   void set_start_timestamp(TimeInMillis start) { start_timestamp_ = start; }</span></span>
 <span id="L473"><span class="lineNum">     473</span>              : </span>
 <span id="L474"><span class="lineNum">     474</span>              :   // Sets the elapsed time.</span>
 <span id="L475"><span class="lineNum">     475</span> <span class="tlaGNC">          42 :   void set_elapsed_time(TimeInMillis elapsed) { elapsed_time_ = elapsed; }</span></span>
@@ -555,7 +555,7 @@
 <span id="L493"><span class="lineNum">     493</span>              :   void AddTestPartResult(const TestPartResult&amp; test_part_result);</span>
 <span id="L494"><span class="lineNum">     494</span>              : </span>
 <span id="L495"><span class="lineNum">     495</span>              :   // Returns the death test count.</span>
-<span id="L496"><span class="lineNum">     496</span> <span class="tlaUNC tlaBgUNC">           0 :   int death_test_count() const { return death_test_count_; }</span></span>
+<span id="L496"><span class="lineNum">     496</span> <span class="tlaUNC">           0 :   int death_test_count() const { return death_test_count_; }</span></span>
 <span id="L497"><span class="lineNum">     497</span>              : </span>
 <span id="L498"><span class="lineNum">     498</span>              :   // Increments the death test count, returning the new count.</span>
 <span id="L499"><span class="lineNum">     499</span> <span class="tlaUNC">           0 :   int increment_death_test_count() { return ++death_test_count_; }</span></span>
@@ -604,15 +604,15 @@
 <span id="L542"><span class="lineNum">     542</span>              :   ~TestInfo();</span>
 <span id="L543"><span class="lineNum">     543</span>              : </span>
 <span id="L544"><span class="lineNum">     544</span>              :   // Returns the test suite name.</span>
-<span id="L545"><span class="lineNum">     545</span> <span class="tlaGNC tlaBgGNC">          84 :   const char* test_suite_name() const { return test_suite_name_.c_str(); }</span></span>
+<span id="L545"><span class="lineNum">     545</span> <span class="tlaGNC">          84 :   const char* test_suite_name() const { return test_suite_name_.c_str(); }</span></span>
 <span id="L546"><span class="lineNum">     546</span>              : </span>
 <span id="L547"><span class="lineNum">     547</span>              : // Legacy API is deprecated but still available</span>
 <span id="L548"><span class="lineNum">     548</span>              : #ifndef GTEST_REMOVE_LEGACY_TEST_CASEAPI_</span>
-<span id="L549"><span class="lineNum">     549</span> <span class="tlaUNC tlaBgUNC">           0 :   const char* test_case_name() const { return test_suite_name(); }</span></span>
+<span id="L549"><span class="lineNum">     549</span> <span class="tlaUNC">           0 :   const char* test_case_name() const { return test_suite_name(); }</span></span>
 <span id="L550"><span class="lineNum">     550</span>              : #endif  // GTEST_REMOVE_LEGACY_TEST_CASEAPI_</span>
 <span id="L551"><span class="lineNum">     551</span>              : </span>
 <span id="L552"><span class="lineNum">     552</span>              :   // Returns the test name.</span>
-<span id="L553"><span class="lineNum">     553</span> <span class="tlaGNC tlaBgGNC">         168 :   const char* name() const { return name_.c_str(); }</span></span>
+<span id="L553"><span class="lineNum">     553</span> <span class="tlaGNC">         168 :   const char* name() const { return name_.c_str(); }</span></span>
 <span id="L554"><span class="lineNum">     554</span>              : </span>
 <span id="L555"><span class="lineNum">     555</span>              :   // Returns the name of the parameter type, or NULL if this is not a typed</span>
 <span id="L556"><span class="lineNum">     556</span>              :   // or a type-parameterized test.</span>
@@ -623,19 +623,19 @@
 <span id="L561"><span class="lineNum">     561</span>              : </span>
 <span id="L562"><span class="lineNum">     562</span>              :   // Returns the text representation of the value parameter, or NULL if this</span>
 <span id="L563"><span class="lineNum">     563</span>              :   // is not a value-parameterized test.</span>
-<span id="L564"><span class="lineNum">     564</span> <span class="tlaUNC tlaBgUNC">           0 :   const char* value_param() const {</span></span>
+<span id="L564"><span class="lineNum">     564</span> <span class="tlaUNC">           0 :   const char* value_param() const {</span></span>
 <span id="L565"><span class="lineNum">     565</span> <span class="tlaUNC">           0 :     if (value_param_ != nullptr) return value_param_-&gt;c_str();</span></span>
 <span id="L566"><span class="lineNum">     566</span> <span class="tlaUNC">           0 :     return nullptr;</span></span>
 <span id="L567"><span class="lineNum">     567</span> <span class="tlaUNC">           0 :   }</span></span>
 <span id="L568"><span class="lineNum">     568</span>              : </span>
 <span id="L569"><span class="lineNum">     569</span>              :   // Returns the file name where this test is defined.</span>
-<span id="L570"><span class="lineNum">     570</span> <span class="tlaGNC tlaBgGNC">         112 :   const char* file() const { return location_.file.c_str(); }</span></span>
+<span id="L570"><span class="lineNum">     570</span> <span class="tlaGNC">         112 :   const char* file() const { return location_.file.c_str(); }</span></span>
 <span id="L571"><span class="lineNum">     571</span>              : </span>
 <span id="L572"><span class="lineNum">     572</span>              :   // Returns the line where this test is defined.</span>
 <span id="L573"><span class="lineNum">     573</span> <span class="tlaGNC">         112 :   int line() const { return location_.line; }</span></span>
 <span id="L574"><span class="lineNum">     574</span>              : </span>
 <span id="L575"><span class="lineNum">     575</span>              :   // Return true if this test should not be run because it's in another shard.</span>
-<span id="L576"><span class="lineNum">     576</span> <span class="tlaUNC tlaBgUNC">           0 :   bool is_in_another_shard() const { return is_in_another_shard_; }</span></span>
+<span id="L576"><span class="lineNum">     576</span> <span class="tlaUNC">           0 :   bool is_in_another_shard() const { return is_in_another_shard_; }</span></span>
 <span id="L577"><span class="lineNum">     577</span>              : </span>
 <span id="L578"><span class="lineNum">     578</span>              :   // Returns true if this test should run, that is if the test is not</span>
 <span id="L579"><span class="lineNum">     579</span>              :   // disabled (or it is disabled but the also_run_disabled_tests flag has</span>
@@ -653,7 +653,7 @@
 <span id="L591"><span class="lineNum">     591</span>              :   //</span>
 <span id="L592"><span class="lineNum">     592</span>              :   // For example, *A*:Foo.* is a filter that matches any string that</span>
 <span id="L593"><span class="lineNum">     593</span>              :   // contains the character 'A' or starts with &quot;Foo.&quot;.</span>
-<span id="L594"><span class="lineNum">     594</span> <span class="tlaGNC tlaBgGNC">         336 :   bool should_run() const { return should_run_; }</span></span>
+<span id="L594"><span class="lineNum">     594</span> <span class="tlaGNC">         336 :   bool should_run() const { return should_run_; }</span></span>
 <span id="L595"><span class="lineNum">     595</span>              : </span>
 <span id="L596"><span class="lineNum">     596</span>              :   // Returns true if and only if this test will appear in the XML report.</span>
 <span id="L597"><span class="lineNum">     597</span> <span class="tlaGNC">          42 :   bool is_reportable() const {</span></span>
@@ -691,7 +691,7 @@
 <span id="L629"><span class="lineNum">     629</span>              : </span>
 <span id="L630"><span class="lineNum">     630</span>              :   // Increments the number of death tests encountered in this test so</span>
 <span id="L631"><span class="lineNum">     631</span>              :   // far.</span>
-<span id="L632"><span class="lineNum">     632</span> <span class="tlaUNC tlaBgUNC">           0 :   int increment_death_test_count() {</span></span>
+<span id="L632"><span class="lineNum">     632</span> <span class="tlaUNC">           0 :   int increment_death_test_count() {</span></span>
 <span id="L633"><span class="lineNum">     633</span> <span class="tlaUNC">           0 :     return result_.increment_death_test_count();</span></span>
 <span id="L634"><span class="lineNum">     634</span> <span class="tlaUNC">           0 :   }</span></span>
 <span id="L635"><span class="lineNum">     635</span>              : </span>
@@ -702,7 +702,7 @@
 <span id="L640"><span class="lineNum">     640</span>              :   // Skip and records the test result for this object.</span>
 <span id="L641"><span class="lineNum">     641</span>              :   void Skip();</span>
 <span id="L642"><span class="lineNum">     642</span>              : </span>
-<span id="L643"><span class="lineNum">     643</span> <span class="tlaGNC tlaBgGNC">          42 :   static void ClearTestResult(TestInfo* test_info) {</span></span>
+<span id="L643"><span class="lineNum">     643</span> <span class="tlaGNC">          42 :   static void ClearTestResult(TestInfo* test_info) {</span></span>
 <span id="L644"><span class="lineNum">     644</span> <span class="tlaGNC">          42 :     test_info-&gt;result_.Clear();</span></span>
 <span id="L645"><span class="lineNum">     645</span> <span class="tlaGNC">          42 :   }</span></span>
 <span id="L646"><span class="lineNum">     646</span>              : </span>
@@ -795,10 +795,10 @@
 <span id="L733"><span class="lineNum">     733</span>              :   int total_test_count() const;</span>
 <span id="L734"><span class="lineNum">     734</span>              : </span>
 <span id="L735"><span class="lineNum">     735</span>              :   // Returns true if and only if the test suite passed.</span>
-<span id="L736"><span class="lineNum">     736</span> <span class="tlaUNC tlaBgUNC">           0 :   bool Passed() const { return !Failed(); }</span></span>
+<span id="L736"><span class="lineNum">     736</span> <span class="tlaUNC">           0 :   bool Passed() const { return !Failed(); }</span></span>
 <span id="L737"><span class="lineNum">     737</span>              : </span>
 <span id="L738"><span class="lineNum">     738</span>              :   // Returns true if and only if the test suite failed.</span>
-<span id="L739"><span class="lineNum">     739</span> <span class="tlaGNC tlaBgGNC">          26 :   bool Failed() const {</span></span>
+<span id="L739"><span class="lineNum">     739</span> <span class="tlaGNC">          26 :   bool Failed() const {</span></span>
 <span id="L740"><span class="lineNum">     740</span> <span class="tlaGNC">          26 :     return failed_test_count() &gt; 0 || ad_hoc_test_result().Failed();</span></span>
 <span id="L741"><span class="lineNum">     741</span> <span class="tlaGNC">          26 :   }</span></span>
 <span id="L742"><span class="lineNum">     742</span>              : </span>
@@ -807,7 +807,7 @@
 <span id="L745"><span class="lineNum">     745</span>              : </span>
 <span id="L746"><span class="lineNum">     746</span>              :   // Gets the time of the test suite start, in ms from the start of the</span>
 <span id="L747"><span class="lineNum">     747</span>              :   // UNIX epoch.</span>
-<span id="L748"><span class="lineNum">     748</span> <span class="tlaUNC tlaBgUNC">           0 :   TimeInMillis start_timestamp() const { return start_timestamp_; }</span></span>
+<span id="L748"><span class="lineNum">     748</span> <span class="tlaUNC">           0 :   TimeInMillis start_timestamp() const { return start_timestamp_; }</span></span>
 <span id="L749"><span class="lineNum">     749</span>              : </span>
 <span id="L750"><span class="lineNum">     750</span>              :   // Returns the i-th test among all the tests. i can range from 0 to</span>
 <span id="L751"><span class="lineNum">     751</span>              :   // total_test_count() - 1. If i is not in that range, returns NULL.</span>
@@ -815,7 +815,7 @@
 <span id="L753"><span class="lineNum">     753</span>              : </span>
 <span id="L754"><span class="lineNum">     754</span>              :   // Returns the TestResult that holds test properties recorded during</span>
 <span id="L755"><span class="lineNum">     755</span>              :   // execution of SetUpTestSuite and TearDownTestSuite.</span>
-<span id="L756"><span class="lineNum">     756</span> <span class="tlaGNC tlaBgGNC">          52 :   const TestResult&amp; ad_hoc_test_result() const { return ad_hoc_test_result_; }</span></span>
+<span id="L756"><span class="lineNum">     756</span> <span class="tlaGNC">          52 :   const TestResult&amp; ad_hoc_test_result() const { return ad_hoc_test_result_; }</span></span>
 <span id="L757"><span class="lineNum">     757</span>              : </span>
 <span id="L758"><span class="lineNum">     758</span>              :  private:</span>
 <span id="L759"><span class="lineNum">     759</span>              :   friend class Test;</span>
@@ -858,17 +858,17 @@
 <span id="L796"><span class="lineNum">     796</span>              :   // for catching exceptions thrown from SetUpTestSuite().</span>
 <span id="L797"><span class="lineNum">     797</span> <span class="tlaGNC">          13 :   void RunSetUpTestSuite() {</span></span>
 <span id="L798"><span class="lineNum">     798</span> <span class="tlaGNC">          13 :     if (set_up_tc_ != nullptr) {</span></span>
-<span id="L799"><span class="lineNum">     799</span> <span class="tlaUNC tlaBgUNC">           0 :       (*set_up_tc_)();</span></span>
+<span id="L799"><span class="lineNum">     799</span> <span class="tlaUNC">           0 :       (*set_up_tc_)();</span></span>
 <span id="L800"><span class="lineNum">     800</span> <span class="tlaUNC">           0 :     }</span></span>
-<span id="L801"><span class="lineNum">     801</span> <span class="tlaGNC tlaBgGNC">          13 :   }</span></span>
+<span id="L801"><span class="lineNum">     801</span> <span class="tlaGNC">          13 :   }</span></span>
 <span id="L802"><span class="lineNum">     802</span>              : </span>
 <span id="L803"><span class="lineNum">     803</span>              :   // Runs TearDownTestSuite() for this TestSuite.  This wrapper is</span>
 <span id="L804"><span class="lineNum">     804</span>              :   // needed for catching exceptions thrown from TearDownTestSuite().</span>
 <span id="L805"><span class="lineNum">     805</span> <span class="tlaGNC">          13 :   void RunTearDownTestSuite() {</span></span>
 <span id="L806"><span class="lineNum">     806</span> <span class="tlaGNC">          13 :     if (tear_down_tc_ != nullptr) {</span></span>
-<span id="L807"><span class="lineNum">     807</span> <span class="tlaUNC tlaBgUNC">           0 :       (*tear_down_tc_)();</span></span>
+<span id="L807"><span class="lineNum">     807</span> <span class="tlaUNC">           0 :       (*tear_down_tc_)();</span></span>
 <span id="L808"><span class="lineNum">     808</span> <span class="tlaUNC">           0 :     }</span></span>
-<span id="L809"><span class="lineNum">     809</span> <span class="tlaGNC tlaBgGNC">          13 :   }</span></span>
+<span id="L809"><span class="lineNum">     809</span> <span class="tlaGNC">          13 :   }</span></span>
 <span id="L810"><span class="lineNum">     810</span>              : </span>
 <span id="L811"><span class="lineNum">     811</span>              :   // Returns true if and only if test passed.</span>
 <span id="L812"><span class="lineNum">     812</span> <span class="tlaGNC">          42 :   static bool TestPassed(const TestInfo* test_info) {</span></span>
@@ -892,7 +892,7 @@
 <span id="L830"><span class="lineNum">     830</span> <span class="tlaGNC">          42 :   }</span></span>
 <span id="L831"><span class="lineNum">     831</span>              : </span>
 <span id="L832"><span class="lineNum">     832</span>              :   // Returns true if and only if test is disabled.</span>
-<span id="L833"><span class="lineNum">     833</span> <span class="tlaUNC tlaBgUNC">           0 :   static bool TestDisabled(const TestInfo* test_info) {</span></span>
+<span id="L833"><span class="lineNum">     833</span> <span class="tlaUNC">           0 :   static bool TestDisabled(const TestInfo* test_info) {</span></span>
 <span id="L834"><span class="lineNum">     834</span> <span class="tlaUNC">           0 :     return test_info-&gt;is_disabled_;</span></span>
 <span id="L835"><span class="lineNum">     835</span> <span class="tlaUNC">           0 :   }</span></span>
 <span id="L836"><span class="lineNum">     836</span>              : </span>
@@ -902,7 +902,7 @@
 <span id="L840"><span class="lineNum">     840</span> <span class="tlaUNC">           0 :   }</span></span>
 <span id="L841"><span class="lineNum">     841</span>              : </span>
 <span id="L842"><span class="lineNum">     842</span>              :   // Returns true if the given test should run.</span>
-<span id="L843"><span class="lineNum">     843</span> <span class="tlaGNC tlaBgGNC">         168 :   static bool ShouldRunTest(const TestInfo* test_info) {</span></span>
+<span id="L843"><span class="lineNum">     843</span> <span class="tlaGNC">         168 :   static bool ShouldRunTest(const TestInfo* test_info) {</span></span>
 <span id="L844"><span class="lineNum">     844</span> <span class="tlaGNC">         168 :     return test_info-&gt;should_run();</span></span>
 <span id="L845"><span class="lineNum">     845</span> <span class="tlaGNC">         168 :   }</span></span>
 <span id="L846"><span class="lineNum">     846</span>              : </span>
@@ -963,7 +963,7 @@
 <span id="L901"><span class="lineNum">     901</span>              :   virtual ~Environment() = default;</span>
 <span id="L902"><span class="lineNum">     902</span>              : </span>
 <span id="L903"><span class="lineNum">     903</span>              :   // Override this to define how to set up the environment.</span>
-<span id="L904"><span class="lineNum">     904</span> <span class="tlaUNC tlaBgUNC">           0 :   virtual void SetUp() {}</span></span>
+<span id="L904"><span class="lineNum">     904</span> <span class="tlaUNC">           0 :   virtual void SetUp() {}</span></span>
 <span id="L905"><span class="lineNum">     905</span>              : </span>
 <span id="L906"><span class="lineNum">     906</span>              :   // Override this to define how to tear down the environment.</span>
 <span id="L907"><span class="lineNum">     907</span> <span class="tlaUNC">           0 :   virtual void TearDown() {}</span></span>
@@ -1009,11 +1009,11 @@
 <span id="L947"><span class="lineNum">     947</span>              :   virtual void OnEnvironmentsSetUpEnd(const UnitTest&amp; unit_test) = 0;</span>
 <span id="L948"><span class="lineNum">     948</span>              : </span>
 <span id="L949"><span class="lineNum">     949</span>              :   // Fired before the test suite starts.</span>
-<span id="L950"><span class="lineNum">     950</span> <span class="tlaGNC tlaBgGNC">          13 :   virtual void OnTestSuiteStart(const TestSuite&amp; /*test_suite*/) {}</span></span>
+<span id="L950"><span class="lineNum">     950</span> <span class="tlaGNC">          13 :   virtual void OnTestSuiteStart(const TestSuite&amp; /*test_suite*/) {}</span></span>
 <span id="L951"><span class="lineNum">     951</span>              : </span>
 <span id="L952"><span class="lineNum">     952</span>              :   //  Legacy API is deprecated but still available</span>
 <span id="L953"><span class="lineNum">     953</span>              : #ifndef GTEST_REMOVE_LEGACY_TEST_CASEAPI_</span>
-<span id="L954"><span class="lineNum">     954</span> <span class="tlaUNC tlaBgUNC">           0 :   virtual void OnTestCaseStart(const TestCase&amp; /*test_case*/) {}</span></span>
+<span id="L954"><span class="lineNum">     954</span> <span class="tlaUNC">           0 :   virtual void OnTestCaseStart(const TestCase&amp; /*test_case*/) {}</span></span>
 <span id="L955"><span class="lineNum">     955</span>              : #endif  //  GTEST_REMOVE_LEGACY_TEST_CASEAPI_</span>
 <span id="L956"><span class="lineNum">     956</span>              : </span>
 <span id="L957"><span class="lineNum">     957</span>              :   // Fired before the test starts.</span>
@@ -1031,11 +1031,11 @@
 <span id="L969"><span class="lineNum">     969</span>              :   virtual void OnTestEnd(const TestInfo&amp; test_info) = 0;</span>
 <span id="L970"><span class="lineNum">     970</span>              : </span>
 <span id="L971"><span class="lineNum">     971</span>              :   // Fired after the test suite ends.</span>
-<span id="L972"><span class="lineNum">     972</span> <span class="tlaGNC tlaBgGNC">          13 :   virtual void OnTestSuiteEnd(const TestSuite&amp; /*test_suite*/) {}</span></span>
+<span id="L972"><span class="lineNum">     972</span> <span class="tlaGNC">          13 :   virtual void OnTestSuiteEnd(const TestSuite&amp; /*test_suite*/) {}</span></span>
 <span id="L973"><span class="lineNum">     973</span>              : </span>
 <span id="L974"><span class="lineNum">     974</span>              : //  Legacy API is deprecated but still available</span>
 <span id="L975"><span class="lineNum">     975</span>              : #ifndef GTEST_REMOVE_LEGACY_TEST_CASEAPI_</span>
-<span id="L976"><span class="lineNum">     976</span> <span class="tlaUNC tlaBgUNC">           0 :   virtual void OnTestCaseEnd(const TestCase&amp; /*test_case*/) {}</span></span>
+<span id="L976"><span class="lineNum">     976</span> <span class="tlaUNC">           0 :   virtual void OnTestCaseEnd(const TestCase&amp; /*test_case*/) {}</span></span>
 <span id="L977"><span class="lineNum">     977</span>              : #endif  //  GTEST_REMOVE_LEGACY_TEST_CASEAPI_</span>
 <span id="L978"><span class="lineNum">     978</span>              : </span>
 <span id="L979"><span class="lineNum">     979</span>              :   // Fired before environment tear-down for each iteration of tests starts.</span>
@@ -1344,7 +1344,7 @@
 <span id="L1282"><span class="lineNum">    1282</span>              :       GTEST_LOCK_EXCLUDED_(mutex_);</span>
 <span id="L1283"><span class="lineNum">    1283</span>              : </span>
 <span id="L1284"><span class="lineNum">    1284</span>              :   // Accessors for the implementation object.</span>
-<span id="L1285"><span class="lineNum">    1285</span> <span class="tlaGNC tlaBgGNC">         702 :   internal::UnitTestImpl* impl() { return impl_; }</span></span>
+<span id="L1285"><span class="lineNum">    1285</span> <span class="tlaGNC">         702 :   internal::UnitTestImpl* impl() { return impl_; }</span></span>
 <span id="L1286"><span class="lineNum">    1286</span> <span class="tlaGNC">           9 :   const internal::UnitTestImpl* impl() const { return impl_; }</span></span>
 <span id="L1287"><span class="lineNum">    1287</span>              : </span>
 <span id="L1288"><span class="lineNum">    1288</span>              :   // These classes and functions are friends as they need to access private</span>
@@ -1409,7 +1409,7 @@
 <span id="L1347"><span class="lineNum">    1347</span>              : // translation units and the environments have dependencies among them</span>
 <span id="L1348"><span class="lineNum">    1348</span>              : // (remember that the compiler doesn't guarantee the order in which</span>
 <span id="L1349"><span class="lineNum">    1349</span>              : // global variables from different translation units are initialized).</span>
-<span id="L1350"><span class="lineNum">    1350</span> <span class="tlaUNC tlaBgUNC">           0 : inline Environment* AddGlobalTestEnvironment(Environment* env) {</span></span>
+<span id="L1350"><span class="lineNum">    1350</span> <span class="tlaUNC">           0 : inline Environment* AddGlobalTestEnvironment(Environment* env) {</span></span>
 <span id="L1351"><span class="lineNum">    1351</span> <span class="tlaUNC">           0 :   return UnitTest::GetInstance()-&gt;AddEnvironment(env);</span></span>
 <span id="L1352"><span class="lineNum">    1352</span> <span class="tlaUNC">           0 : }</span></span>
 <span id="L1353"><span class="lineNum">    1353</span>              : </span>

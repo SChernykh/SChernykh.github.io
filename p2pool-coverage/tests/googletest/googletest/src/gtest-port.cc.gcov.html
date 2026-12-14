@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../../../index.html">top level</a> - <a href="index.html">tests/googletest/googletest/src</a> - gtest-port.cc<span style="font-size: 80%;"> (source / <a href="gtest-port.cc.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory tests/googletest/googletest/src">tests/googletest/googletest/src</a> - gtest-port.cc</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-24 19:13:27</td>
+            <td class="headerValue">2026-12-14 12:12:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">16.1&nbsp;%</td>
-            <td class="headerCovTableEntry">31</td>
-            <td class="headerCovTableEntry">5</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -163,7 +163,7 @@
 <span id="L101"><span class="lineNum">     101</span>              : </span>
 <span id="L102"><span class="lineNum">     102</span>              : namespace {</span>
 <span id="L103"><span class="lineNum">     103</span>              : template &lt;typename T&gt;</span>
-<span id="L104"><span class="lineNum">     104</span> <span class="tlaUNC tlaBgUNC">           0 : T ReadProcFileField(const std::string&amp; filename, int field) {</span></span>
+<span id="L104"><span class="lineNum">     104</span> <span class="tlaUNC">           0 : T ReadProcFileField(const std::string&amp; filename, int field) {</span></span>
 <span id="L105"><span class="lineNum">     105</span> <span class="tlaUNC">           0 :   std::string dummy;</span></span>
 <span id="L106"><span class="lineNum">     106</span> <span class="tlaUNC">           0 :   std::ifstream file(filename.c_str());</span></span>
 <span id="L107"><span class="lineNum">     107</span> <span class="tlaUNC">           0 :   while (field-- &gt; 0) {</span></span>
@@ -1387,7 +1387,7 @@
 <span id="L1325"><span class="lineNum">    1325</span>              : // Returns the name of the environment variable corresponding to the</span>
 <span id="L1326"><span class="lineNum">    1326</span>              : // given flag.  For example, FlagToEnvVar(&quot;foo&quot;) will return</span>
 <span id="L1327"><span class="lineNum">    1327</span>              : // &quot;GTEST_FOO&quot; in the open-source version.</span>
-<span id="L1328"><span class="lineNum">    1328</span> <span class="tlaGNC tlaBgGNC">          23 : static std::string FlagToEnvVar(const char* flag) {</span></span>
+<span id="L1328"><span class="lineNum">    1328</span> <span class="tlaGNC">          23 : static std::string FlagToEnvVar(const char* flag) {</span></span>
 <span id="L1329"><span class="lineNum">    1329</span> <span class="tlaGNC">          23 :   const std::string full_flag =</span></span>
 <span id="L1330"><span class="lineNum">    1330</span> <span class="tlaGNC">          23 :       (Message() &lt;&lt; GTEST_FLAG_PREFIX_ &lt;&lt; flag).GetString();</span></span>
 <span id="L1331"><span class="lineNum">    1331</span>              : </span>
@@ -1402,7 +1402,7 @@
 <span id="L1340"><span class="lineNum">    1340</span>              : // Parses 'str' for a 32-bit signed integer.  If successful, writes</span>
 <span id="L1341"><span class="lineNum">    1341</span>              : // the result to *value and returns true; otherwise leaves *value</span>
 <span id="L1342"><span class="lineNum">    1342</span>              : // unchanged and returns false.</span>
-<span id="L1343"><span class="lineNum">    1343</span> <span class="tlaUNC tlaBgUNC">           0 : bool ParseInt32(const Message&amp; src_text, const char* str, int32_t* value) {</span></span>
+<span id="L1343"><span class="lineNum">    1343</span> <span class="tlaUNC">           0 : bool ParseInt32(const Message&amp; src_text, const char* str, int32_t* value) {</span></span>
 <span id="L1344"><span class="lineNum">    1344</span>              :   // Parses the environment variable as a decimal integer.</span>
 <span id="L1345"><span class="lineNum">    1345</span> <span class="tlaUNC">           0 :   char* end = nullptr;</span></span>
 <span id="L1346"><span class="lineNum">    1346</span> <span class="tlaUNC">           0 :   const long long_value = strtol(str, &amp;end, 10);  // NOLINT</span></span>
@@ -1444,7 +1444,7 @@
 <span id="L1382"><span class="lineNum">    1382</span>              : // the given flag; if it's not set, returns default_value.</span>
 <span id="L1383"><span class="lineNum">    1383</span>              : //</span>
 <span id="L1384"><span class="lineNum">    1384</span>              : // The value is considered true if and only if it's not &quot;0&quot;.</span>
-<span id="L1385"><span class="lineNum">    1385</span> <span class="tlaGNC tlaBgGNC">          14 : bool BoolFromGTestEnv(const char* flag, bool default_value) {</span></span>
+<span id="L1385"><span class="lineNum">    1385</span> <span class="tlaGNC">          14 : bool BoolFromGTestEnv(const char* flag, bool default_value) {</span></span>
 <span id="L1386"><span class="lineNum">    1386</span>              : #if defined(GTEST_GET_BOOL_FROM_ENV_)</span>
 <span id="L1387"><span class="lineNum">    1387</span>              :   return GTEST_GET_BOOL_FROM_ENV_(flag, default_value);</span>
 <span id="L1388"><span class="lineNum">    1388</span>              : #else</span>
@@ -1469,7 +1469,7 @@
 <span id="L1407"><span class="lineNum">    1407</span> <span class="tlaGNC">           3 :     return default_value;</span></span>
 <span id="L1408"><span class="lineNum">    1408</span> <span class="tlaGNC">           3 :   }</span></span>
 <span id="L1409"><span class="lineNum">    1409</span>              : </span>
-<span id="L1410"><span class="lineNum">    1410</span> <span class="tlaUNC tlaBgUNC">           0 :   int32_t result = default_value;</span></span>
+<span id="L1410"><span class="lineNum">    1410</span> <span class="tlaUNC">           0 :   int32_t result = default_value;</span></span>
 <span id="L1411"><span class="lineNum">    1411</span> <span class="tlaUNC">           0 :   if (!ParseInt32(Message() &lt;&lt; &quot;Environment variable &quot; &lt;&lt; env_var, string_value,</span></span>
 <span id="L1412"><span class="lineNum">    1412</span> <span class="tlaUNC">           0 :                   &amp;result)) {</span></span>
 <span id="L1413"><span class="lineNum">    1413</span> <span class="tlaUNC">           0 :     printf(&quot;The default value %s is used.\n&quot;,</span></span>
@@ -1490,13 +1490,13 @@
 <span id="L1428"><span class="lineNum">    1428</span>              : // not check that the flag is 'output'</span>
 <span id="L1429"><span class="lineNum">    1429</span>              : // In essence this checks an env variable called XML_OUTPUT_FILE</span>
 <span id="L1430"><span class="lineNum">    1430</span>              : // and if it is set we prepend &quot;xml:&quot; to its value, if it not set we return &quot;&quot;</span>
-<span id="L1431"><span class="lineNum">    1431</span> <span class="tlaGNC tlaBgGNC">           1 : std::string OutputFlagAlsoCheckEnvVar() {</span></span>
+<span id="L1431"><span class="lineNum">    1431</span> <span class="tlaGNC">           1 : std::string OutputFlagAlsoCheckEnvVar() {</span></span>
 <span id="L1432"><span class="lineNum">    1432</span> <span class="tlaGNC">           1 :   std::string default_value_for_output_flag = &quot;&quot;;</span></span>
 <span id="L1433"><span class="lineNum">    1433</span> <span class="tlaGNC">           1 :   const char* xml_output_file_env = posix::GetEnv(&quot;XML_OUTPUT_FILE&quot;);</span></span>
 <span id="L1434"><span class="lineNum">    1434</span> <span class="tlaGNC">           1 :   if (nullptr != xml_output_file_env) {</span></span>
-<span id="L1435"><span class="lineNum">    1435</span> <span class="tlaUNC tlaBgUNC">           0 :     default_value_for_output_flag = std::string(&quot;xml:&quot;) + xml_output_file_env;</span></span>
+<span id="L1435"><span class="lineNum">    1435</span> <span class="tlaUNC">           0 :     default_value_for_output_flag = std::string(&quot;xml:&quot;) + xml_output_file_env;</span></span>
 <span id="L1436"><span class="lineNum">    1436</span> <span class="tlaUNC">           0 :   }</span></span>
-<span id="L1437"><span class="lineNum">    1437</span> <span class="tlaGNC tlaBgGNC">           1 :   return default_value_for_output_flag;</span></span>
+<span id="L1437"><span class="lineNum">    1437</span> <span class="tlaGNC">           1 :   return default_value_for_output_flag;</span></span>
 <span id="L1438"><span class="lineNum">    1438</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L1439"><span class="lineNum">    1439</span>              : </span>
 <span id="L1440"><span class="lineNum">    1440</span>              : // Reads and returns the string environment variable corresponding to</span>

@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">src</a> - side_chain.h<span style="font-size: 80%;"> (source / <a href="side_chain.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory src">src</a> - side_chain.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-24 19:13:27</td>
+            <td class="headerValue">2026-12-14 12:12:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryMed">75.0&nbsp;%</td>
-            <td class="headerCovTableEntry">16</td>
-            <td class="headerCovTableEntry">12</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -94,7 +94,7 @@
 <span id="L32"><span class="lineNum">      32</span>              : </span>
 <span id="L33"><span class="lineNum">      33</span>              : struct MinerShare</span>
 <span id="L34"><span class="lineNum">      34</span>              : {</span>
-<span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC tlaBgGNC">    28693765 :         FORCEINLINE MinerShare(const difficulty_type&amp; w, const Wallet* x) : m_weight(w), m_wallet(x) {}</span></span>
+<span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">    28693765 :         FORCEINLINE MinerShare(const difficulty_type&amp; w, const Wallet* x) : m_weight(w), m_wallet(x) {}</span></span>
 <span id="L36"><span class="lineNum">      36</span>              : </span>
 <span id="L37"><span class="lineNum">      37</span> <span class="tlaGNC">    23045075 :         FORCEINLINE bool operator==(const MinerShare&amp; s) const { return *m_wallet == *s.m_wallet; }</span></span>
 <span id="L38"><span class="lineNum">      38</span>              : </span>
@@ -134,14 +134,14 @@
 <span id="L72"><span class="lineNum">      72</span>              :         // It's never sent over the network to avoid revealing it to the possible man in the middle</span>
 <span id="L73"><span class="lineNum">      73</span>              :         // Consensus ID can therefore be used as a password to create private P2Pools</span>
 <span id="L74"><span class="lineNum">      74</span> <span class="tlaGNC">       46994 :         [[nodiscard]] const std::vector&lt;uint8_t&gt;&amp; consensus_id() const { return m_consensusId; }</span></span>
-<span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">       70189 :         [[nodiscard]] const hash&amp; consensus_hash() const { return m_consensusHash; }</span></span>
+<span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">       69963 :         [[nodiscard]] const hash&amp; consensus_hash() const { return m_consensusHash; }</span></span>
 <span id="L76"><span class="lineNum">      76</span> <span class="tlaGNC">        6494 :         [[nodiscard]] uint64_t chain_window_size() const { return m_chainWindowSize; }</span></span>
 <span id="L77"><span class="lineNum">      77</span> <span class="tlaGNC">       40263 :         [[nodiscard]] static NetworkType network_type() { return s_networkType; }</span></span>
 <span id="L78"><span class="lineNum">      78</span>              :         [[nodiscard]] static uint64_t network_major_version(uint64_t height);</span>
 <span id="L79"><span class="lineNum">      79</span> <span class="tlaGNC">        6736 :         [[nodiscard]] FORCEINLINE difficulty_type difficulty() const { ReadLock lock(m_curDifficultyLock); return m_curDifficulty; }</span></span>
 <span id="L80"><span class="lineNum">      80</span>              :         [[nodiscard]] difficulty_type total_hashes() const;</span>
 <span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC">        6481 :         [[nodiscard]] uint64_t block_time() const { return m_targetBlockTime; }</span></span>
-<span id="L82"><span class="lineNum">      82</span> <span class="tlaUNC tlaBgUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t miner_count() const { ReadLock lock(m_seenDataLock); return m_seenWallets.size(); }</span></span>
+<span id="L82"><span class="lineNum">      82</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t miner_count() const { ReadLock lock(m_seenDataLock); return m_seenWallets.size(); }</span></span>
 <span id="L83"><span class="lineNum">      83</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t onion_pubkeys_count() const { ReadLock lock(m_seenDataLock); return m_seenOnionPubkeys.size(); }</span></span>
 <span id="L84"><span class="lineNum">      84</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t i2p_dest_hashes_count() const { ReadLock lock(m_seenDataLock); return m_seenI2PDestHashes.size(); }</span></span>
 <span id="L85"><span class="lineNum">      85</span>              :         [[nodiscard]] uint64_t last_updated() const;</span>
@@ -150,7 +150,7 @@
 <span id="L88"><span class="lineNum">      88</span>              :         [[nodiscard]] bool is_nano() const;</span>
 <span id="L89"><span class="lineNum">      89</span>              :         [[nodiscard]] uint64_t get_bottom_height(const PoolBlock* tip) const;</span>
 <span id="L90"><span class="lineNum">      90</span>              : </span>
-<span id="L91"><span class="lineNum">      91</span> <span class="tlaGNC tlaBgGNC">           8 :         [[nodiscard]] const PoolBlock* chainTip() const { return m_chainTip; }</span></span>
+<span id="L91"><span class="lineNum">      91</span> <span class="tlaGNC">           8 :         [[nodiscard]] const PoolBlock* chainTip() const { return m_chainTip; }</span></span>
 <span id="L92"><span class="lineNum">      92</span> <span class="tlaGNC">           1 :         [[nodiscard]] bool precalcFinished() const { return m_precalcFinished.load(); }</span></span>
 <span id="L93"><span class="lineNum">      93</span>              : </span>
 <span id="L94"><span class="lineNum">      94</span>              :         [[nodiscard]] bool p2pool_update_available() const;</span>
@@ -168,7 +168,7 @@
 <span id="L106"><span class="lineNum">     106</span>              : </span>
 <span id="L107"><span class="lineNum">     107</span>              :         [[nodiscard]] static bool split_reward(uint64_t reward, const std::vector&lt;MinerShare&gt;&amp; shares, std::vector&lt;uint64_t&gt;&amp; rewards);</span>
 <span id="L108"><span class="lineNum">     108</span>              : </span>
-<span id="L109"><span class="lineNum">     109</span> <span class="tlaUNC tlaBgUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t monero_headers_required() const { return m_chainWindowSize * 4 * m_targetBlockTime / MONERO_BLOCK_TIME; }</span></span>
+<span id="L109"><span class="lineNum">     109</span> <span class="tlaUNC">           0 :         [[nodiscard]] FORCEINLINE uint64_t monero_headers_required() const { return m_chainWindowSize * 4 * m_targetBlockTime / MONERO_BLOCK_TIME; }</span></span>
 <span id="L110"><span class="lineNum">     110</span>              : </span>
 <span id="L111"><span class="lineNum">     111</span>              : private:</span>
 <span id="L112"><span class="lineNum">     112</span>              :         p2pool* m_pool;</span>
@@ -259,7 +259,7 @@
 <span id="L197"><span class="lineNum">     197</span>              :         struct hash&lt;p2pool::MinerShare&gt;</span>
 <span id="L198"><span class="lineNum">     198</span>              :         {</span>
 <span id="L199"><span class="lineNum">     199</span>              :                 FORCEINLINE size_t operator()(const p2pool::MinerShare&amp; value) const noexcept</span>
-<span id="L200"><span class="lineNum">     200</span> <span class="tlaGNC tlaBgGNC">    28693765 :                 {</span></span>
+<span id="L200"><span class="lineNum">     200</span> <span class="tlaGNC">    28693765 :                 {</span></span>
 <span id="L201"><span class="lineNum">     201</span> <span class="tlaGNC">    28693765 :                         return hash_bytes(value.m_wallet-&gt;keys(), p2pool::HASH_SIZE * 2);</span></span>
 <span id="L202"><span class="lineNum">     202</span> <span class="tlaGNC">    28693765 :                 }</span></span>
 <span id="L203"><span class="lineNum">     203</span>              :         };</span>

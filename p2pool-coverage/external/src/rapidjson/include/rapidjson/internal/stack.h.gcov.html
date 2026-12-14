@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../../../../../index.html">top level</a> - <a href="index.html">external/src/rapidjson/include/rapidjson/internal</a> - stack.h<span style="font-size: 80%;"> (source / <a href="stack.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory external/src/rapidjson/include/rapidjson/internal">external/src/rapidjson/include/rapidjson/internal</a> - stack.h</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-24 19:13:27</td>
+            <td class="headerValue">2026-12-14 12:12:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">37.9&nbsp;%</td>
-            <td class="headerCovTableEntry">58</td>
-            <td class="headerCovTableEntry">22</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../../../../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -100,7 +100,7 @@
 <span id="L38"><span class="lineNum">      38</span>              : public:</span>
 <span id="L39"><span class="lineNum">      39</span>              :     // Optimization note: Do not allocate memory for stack_ in constructor.</span>
 <span id="L40"><span class="lineNum">      40</span>              :     // Do it lazily when first Push() -&gt; Expand() -&gt; Resize().</span>
-<span id="L41"><span class="lineNum">      41</span> <span class="tlaGNC tlaBgGNC">          28 :     Stack(Allocator* allocator, size_t stackCapacity) : allocator_(allocator), ownAllocator_(0), stack_(0), stackTop_(0), stackEnd_(0), initialCapacity_(stackCapacity) {</span></span>
+<span id="L41"><span class="lineNum">      41</span> <span class="tlaGNC">          28 :     Stack(Allocator* allocator, size_t stackCapacity) : allocator_(allocator), ownAllocator_(0), stack_(0), stackTop_(0), stackEnd_(0), initialCapacity_(stackCapacity) {</span></span>
 <span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">          28 :     }</span></span>
 <span id="L43"><span class="lineNum">      43</span>              : </span>
 <span id="L44"><span class="lineNum">      44</span>              : #if RAPIDJSON_HAS_CXX11_RVALUE_REFS</span>
@@ -168,9 +168,9 @@
 <span id="L106"><span class="lineNum">     106</span> <span class="tlaGNC">          14 :             stackTop_ = 0;</span></span>
 <span id="L107"><span class="lineNum">     107</span> <span class="tlaGNC">          14 :             stackEnd_ = 0;</span></span>
 <span id="L108"><span class="lineNum">     108</span> <span class="tlaGNC">          14 :         }</span></span>
-<span id="L109"><span class="lineNum">     109</span> <span class="tlaUNC tlaBgUNC">           0 :         else</span></span>
+<span id="L109"><span class="lineNum">     109</span> <span class="tlaUNC">           0 :         else</span></span>
 <span id="L110"><span class="lineNum">     110</span> <span class="tlaUNC">           0 :             Resize(GetSize());</span></span>
-<span id="L111"><span class="lineNum">     111</span> <span class="tlaGNC tlaBgGNC">          14 :     }</span></span>
+<span id="L111"><span class="lineNum">     111</span> <span class="tlaGNC">          14 :     }</span></span>
 <span id="L112"><span class="lineNum">     112</span>              : </span>
 <span id="L113"><span class="lineNum">     113</span>              :     // Optimization note: try to minimize the size of this function for force inline.</span>
 <span id="L114"><span class="lineNum">     114</span>              :     // Expansion is run very infrequently, so it is moved to another (probably non-inline) function.</span>
@@ -231,12 +231,12 @@
 <span id="L169"><span class="lineNum">     169</span> <span class="tlaGNC">          14 :         return allocator_ != 0;</span></span>
 <span id="L170"><span class="lineNum">     170</span> <span class="tlaGNC">          14 :     }</span></span>
 <span id="L171"><span class="lineNum">     171</span>              : </span>
-<span id="L172"><span class="lineNum">     172</span> <span class="tlaUNC tlaBgUNC">           0 :     Allocator&amp; GetAllocator() {</span></span>
+<span id="L172"><span class="lineNum">     172</span> <span class="tlaUNC">           0 :     Allocator&amp; GetAllocator() {</span></span>
 <span id="L173"><span class="lineNum">     173</span> <span class="tlaUNC">           0 :         RAPIDJSON_ASSERT(allocator_);</span></span>
 <span id="L174"><span class="lineNum">     174</span> <span class="tlaUNC">           0 :         return *allocator_;</span></span>
 <span id="L175"><span class="lineNum">     175</span> <span class="tlaUNC">           0 :     }</span></span>
 <span id="L176"><span class="lineNum">     176</span>              : </span>
-<span id="L177"><span class="lineNum">     177</span> <span class="tlaGNC tlaBgGNC">          14 :     bool Empty() const { return stackTop_ == stack_; }</span></span>
+<span id="L177"><span class="lineNum">     177</span> <span class="tlaGNC">          14 :     bool Empty() const { return stackTop_ == stack_; }</span></span>
 <span id="L178"><span class="lineNum">     178</span> <span class="tlaGNC">          56 :     size_t GetSize() const { return static_cast&lt;size_t&gt;(stackTop_ - stack_); }</span></span>
 <span id="L179"><span class="lineNum">     179</span> <span class="tlaGNC">          28 :     size_t GetCapacity() const { return static_cast&lt;size_t&gt;(stackEnd_ - stack_); }</span></span>
 <span id="L180"><span class="lineNum">     180</span>              : </span>
@@ -250,14 +250,14 @@
 <span id="L188"><span class="lineNum">     188</span> <span class="tlaGNC">          28 :                 ownAllocator_ = allocator_ = RAPIDJSON_NEW(Allocator)();</span></span>
 <span id="L189"><span class="lineNum">     189</span> <span class="tlaGNC">          28 :             newCapacity = initialCapacity_;</span></span>
 <span id="L190"><span class="lineNum">     190</span> <span class="tlaGNC">          28 :         } else {</span></span>
-<span id="L191"><span class="lineNum">     191</span> <span class="tlaUNC tlaBgUNC">           0 :             newCapacity = GetCapacity();</span></span>
+<span id="L191"><span class="lineNum">     191</span> <span class="tlaUNC">           0 :             newCapacity = GetCapacity();</span></span>
 <span id="L192"><span class="lineNum">     192</span> <span class="tlaUNC">           0 :             newCapacity += (newCapacity + 1) / 2;</span></span>
 <span id="L193"><span class="lineNum">     193</span> <span class="tlaUNC">           0 :         }</span></span>
-<span id="L194"><span class="lineNum">     194</span> <span class="tlaGNC tlaBgGNC">          28 :         size_t newSize = GetSize() + sizeof(T) * count;</span></span>
+<span id="L194"><span class="lineNum">     194</span> <span class="tlaGNC">          28 :         size_t newSize = GetSize() + sizeof(T) * count;</span></span>
 <span id="L195"><span class="lineNum">     195</span> <span class="tlaGNC">          28 :         if (newCapacity &lt; newSize)</span></span>
-<span id="L196"><span class="lineNum">     196</span> <span class="tlaUNC tlaBgUNC">           0 :             newCapacity = newSize;</span></span>
+<span id="L196"><span class="lineNum">     196</span> <span class="tlaUNC">           0 :             newCapacity = newSize;</span></span>
 <span id="L197"><span class="lineNum">     197</span>              : </span>
-<span id="L198"><span class="lineNum">     198</span> <span class="tlaGNC tlaBgGNC">          28 :         Resize(newCapacity);</span></span>
+<span id="L198"><span class="lineNum">     198</span> <span class="tlaGNC">          28 :         Resize(newCapacity);</span></span>
 <span id="L199"><span class="lineNum">     199</span> <span class="tlaGNC">          28 :     }</span></span>
 <span id="L200"><span class="lineNum">     200</span>              : </span>
 <span id="L201"><span class="lineNum">     201</span> <span class="tlaGNC">          28 :     void Resize(size_t newCapacity) {</span></span>

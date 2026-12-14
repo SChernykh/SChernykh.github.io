@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../../../index.html">top level</a> - <a href="index.html">tests/googletest/googletest/src</a> - gtest-death-test.cc<span style="font-size: 80%;"> (source / <a href="gtest-death-test.cc.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory tests/googletest/googletest/src">tests/googletest/googletest/src</a> - gtest-death-test.cc</td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,12 +37,12 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-24 19:13:27</td>
+            <td class="headerValue">2026-12-14 12:12:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">2.1&nbsp;%</td>
-            <td class="headerCovTableEntry">48</td>
-            <td class="headerCovTableEntry">1</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
           </tr>
                   <tr><td><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -214,7 +214,7 @@
 <span id="L152"><span class="lineNum">     152</span>              : // Valgrind heap checkers may need this to modify their behavior in death</span>
 <span id="L153"><span class="lineNum">     153</span>              : // tests.  IMPORTANT: This is an internal utility.  Using it may break the</span>
 <span id="L154"><span class="lineNum">     154</span>              : // implementation of death tests.  User code MUST NOT use it.</span>
-<span id="L155"><span class="lineNum">     155</span> <span class="tlaUNC tlaBgUNC">           0 : bool InDeathTestChild() {</span></span>
+<span id="L155"><span class="lineNum">     155</span> <span class="tlaUNC">           0 : bool InDeathTestChild() {</span></span>
 <span id="L156"><span class="lineNum">     156</span>              : #if defined(GTEST_OS_WINDOWS) || defined(GTEST_OS_FUCHSIA)</span>
 <span id="L157"><span class="lineNum">     157</span>              : </span>
 <span id="L158"><span class="lineNum">     158</span>              :   // On Windows and Fuchsia, death tests are thread-safe regardless of the value</span>
@@ -1592,12 +1592,12 @@
 <span id="L1530"><span class="lineNum">    1530</span>              : // Returns a newly created InternalRunDeathTestFlag object with fields</span>
 <span id="L1531"><span class="lineNum">    1531</span>              : // initialized from the GTEST_FLAG(internal_run_death_test) flag if</span>
 <span id="L1532"><span class="lineNum">    1532</span>              : // the flag is specified; otherwise returns NULL.</span>
-<span id="L1533"><span class="lineNum">    1533</span> <span class="tlaGNC tlaBgGNC">           1 : InternalRunDeathTestFlag* ParseInternalRunDeathTestFlag() {</span></span>
+<span id="L1533"><span class="lineNum">    1533</span> <span class="tlaGNC">           1 : InternalRunDeathTestFlag* ParseInternalRunDeathTestFlag() {</span></span>
 <span id="L1534"><span class="lineNum">    1534</span> <span class="tlaGNC">           1 :   if (GTEST_FLAG_GET(internal_run_death_test).empty()) return nullptr;</span></span>
 <span id="L1535"><span class="lineNum">    1535</span>              : </span>
 <span id="L1536"><span class="lineNum">    1536</span>              :   // GTEST_HAS_DEATH_TEST implies that we have ::std::string, so we</span>
 <span id="L1537"><span class="lineNum">    1537</span>              :   // can use it here.</span>
-<span id="L1538"><span class="lineNum">    1538</span> <span class="tlaUNC tlaBgUNC">           0 :   int line = -1;</span></span>
+<span id="L1538"><span class="lineNum">    1538</span> <span class="tlaUNC">           0 :   int line = -1;</span></span>
 <span id="L1539"><span class="lineNum">    1539</span> <span class="tlaUNC">           0 :   int index = -1;</span></span>
 <span id="L1540"><span class="lineNum">    1540</span> <span class="tlaUNC">           0 :   ::std::vector&lt; ::std::string&gt; fields;</span></span>
 <span id="L1541"><span class="lineNum">    1541</span> <span class="tlaUNC">           0 :   SplitString(GTEST_FLAG_GET(internal_run_death_test), '|', &amp;fields);</span></span>
@@ -1640,7 +1640,7 @@
 <span id="L1578"><span class="lineNum">    1578</span> <span class="tlaUNC">           0 : #endif  // GTEST_OS_WINDOWS</span></span>
 <span id="L1579"><span class="lineNum">    1579</span>              : </span>
 <span id="L1580"><span class="lineNum">    1580</span> <span class="tlaUNC">           0 :   return new InternalRunDeathTestFlag(fields[0], line, index, write_fd);</span></span>
-<span id="L1581"><span class="lineNum">    1581</span> <span class="tlaGNC tlaBgGNC">           1 : }</span></span>
+<span id="L1581"><span class="lineNum">    1581</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L1582"><span class="lineNum">    1582</span>              : </span>
 <span id="L1583"><span class="lineNum">    1583</span>              : }  // namespace internal</span>
 <span id="L1584"><span class="lineNum">    1584</span>              : </span>
