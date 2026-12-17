@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-17 18:34:48</td>
+            <td class="headerValue">2026-12-17 19:23:45</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -1348,12 +1348,12 @@
 <span id="L1286"><span class="lineNum">    1286</span> <span class="tlaGNC">        9124 : }</span></span>
 <span id="L1287"><span class="lineNum">    1287</span>              : </span>
 <span id="L1288"><span class="lineNum">    1288</span>              : static bool equal_outputs(const coinbase_tx_output&amp; a, const coinbase_tx_output&amp; b)</span>
-<span id="L1289"><span class="lineNum">    1289</span> <span class="tlaGNC">       13615 : {</span></span>
-<span id="L1290"><span class="lineNum">    1290</span> <span class="tlaGNC">       13615 :         return (a.valid == b.valid) &amp;&amp;</span></span>
+<span id="L1289"><span class="lineNum">    1289</span> <span class="tlaGNC">       13616 : {</span></span>
+<span id="L1290"><span class="lineNum">    1290</span> <span class="tlaGNC">       13616 :         return (a.valid == b.valid) &amp;&amp;</span></span>
 <span id="L1291"><span class="lineNum">    1291</span> <span class="tlaGNC">       13616 :                 (a.onetime_address == b.onetime_address) &amp;&amp;</span></span>
-<span id="L1292"><span class="lineNum">    1292</span> <span class="tlaGNC">       13615 :                 (memcmp(&amp;a.vt, &amp;b.vt, sizeof(view_tag)) == 0) &amp;&amp;</span></span>
-<span id="L1293"><span class="lineNum">    1293</span> <span class="tlaGNC">       13614 :                 (memcmp(&amp;a.anchor_enc, &amp;b.anchor_enc, sizeof(janus_anchor)) == 0);</span></span>
-<span id="L1294"><span class="lineNum">    1294</span> <span class="tlaGNC">       13615 : }</span></span>
+<span id="L1292"><span class="lineNum">    1292</span> <span class="tlaGNC">       13614 :                 (memcmp(&amp;a.vt, &amp;b.vt, sizeof(view_tag)) == 0) &amp;&amp;</span></span>
+<span id="L1293"><span class="lineNum">    1293</span> <span class="tlaGNC">       13613 :                 (memcmp(&amp;a.anchor_enc, &amp;b.anchor_enc, sizeof(janus_anchor)) == 0);</span></span>
+<span id="L1294"><span class="lineNum">    1294</span> <span class="tlaGNC">       13616 : }</span></span>
 <span id="L1295"><span class="lineNum">    1295</span>              : </span>
 <span id="L1296"><span class="lineNum">    1296</span>              : TEST(carrot, batch_coinbase_outputs)</span>
 <span id="L1297"><span class="lineNum">    1297</span> <span class="tlaGNC">           1 : {</span></span>
@@ -2225,7 +2225,7 @@
 <span id="L2163"><span class="lineNum">    2163</span>              : </span>
 <span id="L2164"><span class="lineNum">    2164</span> <span class="tlaGNC">           2 :         for (auto&amp; worker : workers) {</span></span>
 <span id="L2165"><span class="lineNum">    2165</span> <span class="tlaGNC">           2 :                 worker = std::thread([&amp;]() {</span></span>
-<span id="L2166"><span class="lineNum">    2166</span> <span class="tlaGNC">           8 :                         for (size_t pass = 0; pass &lt; 3; ++pass) {</span></span>
+<span id="L2166"><span class="lineNum">    2166</span> <span class="tlaGNC">           9 :                         for (size_t pass = 0; pass &lt; 3; ++pass) {</span></span>
 <span id="L2167"><span class="lineNum">    2167</span> <span class="tlaGNC">           6 :                                 std::vector&lt;coinbase_secrets&gt; s;</span></span>
 <span id="L2168"><span class="lineNum">    2168</span> <span class="tlaGNC">           6 :                                 std::vector&lt;coinbase_tx_output&gt; o;</span></span>
 <span id="L2169"><span class="lineNum">    2169</span>              : </span>
@@ -2233,8 +2233,8 @@
 <span id="L2171"><span class="lineNum">    2171</span> <span class="tlaGNC">           6 :                                 EXPECT_TRUE(complete_coinbase_outputs(txkey_sec, 0, height, pointers, amounts, s, o));</span></span>
 <span id="L2172"><span class="lineNum">    2172</span>              : </span>
 <span id="L2173"><span class="lineNum">    2173</span> <span class="tlaGNC">        3372 :                                 for (size_t i = 0; i &lt; o.size(); ++i) {</span></span>
-<span id="L2174"><span class="lineNum">    2174</span> <span class="tlaGNC">        6732 :                                         EXPECT_TRUE(equal_outputs(o[i], reference_output(i, amounts[i]))) &lt;&lt; i;</span></span>
-<span id="L2175"><span class="lineNum">    2175</span> <span class="tlaGNC">        3366 :                                 }</span></span>
+<span id="L2174"><span class="lineNum">    2174</span> <span class="tlaGNC">        6729 :                                         EXPECT_TRUE(equal_outputs(o[i], reference_output(i, amounts[i]))) &lt;&lt; i;</span></span>
+<span id="L2175"><span class="lineNum">    2175</span> <span class="tlaGNC">        3365 :                                 }</span></span>
 <span id="L2176"><span class="lineNum">    2176</span> <span class="tlaGNC">           6 :                         }</span></span>
 <span id="L2177"><span class="lineNum">    2177</span> <span class="tlaGNC">           2 :                 });</span></span>
 <span id="L2178"><span class="lineNum">    2178</span> <span class="tlaGNC">           2 :         }</span></span>
