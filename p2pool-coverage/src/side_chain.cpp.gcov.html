@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-25 22:04:18</td>
+            <td class="headerValue">2026-12-26 17:01:30</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -2760,13 +2760,13 @@
 <span id="L2698"><span class="lineNum">    2698</span> <span class="tlaUNC">           0 :                                 return;</span></span>
 <span id="L2699"><span class="lineNum">    2699</span> <span class="tlaUNC">           0 :                         }</span></span>
 <span id="L2700"><span class="lineNum">    2700</span>              : </span>
-<span id="L2701"><span class="lineNum">    2701</span> <span class="tlaGNC">       16192 :                         while (m_precalcJobs.empty()) {</span></span>
-<span id="L2702"><span class="lineNum">    2702</span> <span class="tlaGNC">        2209 :                                 uv_cond_wait(&amp;m_precalcJobsCond, &amp;m_precalcJobsMutex);</span></span>
+<span id="L2701"><span class="lineNum">    2701</span> <span class="tlaGNC">       16186 :                         while (m_precalcJobs.empty()) {</span></span>
+<span id="L2702"><span class="lineNum">    2702</span> <span class="tlaGNC">        2203 :                                 uv_cond_wait(&amp;m_precalcJobsCond, &amp;m_precalcJobsMutex);</span></span>
 <span id="L2703"><span class="lineNum">    2703</span>              : </span>
-<span id="L2704"><span class="lineNum">    2704</span> <span class="tlaGNC">        2209 :                                 if (m_precalcFinished) {</span></span>
+<span id="L2704"><span class="lineNum">    2704</span> <span class="tlaGNC">        2203 :                                 if (m_precalcFinished) {</span></span>
 <span id="L2705"><span class="lineNum">    2705</span> <span class="tlaGNC">          10 :                                         return;</span></span>
 <span id="L2706"><span class="lineNum">    2706</span> <span class="tlaGNC">          10 :                                 }</span></span>
-<span id="L2707"><span class="lineNum">    2707</span> <span class="tlaGNC">        2209 :                         }</span></span>
+<span id="L2707"><span class="lineNum">    2707</span> <span class="tlaGNC">        2203 :                         }</span></span>
 <span id="L2708"><span class="lineNum">    2708</span>              : </span>
 <span id="L2709"><span class="lineNum">    2709</span> <span class="tlaGNC">       13983 :                         job = m_precalcJobs.back();</span></span>
 <span id="L2710"><span class="lineNum">    2710</span> <span class="tlaGNC">       13983 :                         m_precalcJobs.pop_back();</span></span>
@@ -2781,13 +2781,13 @@
 <span id="L2719"><span class="lineNum">    2719</span>              : </span>
 <span id="L2720"><span class="lineNum">    2720</span> <span class="tlaGNC">       13983 :                         const size_t n = job-&gt;m_precalculatedShares.size();</span></span>
 <span id="L2721"><span class="lineNum">    2721</span>              : </span>
-<span id="L2722"><span class="lineNum">    2722</span> <span class="tlaGNC">     2213538 :                         for (size_t i = 0; i &lt; n; ++i) {</span></span>
-<span id="L2723"><span class="lineNum">    2723</span> <span class="tlaGNC">     2199555 :                                 memcpy(t + HASH_SIZE, job-&gt;m_precalculatedShares[i].m_wallet-&gt;view_public_key().h, HASH_SIZE);</span></span>
-<span id="L2724"><span class="lineNum">    2724</span> <span class="tlaGNC">     2199555 :                                 memcpy(t + HASH_SIZE * 2, &amp;i, sizeof(i));</span></span>
-<span id="L2725"><span class="lineNum">    2725</span> <span class="tlaGNC">     2199555 :                                 if (m_uniquePrecalcInputs-&gt;insert(robin_hood::hash_bytes(t, array_size(t))).second) {</span></span>
-<span id="L2726"><span class="lineNum">    2726</span> <span class="tlaGNC">      360856 :                                         wallets.emplace_back(i, job-&gt;m_precalculatedShares[i].m_wallet);</span></span>
-<span id="L2727"><span class="lineNum">    2727</span> <span class="tlaGNC">      360856 :                                 }</span></span>
-<span id="L2728"><span class="lineNum">    2728</span> <span class="tlaGNC">     2199555 :                         }</span></span>
+<span id="L2722"><span class="lineNum">    2722</span> <span class="tlaGNC">     2189212 :                         for (size_t i = 0; i &lt; n; ++i) {</span></span>
+<span id="L2723"><span class="lineNum">    2723</span> <span class="tlaGNC">     2175229 :                                 memcpy(t + HASH_SIZE, job-&gt;m_precalculatedShares[i].m_wallet-&gt;view_public_key().h, HASH_SIZE);</span></span>
+<span id="L2724"><span class="lineNum">    2724</span> <span class="tlaGNC">     2175229 :                                 memcpy(t + HASH_SIZE * 2, &amp;i, sizeof(i));</span></span>
+<span id="L2725"><span class="lineNum">    2725</span> <span class="tlaGNC">     2175229 :                                 if (m_uniquePrecalcInputs-&gt;insert(robin_hood::hash_bytes(t, array_size(t))).second) {</span></span>
+<span id="L2726"><span class="lineNum">    2726</span> <span class="tlaGNC">      361398 :                                         wallets.emplace_back(i, job-&gt;m_precalculatedShares[i].m_wallet);</span></span>
+<span id="L2727"><span class="lineNum">    2727</span> <span class="tlaGNC">      361398 :                                 }</span></span>
+<span id="L2728"><span class="lineNum">    2728</span> <span class="tlaGNC">     2175229 :                         }</span></span>
 <span id="L2729"><span class="lineNum">    2729</span> <span class="tlaGNC">       13983 :                 }</span></span>
 <span id="L2730"><span class="lineNum">    2730</span>              : </span>
 <span id="L2731"><span class="lineNum">    2731</span> <span class="tlaUNC">           0 :                 const size_t n = wallets.size();</span></span>
@@ -2795,9 +2795,9 @@
 <span id="L2733"><span class="lineNum">    2733</span> <span class="tlaGNC">       13983 :                 in.clear();</span></span>
 <span id="L2734"><span class="lineNum">    2734</span> <span class="tlaGNC">       13983 :                 in.reserve(n);</span></span>
 <span id="L2735"><span class="lineNum">    2735</span>              : </span>
-<span id="L2736"><span class="lineNum">    2736</span> <span class="tlaGNC">      374839 :                 for (size_t i = 0; i &lt; n; ++i) {</span></span>
-<span id="L2737"><span class="lineNum">    2737</span> <span class="tlaGNC">      360856 :                         in.emplace_back(wallets[i].second-&gt;view_public_key(), wallets[i].first);</span></span>
-<span id="L2738"><span class="lineNum">    2738</span> <span class="tlaGNC">      360856 :                 }</span></span>
+<span id="L2736"><span class="lineNum">    2736</span> <span class="tlaGNC">      375381 :                 for (size_t i = 0; i &lt; n; ++i) {</span></span>
+<span id="L2737"><span class="lineNum">    2737</span> <span class="tlaGNC">      361398 :                         in.emplace_back(wallets[i].second-&gt;view_public_key(), wallets[i].first);</span></span>
+<span id="L2738"><span class="lineNum">    2738</span> <span class="tlaGNC">      361398 :                 }</span></span>
 <span id="L2739"><span class="lineNum">    2739</span>              : </span>
 <span id="L2740"><span class="lineNum">    2740</span> <span class="tlaGNC">       13983 :                 if (!batch_derivations(in, job-&gt;m_txkeySec, out)) {</span></span>
 <span id="L2741"><span class="lineNum">    2741</span> <span class="tlaUNC">           0 :                         LOGWARN(6, &quot;batch_derivations failed in precalc_worker&quot;);</span></span>
@@ -2807,9 +2807,9 @@
 <span id="L2745"><span class="lineNum">    2745</span> <span class="tlaGNC">       13983 :                 in2.clear();</span></span>
 <span id="L2746"><span class="lineNum">    2746</span> <span class="tlaGNC">       13983 :                 in2.reserve(n);</span></span>
 <span id="L2747"><span class="lineNum">    2747</span>              : </span>
-<span id="L2748"><span class="lineNum">    2748</span> <span class="tlaGNC">      374839 :                 for (size_t i = 0; i &lt; n; ++i) {</span></span>
-<span id="L2749"><span class="lineNum">    2749</span> <span class="tlaGNC">      360856 :                         in2.emplace_back(out[i].first, wallets[i].first, wallets[i].second-&gt;spend_public_key());</span></span>
-<span id="L2750"><span class="lineNum">    2750</span> <span class="tlaGNC">      360856 :                 }</span></span>
+<span id="L2748"><span class="lineNum">    2748</span> <span class="tlaGNC">      375381 :                 for (size_t i = 0; i &lt; n; ++i) {</span></span>
+<span id="L2749"><span class="lineNum">    2749</span> <span class="tlaGNC">      361398 :                         in2.emplace_back(out[i].first, wallets[i].first, wallets[i].second-&gt;spend_public_key());</span></span>
+<span id="L2750"><span class="lineNum">    2750</span> <span class="tlaGNC">      361398 :                 }</span></span>
 <span id="L2751"><span class="lineNum">    2751</span>              : </span>
 <span id="L2752"><span class="lineNum">    2752</span> <span class="tlaGNC">       13983 :                 if (!batch_public_keys(in2, out2)) {</span></span>
 <span id="L2753"><span class="lineNum">    2753</span> <span class="tlaUNC">           0 :                         LOGWARN(6, &quot;batch_public_keys failed in precalc_worker&quot;);</span></span>
